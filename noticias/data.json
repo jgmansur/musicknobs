@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-28T01:53:53.620Z",
+  "lastUpdated": "2026-11-28T16:07:01.823Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
       "Complete Music Update",
       "Digital Music News",
-      "Law Commentary",
+      "Industria Musical",
       "Music Ally",
       "Music Business Worldwide",
       "Talla Politica",
@@ -123,21 +123,6 @@
       },
       {
         "id": "noticia-8",
-        "title": "DistroKid Hands Over AI Music Data in Suno Copyright Lawsuit",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEtSblA3TmF6a3lLeFI5dnE1Vm8wekVDZkJqQlRGWjZiY21Cd0xrZXRqOHRJc2FuY2swSTZCTEZVTGRzQnNyQlFQdU8tR2tOZ1FqRGplSU9mRFlMcEdPLUZsV3hhVjhmNk9SY3dHUnNUVXkyM3g0ZDV5MmQ3OEt0RHk0c1djWTZsTnJCZ193?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Law Commentary",
-        "domain": "news.google.com",
-        "publishedAt": "2026-11-19T04:58:00.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-9",
         "title": "More plaintiffs have joined artists’ class-action Suno lawsuit",
         "summary": "The Chicks, Carl Craig and Ezra Furman sounds like an unlikely musical collaboration. But no, this isn’t the latest track popping out of the Grand Theft Auto VI soundtrack. The post is from Music Ally .",
         "url": "https://musically.com/2026/11/26/more-plaintiffs-have-joined-artists-class-action-suno-lawsuit/",
@@ -152,7 +137,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-9",
         "title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report)",
         "summary": "ElevenLabs’ annual recurring revenue has reportedly hit USD $700 million, up from $600 million in September. Source",
         "url": "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/",
@@ -161,6 +146,21 @@
         "publishedAt": "2026-11-26T11:54:45.000Z",
         "tags": [
           "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "Tidal veta la música generada con IA al 100 %",
+        "summary": "Tidal rechazará y retirará desde el 9 de diciembre toda la música generada íntegramente con IA. Según la compañía, el 43 % de lo que le llegó en 90 días lo era, y su responsable en Block habla de borrar 29 millones de canciones.",
+        "url": "https://industriamusical.com/tidal-veta-musica-generada-con-ia/?utm_source=rss&utm_medium=rss&utm_campaign=tidal-veta-musica-generada-con-ia",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-11-24T17:58:52.000Z",
+        "tags": [
+          "ai",
+          "streaming"
         ],
         "translated": false,
         "via": null
@@ -306,21 +306,6 @@
       },
       {
         "id": "noticia-8",
-        "title": "DistroKid Hands Over AI Music Data in Suno Copyright Lawsuit",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEtSblA3TmF6a3lLeFI5dnE1Vm8wekVDZkJqQlRGWjZiY21Cd0xrZXRqOHRJc2FuY2swSTZCTEZVTGRzQnNyQlFQdU8tR2tOZ1FqRGplSU9mRFlMcEdPLUZsV3hhVjhmNk9SY3dHUnNUVXkyM3g0ZDV5MmQ3OEt0RHk0c1djWTZsTnJCZ193?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Law Commentary",
-        "domain": "news.google.com",
-        "publishedAt": "2026-11-19T04:58:00.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-9",
         "title": "More plaintiffs have joined artists’ class-action Suno lawsuit",
         "summary": "The Chicks, Carl Craig and Ezra Furman sounds like an unlikely musical collaboration. But no, this isn’t the latest track popping out of the Grand Theft Auto VI soundtrack. The post is from Music Ally .",
         "url": "https://musically.com/2026/11/26/more-plaintiffs-have-joined-artists-class-action-suno-lawsuit/",
@@ -335,7 +320,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-9",
         "title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report)",
         "summary": "ElevenLabs’ annual recurring revenue has reportedly hit USD $700 million, up from $600 million in September. Source",
         "url": "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/",
@@ -344,6 +329,21 @@
         "publishedAt": "2026-11-26T11:54:45.000Z",
         "tags": [
           "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "Tidal veta la música generada con IA al 100 %",
+        "summary": "Tidal rechazará y retirará desde el 9 de diciembre toda la música generada íntegramente con IA. Según la compañía, el 43 % de lo que le llegó en 90 días lo era, y su responsable en Block habla de borrar 29 millones de canciones.",
+        "url": "https://industriamusical.com/tidal-veta-musica-generada-con-ia/?utm_source=rss&utm_medium=rss&utm_campaign=tidal-veta-musica-generada-con-ia",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-11-24T17:58:52.000Z",
+        "tags": [
+          "ai",
+          "streaming"
         ],
         "translated": false,
         "via": null
