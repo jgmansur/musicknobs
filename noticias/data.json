@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-11-28T16:07:01.823Z",
+  "lastUpdated": "2026-11-29T00:29:53.925Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
       "Complete Music Update",
+      "DiarioBitcoin",
       "Digital Music News",
-      "Industria Musical",
       "Music Ally",
       "Music Business Worldwide",
       "Talla Politica",
       "V 101.9 Charlotte"
     ],
     "verifiedLinks": 12,
-    "aiTranslated": 0,
+    "aiTranslated": 2,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
   "es": {
@@ -23,7 +23,7 @@
       {
         "id": "noticia-1",
         "title": "Judge declines to dismiss Suno publicity rights case, as sixteen more musicians join the legal battle",
-        "summary": "Earlier this week the Suno lawsuit that accuses the AI company of infringing the publicity rights of artists, instead of copyright, was expanded, with sixteen new musicians added as plaintiffs in an amended complaint. The judge has now also denied Suno’s motion to dismiss the original lawsuit",
+        "summary": "El juez rechazó la solicitud de Suno de desestimar la demanda por derechos de publicidad, y la acción se amplió al incluir a dieciséis músicos adicionales como demandantes en la denuncia modificada.",
         "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/",
         "source": "Complete Music Update",
         "domain": "completemusicupdate.com",
@@ -32,13 +32,13 @@
           "lawsuit",
           "ai"
         ],
-        "translated": false,
+        "translated": true,
         "via": null
       },
       {
         "id": "noticia-2",
         "title": "Eminem Publisher Eight Mile Style Files Amended Suno Copyright and DMCA Suit, Adding 100+ Allegedly Infringing Outputs — ‘Lose Yourself,’ ‘Without Me,’ and More",
-        "summary": "Suno is facing yet another expanded copyright infringement lawsuit – this time from Eminem publisher Eight Mile Style, which has joined Elvis Presley Enterprises, Reservoir, and others in bolstering its high-stakes claims. Eight Mile made the amended action official yesterday, less than two weeks after initially suing…",
+        "summary": "El editor de Eminem, Eight Mile Style, presentó una demanda de derechos de autor y DMCA contra Suno, incorporando más de cien supuestas obras infractoras, y se unió a Elvis Presley Enterprises, Reservoir y otros en la acción legal.",
         "url": "https://www.digitalmusicnews.com/2026/11/20/eight-mile-style-v-suno-amended-suit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -47,7 +47,7 @@
           "lawsuit",
           "ai"
         ],
-        "translated": false,
+        "translated": true,
         "via": null
       },
       {
@@ -152,21 +152,6 @@
       },
       {
         "id": "noticia-10",
-        "title": "Tidal veta la música generada con IA al 100 %",
-        "summary": "Tidal rechazará y retirará desde el 9 de diciembre toda la música generada íntegramente con IA. Según la compañía, el 43 % de lo que le llegó en 90 días lo era, y su responsable en Block habla de borrar 29 millones de canciones.",
-        "url": "https://industriamusical.com/tidal-veta-musica-generada-con-ia/?utm_source=rss&utm_medium=rss&utm_campaign=tidal-veta-musica-generada-con-ia",
-        "source": "Industria Musical",
-        "domain": "industriamusical.com",
-        "publishedAt": "2026-11-24T17:58:52.000Z",
-        "tags": [
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-11",
         "title": "Music may be excluded from Australia’s AI-friendly copyright reforms - though ARIA says “we stand with the rest of the creative and media industries”",
         "summary": "This week the creative and media industries came together to oppose AI-friendly copyright reforms being considered by the Australian government. It’s now being reported that those reforms might not actually impact on music, though the music industry says it remains committed to the wider campaign",
         "url": "https://completemusicupdate.com/music-may-be-excluded-from-australias-ai-friendly-copyright-reforms-though-aria-says-we-stand-with-the-rest-of-the-creative-and-media-industries/",
@@ -180,7 +165,7 @@
         "via": null
       },
       {
-        "id": "noticia-12",
+        "id": "noticia-11",
         "title": "ElevenLabs’ next funding round could see a UMG-sized valuation",
         "summary": "Nvidia may have its CEO back, but worries about an AI bubble-burst in the US haven’t died down just yet. Witness Anthropic’s bumpy start to life as a publicly-listed company, with its share price having tumbled since its IPO earlier this month. The post is from Music Ally .",
         "url": "https://musically.com/2026/11/26/elevenlabs-next-funding-round-could-see-a-umg-sized-valuation/",
@@ -192,11 +177,25 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Suno enfrenta una batalla legal de USD $9.000 millones por música generada con IA",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFVZOXMwOHJQQkQzLUtHaFR6YVEzeVlYRnFoeTlaVTZIS3djRnVQa0xqR21yeWVhWWtJRzBiSUlDelhFT0ctY1hjSURJbVRaTkE5VmMzb3VDZTJZLUJhQjJVamVSOUd6VVc0bmt5dHhyZUhVYjloN3MtT0c5Nks0SWM4UlhZWWJ6eVBjbmlaRnRWckctYTd6Ylh3bFdTbUhiZmZJSXBCVm83d1ZzNzlEcTdMMTJUNnNmQjZabTk4aw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "DiarioBitcoin",
+        "domain": "news.google.com",
+        "publishedAt": "2026-11-28T14:04:34.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
       }
     ],
     "tip": {
-      "title": "Los covers necesitan licencia aunque des crédito",
-      "body": "Acreditar al autor no sustituye la licencia. Para publicar un cover en plataformas necesitas la licencia mecánica correspondiente, y para usarlo en video, además, la sincronización."
+      "title": "Metadata incompleta es dinero que se queda en el limbo",
+      "body": "ISRC, ISWC, nombres legales completos y porcentajes correctos determinan a quién le pagan. Un solo campo mal escrito manda tus regalías a la bolsa de no identificados."
     }
   },
   "en": {
@@ -206,7 +205,7 @@
       {
         "id": "noticia-1",
         "title": "Judge declines to dismiss Suno publicity rights case, as sixteen more musicians join the legal battle",
-        "summary": "Earlier this week the Suno lawsuit that accuses the AI company of infringing the publicity rights of artists, instead of copyright, was expanded, with sixteen new musicians added as plaintiffs in an amended complaint. The judge has now also denied Suno’s motion to dismiss the original lawsuit",
+        "summary": "The judge denied Suno’s motion to dismiss the publicity‑rights lawsuit, and the case was expanded to add sixteen new musicians as plaintiffs in an amended complaint filed recently in the ongoing legal battle.",
         "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/",
         "source": "Complete Music Update",
         "domain": "completemusicupdate.com",
@@ -215,13 +214,13 @@
           "lawsuit",
           "ai"
         ],
-        "translated": false,
+        "translated": true,
         "via": null
       },
       {
         "id": "noticia-2",
         "title": "Eminem Publisher Eight Mile Style Files Amended Suno Copyright and DMCA Suit, Adding 100+ Allegedly Infringing Outputs — ‘Lose Yourself,’ ‘Without Me,’ and More",
-        "summary": "Suno is facing yet another expanded copyright infringement lawsuit – this time from Eminem publisher Eight Mile Style, which has joined Elvis Presley Enterprises, Reservoir, and others in bolstering its high-stakes claims. Eight Mile made the amended action official yesterday, less than two weeks after initially suing…",
+        "summary": "Eminem’s publisher Eight Mile Style filed an amended copyright and DMCA lawsuit against Suno, adding over one hundred allegedly infringing outputs, and joined forces with Elvis Presley Enterprises, Reservoir and additional plaintiffs in the high‑stakes case.",
         "url": "https://www.digitalmusicnews.com/2026/11/20/eight-mile-style-v-suno-amended-suit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -230,7 +229,7 @@
           "lawsuit",
           "ai"
         ],
-        "translated": false,
+        "translated": true,
         "via": null
       },
       {
@@ -335,21 +334,6 @@
       },
       {
         "id": "noticia-10",
-        "title": "Tidal veta la música generada con IA al 100 %",
-        "summary": "Tidal rechazará y retirará desde el 9 de diciembre toda la música generada íntegramente con IA. Según la compañía, el 43 % de lo que le llegó en 90 días lo era, y su responsable en Block habla de borrar 29 millones de canciones.",
-        "url": "https://industriamusical.com/tidal-veta-musica-generada-con-ia/?utm_source=rss&utm_medium=rss&utm_campaign=tidal-veta-musica-generada-con-ia",
-        "source": "Industria Musical",
-        "domain": "industriamusical.com",
-        "publishedAt": "2026-11-24T17:58:52.000Z",
-        "tags": [
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-11",
         "title": "Music may be excluded from Australia’s AI-friendly copyright reforms - though ARIA says “we stand with the rest of the creative and media industries”",
         "summary": "This week the creative and media industries came together to oppose AI-friendly copyright reforms being considered by the Australian government. It’s now being reported that those reforms might not actually impact on music, though the music industry says it remains committed to the wider campaign",
         "url": "https://completemusicupdate.com/music-may-be-excluded-from-australias-ai-friendly-copyright-reforms-though-aria-says-we-stand-with-the-rest-of-the-creative-and-media-industries/",
@@ -363,7 +347,7 @@
         "via": null
       },
       {
-        "id": "noticia-12",
+        "id": "noticia-11",
         "title": "ElevenLabs’ next funding round could see a UMG-sized valuation",
         "summary": "Nvidia may have its CEO back, but worries about an AI bubble-burst in the US haven’t died down just yet. Witness Anthropic’s bumpy start to life as a publicly-listed company, with its share price having tumbled since its IPO earlier this month. The post is from Music Ally .",
         "url": "https://musically.com/2026/11/26/elevenlabs-next-funding-round-could-see-a-umg-sized-valuation/",
@@ -375,11 +359,25 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Suno enfrenta una batalla legal de USD $9.000 millones por música generada con IA",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFVZOXMwOHJQQkQzLUtHaFR6YVEzeVlYRnFoeTlaVTZIS3djRnVQa0xqR21yeWVhWWtJRzBiSUlDelhFT0ctY1hjSURJbVRaTkE5VmMzb3VDZTJZLUJhQjJVamVSOUd6VVc0bmt5dHhyZUhVYjloN3MtT0c5Nks0SWM4UlhZWWJ6eVBjbmlaRnRWckctYTd6Ylh3bFdTbUhiZmZJSXBCVm83d1ZzNzlEcTdMMTJUNnNmQjZabTk4aw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "DiarioBitcoin",
+        "domain": "news.google.com",
+        "publishedAt": "2026-11-28T14:04:34.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
       }
     ],
     "tip": {
-      "title": "Covers need a license even if you give credit",
-      "body": "Crediting the songwriter is not a license. Releasing a cover on platforms requires a mechanical license, and using it in a video also requires a sync license."
+      "title": "Incomplete metadata means money left unclaimed",
+      "body": "ISRC, ISWC, full legal names and correct splits decide who gets paid. A single mistyped field sends your royalties into the unidentified pool."
     }
   }
 }
