@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T20:09:13.020Z",
+  "lastUpdated": "2026-12-02T04:18:13.433Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
@@ -8,10 +8,10 @@
       "Digital Music News",
       "Industria Musical",
       "Music Business Worldwide",
+      "RouteNote",
       "Talla Politica",
       "USA Today",
-      "V 101.9 Charlotte",
-      "Variety"
+      "재경일보"
     ],
     "verifiedLinks": 12,
     "aiTranslated": 0,
@@ -38,27 +38,26 @@
       },
       {
         "id": "noticia-2",
-        "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
-        "summary": "In the world where some are trying to legitimize AI music, some are trying to help those making the songs get paid. Enter the AI Music Rights Organization, a new alternative to publishing companies including the American Society of Composers, Authors and Publishers and BMI for AI music creators to register their songs…",
-        "url": "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/",
-        "source": "Variety",
-        "domain": "variety.com",
-        "publishedAt": "2026-11-30T17:32:26.000Z",
+        "title": "Three Years Later, Sony Music and Zayn Malik Officially Settle ‘Better’ Copyright Infringement Lawsuit",
+        "summary": "Following more than three years of litigation – and eight months after purportedly reaching a settlement in principle – Formal Entertainment has ended its “Better” copyright infringement dispute with Sony Music and former One Direction member Zayn Malik. District Judge Consuelo B. Marshall officially dismissed the suit…",
+        "url": "https://www.digitalmusicnews.com/2026/11/30/zayn-malik-better-lawsuit-settlement/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-01T05:00:49.000Z",
         "tags": [
-          "ai",
-          "licensing"
+          "lawsuit"
         ],
         "translated": false,
         "via": null
       },
       {
         "id": "noticia-3",
-        "title": "Eminem Publisher Eight Mile Style Files Amended Suno Copyright and DMCA Suit, Adding 100+ Allegedly Infringing Outputs — ‘Lose Yourself,’ ‘Without Me,’ and More",
-        "summary": "Suno is facing yet another expanded copyright infringement lawsuit – this time from Eminem publisher Eight Mile Style, which has joined Elvis Presley Enterprises, Reservoir, and others in bolstering its high-stakes claims. Eight Mile made the amended action official yesterday, less than two weeks after initially suing…",
-        "url": "https://www.digitalmusicnews.com/2026/11/20/eight-mile-style-v-suno-amended-suit/",
+        "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
+        "summary": "A federal judge orders Udio to produce “prompt and output logs” from its genAI platform by December 18 in the long-running case filed by Sony Music. Universal Music Group and Warner Music Group previously forged agreements with generative AI music platform Udio, but Sony Music Entertainment has been forging ahead with…",
+        "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-11-20T21:28:48.000Z",
+        "publishedAt": "2026-12-01T23:09:56.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -68,14 +67,15 @@
       },
       {
         "id": "noticia-4",
-        "title": "Total Hypocrisy? Disney Sued Over Multiple Instances of Alleged Copyright Infringement on Social Media",
-        "summary": "LAA Music sues Disney over three copyrighted songs allegedly used across seven promotional social media clips for EPSN, Hulu, FX, and Disney Parks. On Tuesday, November 24, NFL agent Zac Hiller and his publishing company, LAA Music, filed a federal lawsuit against The Walt Disney Co., which was then shared with Digital…",
-        "url": "https://www.digitalmusicnews.com/2026/11/24/disney-social-media-copyright-infringement-lawsuit/",
+        "title": "Exclusive: Amazon Music Demands Publishers Disclose Their ‘Benchmark Agreements’ Amid Intensifying Phonorecords V Rate Proceeding",
+        "summary": "The motions to compel and subpoena are flying in the intensifying Phonorecords V proceeding, where Amazon Music is demanding documents concerning copyright owners’ “benchmark” licensing agreements. Here, the “copyright owners” are the National Music Publishers’ Association (NMPA) and the Nashville Songwriters Associati…",
+        "url": "https://www.digitalmusicnews.com/2026/11/30/phonorecords-v-amazon-music-benchmark-documents/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-11-24T11:44:58.000Z",
+        "publishedAt": "2026-12-01T03:34:58.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "licensing"
         ],
         "translated": false,
         "via": null
@@ -98,12 +98,12 @@
       },
       {
         "id": "noticia-6",
-        "title": "Eminem’s Publishers Add 108 Alleged AI Tracks to Suno Copyright Lawsuit",
+        "title": "Eminem’s Publisher Expands Suno Copyright Lawsuit With 108 More AI-Generated Songs",
         "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWNnNTJMOGJkZThQZS1QdWlGaUtoNXZqblItYmhyUGo3aTdBZnh6NmNiQkp5cGx2RXVqUTlmOE84Rk16V1YwdnNQa1htNEMxazFUbGxxS3U2a1YyVDFlZXI2LWhoVEE5elZlMWlxQ0xlejNZa1BZZ0dUSTNlQVczSUFnM19xYlRWXzJlczFhdEFsSmZnYWJzcjFOVU1kNnNjTUE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "V 101.9 Charlotte",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnltY1Vhb0VVUmpfWFh6bHVEWGpNX1lyVTFZcE5xbjd6NjZFWE1ZZlBoVXBIOWs1OUNuQk50SEZCZmtBMXMzTWRscTluNXBxLXRua2tIdFVLeTNuaEVEakpTdFozcnhaS1A4M24xc3B5ZW5VYV9lZ2FBSWlTRi02RlY0UmxuWnlqTktTd0pMVEcxUHJ2RFE0Skt1eE04THRfallSNUZ2NkxJQ3k1UGt3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "RouteNote",
         "domain": "news.google.com",
-        "publishedAt": "2026-11-24T21:09:05.000Z",
+        "publishedAt": "2026-11-23T09:32:25.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -113,17 +113,17 @@
       },
       {
         "id": "noticia-7",
-        "title": "Federal Judge Rejects Dismissal Motion in Warner Music v. Designer Shoe Warehouse — As a Subpoena Sub-Dispute Boils Over",
-        "summary": "A federal judge has officially rejected Designer Shoe Warehouse’s push to dismiss a substantial portion of Warner Music’s social-media-focused copyright infringement lawsuit. DSW parent Designer Brands quietly submitted that dismissal motion back in May, after a number of Warner Music Group (WMG) subsidiaries fired off…",
-        "url": "https://www.digitalmusicnews.com/2026/11/24/warner-music-designer-shoe-warehouse-lawsuit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-11-25T03:35:05.000Z",
+        "title": "¿Hasta dónde se reconocerán los derechos de autor en la música creada con IA? La KOMCA revisa sus criterios",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sLTlwUExyYTFaSlpaVWt4c0Jtb1BFbGNZanIyWHdCdGhaN1RfbTh0NEJ0cVE4Mk1fZ0xrM3VlSGNud3pjcnBlOGxLSWplQ3lJTHM2ZDFRTzFjVHdwRW1qOXZ3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "재경일보",
+        "domain": "news.google.com",
+        "publishedAt": "2026-11-30T08:55:15.000Z",
         "tags": [
-          "lawsuit"
+          "ai"
         ],
         "translated": false,
-        "via": null
+        "via": "Google News"
       },
       {
         "id": "noticia-8",
@@ -141,6 +141,20 @@
       },
       {
         "id": "noticia-9",
+        "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
+        "summary": "The German government wants AI companies to pay rightsholders for the content their systems generate. Source",
+        "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-01T19:45:14.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
         "title": "El 80 % pide etiquetar la música hecha con IA",
         "summary": "La segunda edición del barómetro de Deezer e Ipsos, del 17 de noviembre, sitúa en el 80 % la demanda de etiquetar la música hecha con IA, tanto la generada íntegramente como la asistida. El estudio cubre 9.000 adultos en 8 países; España no está en la muestra.",
         "url": "https://industriamusical.com/etiquetar-musica-hecha-ia-deezer-ipsos/?utm_source=rss&utm_medium=rss&utm_campaign=etiquetar-musica-hecha-ia-deezer-ipsos",
@@ -156,7 +170,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-11",
         "title": "Inauguran el foro “Inteligencia Artificial: La Música, los Derechos de Autor, Retos y Posibilidades”",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUczN3Y3MVU3NTJadEkzS3luNC1xSjZHZXl5TEhHM2VOcExkeWM1dnJUSzIwekM1UHo4QzJoNV8zcXlYcmN6bEJ5R1FwY2xxTy1OR0RRUUJiWTFsckhkY0tjLVUwdXZOd3NfN3lRSjRXcjJoZjNmazJvd2MyYklNaGlsMkNNZjhXOTVINDFKQnJDaDgwNjN6TFVLcU1ZNkpIUTh1QW1ySGVHX2huVVc0cUs5M0hJVEpzZUtaZk91ODRlaUFJOFUtZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -170,7 +184,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-12",
         "title": "Aussie MPs’ new AI proposals “disguise” pro-big tech copyright reforms as “a favour to creators”, says ARIA boss",
         "summary": "Australian MPs have published a report on AI, which talks about the need to protect creators and rightsholders, but also proposes significant copyright reforms to provide “the certainty necessary” for AI companies. The music industry says no such reforms are required, accusing MPs of “gaslighting”",
         "url": "https://completemusicupdate.com/aussie-mps-new-ai-proposals-disguise-pro-big-tech-copyright-reforms-as-a-favour-to-creators-says-aria-boss/",
@@ -182,26 +196,11 @@
         ],
         "translated": false,
         "via": null
-      },
-      {
-        "id": "noticia-12",
-        "title": "The MBW Podcast: Warner’s Big Year, Tidal’s AI Ban, and What 2027 Holds",
-        "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
-        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-ep-1-2026/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-11-30T15:35:10.000Z",
-        "tags": [
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": null
       }
     ],
     "tip": {
-      "title": "Guarda evidencia de la fecha de creación",
-      "body": "Un correo a ti mismo con el archivo adjunto, un repositorio con historial o un servicio de sellado de tiempo cuestan poco y construyen una línea de tiempo defendible."
+      "title": "Registra antes de publicar, no después",
+      "body": "El registro de tu obra no crea el derecho de autor —ese nace con la creación— pero sí te da la prueba con fecha cierta que vale en un juicio. Regístrala antes de subirla a plataformas, no cuando ya tengas el problema."
     }
   },
   "en": {
@@ -225,27 +224,26 @@
       },
       {
         "id": "noticia-2",
-        "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
-        "summary": "In the world where some are trying to legitimize AI music, some are trying to help those making the songs get paid. Enter the AI Music Rights Organization, a new alternative to publishing companies including the American Society of Composers, Authors and Publishers and BMI for AI music creators to register their songs…",
-        "url": "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/",
-        "source": "Variety",
-        "domain": "variety.com",
-        "publishedAt": "2026-11-30T17:32:26.000Z",
+        "title": "Three Years Later, Sony Music and Zayn Malik Officially Settle ‘Better’ Copyright Infringement Lawsuit",
+        "summary": "Following more than three years of litigation – and eight months after purportedly reaching a settlement in principle – Formal Entertainment has ended its “Better” copyright infringement dispute with Sony Music and former One Direction member Zayn Malik. District Judge Consuelo B. Marshall officially dismissed the suit…",
+        "url": "https://www.digitalmusicnews.com/2026/11/30/zayn-malik-better-lawsuit-settlement/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-01T05:00:49.000Z",
         "tags": [
-          "ai",
-          "licensing"
+          "lawsuit"
         ],
         "translated": false,
         "via": null
       },
       {
         "id": "noticia-3",
-        "title": "Eminem Publisher Eight Mile Style Files Amended Suno Copyright and DMCA Suit, Adding 100+ Allegedly Infringing Outputs — ‘Lose Yourself,’ ‘Without Me,’ and More",
-        "summary": "Suno is facing yet another expanded copyright infringement lawsuit – this time from Eminem publisher Eight Mile Style, which has joined Elvis Presley Enterprises, Reservoir, and others in bolstering its high-stakes claims. Eight Mile made the amended action official yesterday, less than two weeks after initially suing…",
-        "url": "https://www.digitalmusicnews.com/2026/11/20/eight-mile-style-v-suno-amended-suit/",
+        "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
+        "summary": "A federal judge orders Udio to produce “prompt and output logs” from its genAI platform by December 18 in the long-running case filed by Sony Music. Universal Music Group and Warner Music Group previously forged agreements with generative AI music platform Udio, but Sony Music Entertainment has been forging ahead with…",
+        "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-11-20T21:28:48.000Z",
+        "publishedAt": "2026-12-01T23:09:56.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -255,14 +253,15 @@
       },
       {
         "id": "noticia-4",
-        "title": "Total Hypocrisy? Disney Sued Over Multiple Instances of Alleged Copyright Infringement on Social Media",
-        "summary": "LAA Music sues Disney over three copyrighted songs allegedly used across seven promotional social media clips for EPSN, Hulu, FX, and Disney Parks. On Tuesday, November 24, NFL agent Zac Hiller and his publishing company, LAA Music, filed a federal lawsuit against The Walt Disney Co., which was then shared with Digital…",
-        "url": "https://www.digitalmusicnews.com/2026/11/24/disney-social-media-copyright-infringement-lawsuit/",
+        "title": "Exclusive: Amazon Music Demands Publishers Disclose Their ‘Benchmark Agreements’ Amid Intensifying Phonorecords V Rate Proceeding",
+        "summary": "The motions to compel and subpoena are flying in the intensifying Phonorecords V proceeding, where Amazon Music is demanding documents concerning copyright owners’ “benchmark” licensing agreements. Here, the “copyright owners” are the National Music Publishers’ Association (NMPA) and the Nashville Songwriters Associati…",
+        "url": "https://www.digitalmusicnews.com/2026/11/30/phonorecords-v-amazon-music-benchmark-documents/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-11-24T11:44:58.000Z",
+        "publishedAt": "2026-12-01T03:34:58.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "licensing"
         ],
         "translated": false,
         "via": null
@@ -285,12 +284,12 @@
       },
       {
         "id": "noticia-6",
-        "title": "Eminem’s Publishers Add 108 Alleged AI Tracks to Suno Copyright Lawsuit",
+        "title": "Eminem’s Publisher Expands Suno Copyright Lawsuit With 108 More AI-Generated Songs",
         "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWNnNTJMOGJkZThQZS1QdWlGaUtoNXZqblItYmhyUGo3aTdBZnh6NmNiQkp5cGx2RXVqUTlmOE84Rk16V1YwdnNQa1htNEMxazFUbGxxS3U2a1YyVDFlZXI2LWhoVEE5elZlMWlxQ0xlejNZa1BZZ0dUSTNlQVczSUFnM19xYlRWXzJlczFhdEFsSmZnYWJzcjFOVU1kNnNjTUE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "V 101.9 Charlotte",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnltY1Vhb0VVUmpfWFh6bHVEWGpNX1lyVTFZcE5xbjd6NjZFWE1ZZlBoVXBIOWs1OUNuQk50SEZCZmtBMXMzTWRscTluNXBxLXRua2tIdFVLeTNuaEVEakpTdFozcnhaS1A4M24xc3B5ZW5VYV9lZ2FBSWlTRi02RlY0UmxuWnlqTktTd0pMVEcxUHJ2RFE0Skt1eE04THRfallSNUZ2NkxJQ3k1UGt3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "RouteNote",
         "domain": "news.google.com",
-        "publishedAt": "2026-11-24T21:09:05.000Z",
+        "publishedAt": "2026-11-23T09:32:25.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -300,17 +299,17 @@
       },
       {
         "id": "noticia-7",
-        "title": "Federal Judge Rejects Dismissal Motion in Warner Music v. Designer Shoe Warehouse — As a Subpoena Sub-Dispute Boils Over",
-        "summary": "A federal judge has officially rejected Designer Shoe Warehouse’s push to dismiss a substantial portion of Warner Music’s social-media-focused copyright infringement lawsuit. DSW parent Designer Brands quietly submitted that dismissal motion back in May, after a number of Warner Music Group (WMG) subsidiaries fired off…",
-        "url": "https://www.digitalmusicnews.com/2026/11/24/warner-music-designer-shoe-warehouse-lawsuit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-11-25T03:35:05.000Z",
+        "title": "¿Hasta dónde se reconocerán los derechos de autor en la música creada con IA? La KOMCA revisa sus criterios",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sLTlwUExyYTFaSlpaVWt4c0Jtb1BFbGNZanIyWHdCdGhaN1RfbTh0NEJ0cVE4Mk1fZ0xrM3VlSGNud3pjcnBlOGxLSWplQ3lJTHM2ZDFRTzFjVHdwRW1qOXZ3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "재경일보",
+        "domain": "news.google.com",
+        "publishedAt": "2026-11-30T08:55:15.000Z",
         "tags": [
-          "lawsuit"
+          "ai"
         ],
         "translated": false,
-        "via": null
+        "via": "Google News"
       },
       {
         "id": "noticia-8",
@@ -328,6 +327,20 @@
       },
       {
         "id": "noticia-9",
+        "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
+        "summary": "The German government wants AI companies to pay rightsholders for the content their systems generate. Source",
+        "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-01T19:45:14.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
         "title": "El 80 % pide etiquetar la música hecha con IA",
         "summary": "La segunda edición del barómetro de Deezer e Ipsos, del 17 de noviembre, sitúa en el 80 % la demanda de etiquetar la música hecha con IA, tanto la generada íntegramente como la asistida. El estudio cubre 9.000 adultos en 8 países; España no está en la muestra.",
         "url": "https://industriamusical.com/etiquetar-musica-hecha-ia-deezer-ipsos/?utm_source=rss&utm_medium=rss&utm_campaign=etiquetar-musica-hecha-ia-deezer-ipsos",
@@ -343,7 +356,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-11",
         "title": "Inauguran el foro “Inteligencia Artificial: La Música, los Derechos de Autor, Retos y Posibilidades”",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUczN3Y3MVU3NTJadEkzS3luNC1xSjZHZXl5TEhHM2VOcExkeWM1dnJUSzIwekM1UHo4QzJoNV8zcXlYcmN6bEJ5R1FwY2xxTy1OR0RRUUJiWTFsckhkY0tjLVUwdXZOd3NfN3lRSjRXcjJoZjNmazJvd2MyYklNaGlsMkNNZjhXOTVINDFKQnJDaDgwNjN6TFVLcU1ZNkpIUTh1QW1ySGVHX2huVVc0cUs5M0hJVEpzZUtaZk91ODRlaUFJOFUtZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -357,7 +370,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-12",
         "title": "Aussie MPs’ new AI proposals “disguise” pro-big tech copyright reforms as “a favour to creators”, says ARIA boss",
         "summary": "Australian MPs have published a report on AI, which talks about the need to protect creators and rightsholders, but also proposes significant copyright reforms to provide “the certainty necessary” for AI companies. The music industry says no such reforms are required, accusing MPs of “gaslighting”",
         "url": "https://completemusicupdate.com/aussie-mps-new-ai-proposals-disguise-pro-big-tech-copyright-reforms-as-a-favour-to-creators-says-aria-boss/",
@@ -369,26 +382,11 @@
         ],
         "translated": false,
         "via": null
-      },
-      {
-        "id": "noticia-12",
-        "title": "The MBW Podcast: Warner’s Big Year, Tidal’s AI Ban, and What 2027 Holds",
-        "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
-        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-ep-1-2026/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-11-30T15:35:10.000Z",
-        "tags": [
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": null
       }
     ],
     "tip": {
-      "title": "Keep evidence of your creation date",
-      "body": "An email to yourself with the file attached, a repository with history, or a timestamping service cost little and build a defensible timeline."
+      "title": "Register before you release, not after",
+      "body": "Registration doesn't create your copyright —that exists from the moment of creation— but it gives you dated proof that holds up in court. Register before uploading to platforms, not after trouble shows up."
     }
   }
 }
