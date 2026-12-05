@@ -1,16 +1,18 @@
 {
-  "lastUpdated": "2026-12-04T09:54:26.106Z",
+  "lastUpdated": "2026-12-05T01:43:22.601Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
-    "itemCount": 11,
+    "itemCount": 12,
     "sources": [
+      "Billboard",
       "Complete Music Update",
       "Digital Music News",
-      "Industria Musical",
+      "KarloBag.eu",
       "Music Ally",
-      "USA Today"
+      "Music Business Worldwide",
+      "Variety"
     ],
-    "verifiedLinks": 11,
+    "verifiedLinks": 12,
     "aiTranslated": 0,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
@@ -20,6 +22,21 @@
     "items": [
       {
         "id": "noticia-1",
+        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+        "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
+        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T17:29:59.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
         "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18th in Sony Music Legal Battle",
         "summary": "After a string of discovery delays, a federal judge has now ordered Udio to produce “prompt and output logs” from its genAI platform by December 18th in the long-running case filed by Sony Music. The disclosure could constitute critical evidence supporting Sony’s claims of mass-copyright infringement. Universal Music G…",
         "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
@@ -34,28 +51,13 @@
         "via": null
       },
       {
-        "id": "noticia-2",
+        "id": "noticia-3",
         "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
         "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
         "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
         "source": "Complete Music Update",
         "domain": "completemusicupdate.com",
         "publishedAt": "2026-12-03T15:58:45.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-3",
-        "title": "PRS for Music joins Suno lawsuit with A-Ha, Oasis and Wham! receipts",
-        "summary": "It’s just over a year since Danish collecting society Koda sued Suno, accusing it of training on copyrighted works without permission. Now the UK’s PRS for Music has joined the lawsuit – complete with some musical receipts.",
-        "url": "https://musically.com/2026/12/03/prs-for-music-joins-suno-lawsuit-with-a-ha-oasis-and-wham-receipts/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-03T12:30:00.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -80,6 +82,21 @@
       },
       {
         "id": "noticia-5",
+        "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
+        "summary": "PRS for Music has officially joined Koda’s lawsuit against Suno, which is now accused of generating unauthorized “Last Christmas,” “Wonderwall,” “Take On Me,” and “Fix You” soundalike outputs. Koda and PRS reached out with word of the bolstered infringement action, which the Danish CMO set in motion 13 months ago. As w…",
+        "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-03T20:31:52.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
         "title": "Exclusive: Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
         "summary": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label. Washington, D.C.-born Gill submitted the multifaceted complaint to a California federal court yesterday, naming UMG…",
         "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/",
@@ -93,35 +110,51 @@
         "via": null
       },
       {
-        "id": "noticia-6",
-        "title": "Three Years Later, Sony Music and Zayn Malik Officially Settle ‘Better’ Copyright Infringement Lawsuit",
-        "summary": "Following more than three years of litigation – and eight months after purportedly reaching a settlement in principle – Formal Entertainment has ended its “Better” copyright infringement dispute with Sony Music and former One Direction member Zayn Malik. District Judge Consuelo B. Marshall officially dismissed the suit…",
-        "url": "https://www.digitalmusicnews.com/2026/11/30/zayn-malik-better-lawsuit-settlement/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-01T05:00:49.000Z",
+        "id": "noticia-7",
+        "title": "DistroKid challenges UMG copyright and AI music lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-04T17:55:57.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "ai"
         ],
         "translated": false,
-        "via": null
+        "via": "Google News"
       },
       {
-        "id": "noticia-7",
-        "title": "Taylor Swift talks AI music: ‘We still need guardrails and gatekeeping’",
-        "summary": "Taylor Swift has given a rare interview to The Hollywood Reporter, quizzed by an up-and-coming journalist named Julia Roberts (yes, THE Julia Roberts). Unsurprisingly there’s nothing on Vanity Fair’s recent ‘The Mastermind’ takedown, but there are some thoughts on AI.",
-        "url": "https://musically.com/2026/12/03/taylor-swift-talks-ai-music-we-still-need-guardrails-and-gatekeeping/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-03T13:30:00.000Z",
+        "id": "noticia-8",
+        "title": "La canción de IA de MEOMURU lidera Melon Top 100 y reabre el debate sobre los derechos de autor musicales",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0N0RFdxOHY5UmlMQnJoU2Njd3lxRy1FUmR4TUZ1b1FXNDB1VTFreWVycXB2Zmh3VnkwMDhzTWFPM1MycFVFNDdORkVoOGdkZkZvc2dWV296V3lJeHVxTjNMWnlJN0xoaVBBUFNrZVgxREg4Szc4M2NmbGpfSW44TllkUzNHYW5pV0FGODJ5MzVodElydmpKYVE3TFZOLTBOZ29sS3NvVUl5a25IMk1rX0NHblB4bnJH?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-03T12:45:25.000Z",
         "tags": [
           "ai"
         ],
         "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-9",
+        "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+        "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generated tracks will be removed from its subscription royalty pool,…",
+        "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+        "source": "Variety",
+        "domain": "variety.com",
+        "publishedAt": "2026-12-04T21:43:11.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-10",
         "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
         "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting societies, like Buma",
         "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
@@ -137,54 +170,38 @@
         "via": null
       },
       {
-        "id": "noticia-9",
-        "title": "Christmas carols on the festive menu for Apple Music… and Suno",
-        "summary": "Who’s ding-donging merrily on high this week? Apple Music for sure: it has just launched its 2026 ‘Carols Covered’ collection of Christmas songs.",
-        "url": "https://musically.com/2026/12/03/christmas-carols-on-the-festive-menu-for-apple-music-and-suno/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-03T13:30:00.000Z",
+        "id": "noticia-11",
+        "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
+        "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
+        "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
+        "source": "Billboard",
+        "domain": "billboard.com",
+        "publishedAt": "2026-12-04T23:57:15.000Z",
         "tags": [
-          "ai",
-          "streaming"
+          "lawsuit",
+          "ai"
         ],
         "translated": false,
         "via": null
       },
       {
-        "id": "noticia-10",
-        "title": "Olivia Rodrigo isn't a plagiarism threat. AI 'music' is | Opinion",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcEoyRjBUalhILXo1ZGFNTi1rX2c0bUdvdjlqRk1OMDJlU0NHUWNMTzdiY0s0U2NSbmc1akt2LXZpbTBKVWRKSDJMUF9qOTFFdnZGNE4zSmdQcmJQUFpfMFpkRDdiS2RUVnZHa1hHNXNva2xadG1SeGtGbzBocmtKbDgtV0NZX2pqaU85SHEyMHBNdVI5LU11OU9wZlZMS3V2YlBlZTJjMlNNZE16SUZpbEl1QS00ZGlYajc2QWNtM3Ztc3oyUndpQzY2aw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "USA Today",
-        "domain": "news.google.com",
-        "publishedAt": "2026-11-29T10:03:00.000Z",
+        "id": "noticia-12",
+        "title": "2026 AI Song Contest showcases creativity of human musicians",
+        "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
+        "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-04T12:30:00.000Z",
         "tags": [
           "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-11",
-        "title": "El 80 % pide etiquetar la música hecha con IA",
-        "summary": "La segunda edición del barómetro de Deezer e Ipsos, del 17 de noviembre, sitúa en el 80 % la demanda de etiquetar la música hecha con IA, tanto la generada íntegramente como la asistida. El estudio cubre 9.000 adultos en 8 países; España no está en la muestra.",
-        "url": "https://industriamusical.com/etiquetar-musica-hecha-ia-deezer-ipsos/?utm_source=rss&utm_medium=rss&utm_campaign=etiquetar-musica-hecha-ia-deezer-ipsos",
-        "source": "Industria Musical",
-        "domain": "industriamusical.com",
-        "publishedAt": "2026-11-30T13:45:40.000Z",
-        "tags": [
-          "lawsuit",
-          "ai",
-          "streaming"
         ],
         "translated": false,
         "via": null
       }
     ],
     "tip": {
-      "title": "Sample sin licencia no se arregla con 'menos de 7 segundos'",
-      "body": "No existe una cantidad de segundos legalmente segura. Cualquier fragmento reconocible puede ser infracción, y necesitas dos permisos: el de la grabación (sello) y el de la composición (editorial)."
+      "title": "Split sheet firmado el mismo día de la sesión",
+      "body": "Los porcentajes de autoría se pelean cuando la canción pega, no cuando se escribe. Firma el split sheet con todos los presentes antes de salir del estudio, aunque sean amigos."
     }
   },
   "en": {
@@ -193,6 +210,21 @@
     "items": [
       {
         "id": "noticia-1",
+        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+        "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
+        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T17:29:59.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
         "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18th in Sony Music Legal Battle",
         "summary": "After a string of discovery delays, a federal judge has now ordered Udio to produce “prompt and output logs” from its genAI platform by December 18th in the long-running case filed by Sony Music. The disclosure could constitute critical evidence supporting Sony’s claims of mass-copyright infringement. Universal Music G…",
         "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
@@ -207,28 +239,13 @@
         "via": null
       },
       {
-        "id": "noticia-2",
+        "id": "noticia-3",
         "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
         "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
         "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
         "source": "Complete Music Update",
         "domain": "completemusicupdate.com",
         "publishedAt": "2026-12-03T15:58:45.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-3",
-        "title": "PRS for Music joins Suno lawsuit with A-Ha, Oasis and Wham! receipts",
-        "summary": "It’s just over a year since Danish collecting society Koda sued Suno, accusing it of training on copyrighted works without permission. Now the UK’s PRS for Music has joined the lawsuit – complete with some musical receipts.",
-        "url": "https://musically.com/2026/12/03/prs-for-music-joins-suno-lawsuit-with-a-ha-oasis-and-wham-receipts/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-03T12:30:00.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -253,6 +270,21 @@
       },
       {
         "id": "noticia-5",
+        "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
+        "summary": "PRS for Music has officially joined Koda’s lawsuit against Suno, which is now accused of generating unauthorized “Last Christmas,” “Wonderwall,” “Take On Me,” and “Fix You” soundalike outputs. Koda and PRS reached out with word of the bolstered infringement action, which the Danish CMO set in motion 13 months ago. As w…",
+        "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-03T20:31:52.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
         "title": "Exclusive: Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
         "summary": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label. Washington, D.C.-born Gill submitted the multifaceted complaint to a California federal court yesterday, naming UMG…",
         "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/",
@@ -266,35 +298,51 @@
         "via": null
       },
       {
-        "id": "noticia-6",
-        "title": "Three Years Later, Sony Music and Zayn Malik Officially Settle ‘Better’ Copyright Infringement Lawsuit",
-        "summary": "Following more than three years of litigation – and eight months after purportedly reaching a settlement in principle – Formal Entertainment has ended its “Better” copyright infringement dispute with Sony Music and former One Direction member Zayn Malik. District Judge Consuelo B. Marshall officially dismissed the suit…",
-        "url": "https://www.digitalmusicnews.com/2026/11/30/zayn-malik-better-lawsuit-settlement/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-01T05:00:49.000Z",
+        "id": "noticia-7",
+        "title": "DistroKid challenges UMG copyright and AI music lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-04T17:55:57.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "ai"
         ],
         "translated": false,
-        "via": null
+        "via": "Google News"
       },
       {
-        "id": "noticia-7",
-        "title": "Taylor Swift talks AI music: ‘We still need guardrails and gatekeeping’",
-        "summary": "Taylor Swift has given a rare interview to The Hollywood Reporter, quizzed by an up-and-coming journalist named Julia Roberts (yes, THE Julia Roberts). Unsurprisingly there’s nothing on Vanity Fair’s recent ‘The Mastermind’ takedown, but there are some thoughts on AI.",
-        "url": "https://musically.com/2026/12/03/taylor-swift-talks-ai-music-we-still-need-guardrails-and-gatekeeping/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-03T13:30:00.000Z",
+        "id": "noticia-8",
+        "title": "La canción de IA de MEOMURU lidera Melon Top 100 y reabre el debate sobre los derechos de autor musicales",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0N0RFdxOHY5UmlMQnJoU2Njd3lxRy1FUmR4TUZ1b1FXNDB1VTFreWVycXB2Zmh3VnkwMDhzTWFPM1MycFVFNDdORkVoOGdkZkZvc2dWV296V3lJeHVxTjNMWnlJN0xoaVBBUFNrZVgxREg4Szc4M2NmbGpfSW44TllkUzNHYW5pV0FGODJ5MzVodElydmpKYVE3TFZOLTBOZ29sS3NvVUl5a25IMk1rX0NHblB4bnJH?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-03T12:45:25.000Z",
         "tags": [
           "ai"
         ],
         "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-9",
+        "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+        "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generated tracks will be removed from its subscription royalty pool,…",
+        "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+        "source": "Variety",
+        "domain": "variety.com",
+        "publishedAt": "2026-12-04T21:43:11.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-10",
         "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
         "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting societies, like Buma",
         "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
@@ -310,54 +358,38 @@
         "via": null
       },
       {
-        "id": "noticia-9",
-        "title": "Christmas carols on the festive menu for Apple Music… and Suno",
-        "summary": "Who’s ding-donging merrily on high this week? Apple Music for sure: it has just launched its 2026 ‘Carols Covered’ collection of Christmas songs.",
-        "url": "https://musically.com/2026/12/03/christmas-carols-on-the-festive-menu-for-apple-music-and-suno/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-03T13:30:00.000Z",
+        "id": "noticia-11",
+        "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
+        "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
+        "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
+        "source": "Billboard",
+        "domain": "billboard.com",
+        "publishedAt": "2026-12-04T23:57:15.000Z",
         "tags": [
-          "ai",
-          "streaming"
+          "lawsuit",
+          "ai"
         ],
         "translated": false,
         "via": null
       },
       {
-        "id": "noticia-10",
-        "title": "Olivia Rodrigo isn't a plagiarism threat. AI 'music' is | Opinion",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcEoyRjBUalhILXo1ZGFNTi1rX2c0bUdvdjlqRk1OMDJlU0NHUWNMTzdiY0s0U2NSbmc1akt2LXZpbTBKVWRKSDJMUF9qOTFFdnZGNE4zSmdQcmJQUFpfMFpkRDdiS2RUVnZHa1hHNXNva2xadG1SeGtGbzBocmtKbDgtV0NZX2pqaU85SHEyMHBNdVI5LU11OU9wZlZMS3V2YlBlZTJjMlNNZE16SUZpbEl1QS00ZGlYajc2QWNtM3Ztc3oyUndpQzY2aw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "USA Today",
-        "domain": "news.google.com",
-        "publishedAt": "2026-11-29T10:03:00.000Z",
+        "id": "noticia-12",
+        "title": "2026 AI Song Contest showcases creativity of human musicians",
+        "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
+        "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-04T12:30:00.000Z",
         "tags": [
           "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-11",
-        "title": "El 80 % pide etiquetar la música hecha con IA",
-        "summary": "La segunda edición del barómetro de Deezer e Ipsos, del 17 de noviembre, sitúa en el 80 % la demanda de etiquetar la música hecha con IA, tanto la generada íntegramente como la asistida. El estudio cubre 9.000 adultos en 8 países; España no está en la muestra.",
-        "url": "https://industriamusical.com/etiquetar-musica-hecha-ia-deezer-ipsos/?utm_source=rss&utm_medium=rss&utm_campaign=etiquetar-musica-hecha-ia-deezer-ipsos",
-        "source": "Industria Musical",
-        "domain": "industriamusical.com",
-        "publishedAt": "2026-11-30T13:45:40.000Z",
-        "tags": [
-          "lawsuit",
-          "ai",
-          "streaming"
         ],
         "translated": false,
         "via": null
       }
     ],
     "tip": {
-      "title": "There is no safe 'under 7 seconds' rule for samples",
-      "body": "No number of seconds is legally safe. Any recognizable fragment can infringe, and you need two clearances: the master recording (label) and the composition (publisher)."
+      "title": "Sign the split sheet the day of the session",
+      "body": "Songwriting splits get disputed when the song blows up, not when it's written. Sign a split sheet with everyone in the room before you leave the studio —even with friends."
     }
   }
 }
