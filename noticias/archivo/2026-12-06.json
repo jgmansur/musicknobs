@@ -1,0 +1,395 @@
+{
+  "lastUpdated": "2026-12-06T00:55:09.433Z",
+  "meta": {
+    "method": "rss-retrieval + link-verification + ai-translation",
+    "itemCount": 12,
+    "sources": [
+      "Complete Music Update",
+      "Digital Music News",
+      "KarloBag.eu",
+      "Music Ally",
+      "Music Business Worldwide"
+    ],
+    "verifiedLinks": 12,
+    "aiTranslated": 0,
+    "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
+  },
+  "es": {
+    "title": "Noticias de Copyright e Inteligencia Artificial",
+    "subtitle": "Notas publicadas por medios reales de la industria, con liga al artículo original. Sin noticias inventadas.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+        "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
+        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T17:29:59.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18th in Sony Music Legal Battle",
+        "summary": "After a string of discovery delays, a federal judge has now ordered Udio to produce “prompt and output logs” from its genAI platform by December 18th in the long-running case filed by Sony Music. The disclosure could constitute critical evidence supporting Sony’s claims of mass-copyright infringement. Universal Music G…",
+        "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-01T23:09:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
+        "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
+        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-03T15:58:45.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Judge declines to dismiss Suno publicity rights case, as sixteen more musicians join the legal battle",
+        "summary": "Earlier this week the Suno lawsuit that accuses the AI company of infringing the publicity rights of artists, instead of copyright, was expanded, with sixteen new musicians added as plaintiffs in an amended complaint. The judge has now also denied Suno’s motion to dismiss the original lawsuit",
+        "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-11-26T17:13:42.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
+        "summary": "PRS for Music has officially joined Koda’s lawsuit against Suno, which is now accused of generating unauthorized “Last Christmas,” “Wonderwall,” “Take On Me,” and “Fix You” soundalike outputs. Koda and PRS reached out with word of the bolstered infringement action, which the Danish CMO set in motion 13 months ago. As w…",
+        "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-03T20:31:52.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
+        "title": "Exclusive: Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
+        "summary": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label. Washington, D.C.-born Gill submitted the multifaceted complaint to a California federal court yesterday, naming UMG…",
+        "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-03T07:30:23.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "DistroKid challenges UMG copyright and AI music lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-04T17:55:57.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-8",
+        "title": "La canción de IA de MEOMURU lidera Melon Top 100 y reabre el debate sobre los derechos de autor musicales",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0N0RFdxOHY5UmlMQnJoU2Njd3lxRy1FUmR4TUZ1b1FXNDB1VTFreWVycXB2Zmh3VnkwMDhzTWFPM1MycFVFNDdORkVoOGdkZkZvc2dWV296V3lJeHVxTjNMWnlJN0xoaVBBUFNrZVgxREg4Szc4M2NmbGpfSW44TllkUzNHYW5pV0FGODJ5MzVodElydmpKYVE3TFZOLTBOZ29sS3NvVUl5a25IMk1rX0NHblB4bnJH?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-03T12:45:25.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-9",
+        "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
+        "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting societies, like Buma",
+        "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-11-30T17:11:47.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "2026 AI Song Contest showcases creativity of human musicians",
+        "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
+        "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-04T12:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+        "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
+        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-05T08:20:10.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
+        "summary": "The biggest headlines from the past few days... Source",
+        "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T13:54:37.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Trabajo por encargo: quién queda como autor se pacta por escrito",
+      "body": "Si produces para un cliente, define por contrato si cedes derechos, si conservas puntos de producción y si tu nombre aparece en los créditos. Sin contrato, la interpretación depende de la ley de cada país."
+    }
+  },
+  "en": {
+    "title": "Copyright & Artificial Intelligence News",
+    "subtitle": "Stories published by real industry outlets, each linked to its original article. No invented news.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+        "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
+        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T17:29:59.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18th in Sony Music Legal Battle",
+        "summary": "After a string of discovery delays, a federal judge has now ordered Udio to produce “prompt and output logs” from its genAI platform by December 18th in the long-running case filed by Sony Music. The disclosure could constitute critical evidence supporting Sony’s claims of mass-copyright infringement. Universal Music G…",
+        "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-01T23:09:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
+        "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
+        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-03T15:58:45.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Judge declines to dismiss Suno publicity rights case, as sixteen more musicians join the legal battle",
+        "summary": "Earlier this week the Suno lawsuit that accuses the AI company of infringing the publicity rights of artists, instead of copyright, was expanded, with sixteen new musicians added as plaintiffs in an amended complaint. The judge has now also denied Suno’s motion to dismiss the original lawsuit",
+        "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-11-26T17:13:42.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
+        "summary": "PRS for Music has officially joined Koda’s lawsuit against Suno, which is now accused of generating unauthorized “Last Christmas,” “Wonderwall,” “Take On Me,” and “Fix You” soundalike outputs. Koda and PRS reached out with word of the bolstered infringement action, which the Danish CMO set in motion 13 months ago. As w…",
+        "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-03T20:31:52.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
+        "title": "Exclusive: Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
+        "summary": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label. Washington, D.C.-born Gill submitted the multifaceted complaint to a California federal court yesterday, naming UMG…",
+        "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-03T07:30:23.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "DistroKid challenges UMG copyright and AI music lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-04T17:55:57.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-8",
+        "title": "La canción de IA de MEOMURU lidera Melon Top 100 y reabre el debate sobre los derechos de autor musicales",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0N0RFdxOHY5UmlMQnJoU2Njd3lxRy1FUmR4TUZ1b1FXNDB1VTFreWVycXB2Zmh3VnkwMDhzTWFPM1MycFVFNDdORkVoOGdkZkZvc2dWV296V3lJeHVxTjNMWnlJN0xoaVBBUFNrZVgxREg4Szc4M2NmbGpfSW44TllkUzNHYW5pV0FGODJ5MzVodElydmpKYVE3TFZOLTBOZ29sS3NvVUl5a25IMk1rX0NHblB4bnJH?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-03T12:45:25.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-9",
+        "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
+        "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting societies, like Buma",
+        "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-11-30T17:11:47.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "2026 AI Song Contest showcases creativity of human musicians",
+        "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
+        "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-04T12:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+        "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
+        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-05T08:20:10.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
+        "summary": "The biggest headlines from the past few days... Source",
+        "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T13:54:37.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Work for hire: put authorship in writing",
+      "body": "If you produce for a client, spell out in the contract whether you assign rights, keep producer points, and get credited. Without a contract, the outcome depends on each country's law."
+    }
+  }
+}

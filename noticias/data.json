@@ -1,16 +1,14 @@
 {
-  "lastUpdated": "2026-12-05T16:18:22.573Z",
+  "lastUpdated": "2026-12-06T00:55:09.433Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
-      "Billboard",
       "Complete Music Update",
       "Digital Music News",
       "KarloBag.eu",
       "Music Ally",
-      "Music Business Worldwide",
-      "Variety"
+      "Music Business Worldwide"
     ],
     "verifiedLinks": 12,
     "aiTranslated": 0,
@@ -140,21 +138,6 @@
       },
       {
         "id": "noticia-9",
-        "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
-        "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generated tracks will be removed from its subscription royalty pool,…",
-        "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
-        "source": "Variety",
-        "domain": "variety.com",
-        "publishedAt": "2026-12-04T21:43:11.000Z",
-        "tags": [
-          "ai",
-          "royalties"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-10",
         "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
         "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting societies, like Buma",
         "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
@@ -170,22 +153,7 @@
         "via": null
       },
       {
-        "id": "noticia-11",
-        "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
-        "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
-        "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
-        "source": "Billboard",
-        "domain": "billboard.com",
-        "publishedAt": "2026-12-04T23:57:15.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-12",
+        "id": "noticia-10",
         "title": "2026 AI Song Contest showcases creativity of human musicians",
         "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
         "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
@@ -197,11 +165,42 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+        "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
+        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-05T08:20:10.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
+        "summary": "The biggest headlines from the past few days... Source",
+        "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T13:54:37.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
       }
     ],
     "tip": {
-      "title": "Split sheet firmado el mismo día de la sesión",
-      "body": "Los porcentajes de autoría se pelean cuando la canción pega, no cuando se escribe. Firma el split sheet con todos los presentes antes de salir del estudio, aunque sean amigos."
+      "title": "Trabajo por encargo: quién queda como autor se pacta por escrito",
+      "body": "Si produces para un cliente, define por contrato si cedes derechos, si conservas puntos de producción y si tu nombre aparece en los créditos. Sin contrato, la interpretación depende de la ley de cada país."
     }
   },
   "en": {
@@ -328,21 +327,6 @@
       },
       {
         "id": "noticia-9",
-        "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
-        "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generated tracks will be removed from its subscription royalty pool,…",
-        "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
-        "source": "Variety",
-        "domain": "variety.com",
-        "publishedAt": "2026-12-04T21:43:11.000Z",
-        "tags": [
-          "ai",
-          "royalties"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-10",
         "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
         "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting societies, like Buma",
         "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
@@ -358,22 +342,7 @@
         "via": null
       },
       {
-        "id": "noticia-11",
-        "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
-        "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
-        "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
-        "source": "Billboard",
-        "domain": "billboard.com",
-        "publishedAt": "2026-12-04T23:57:15.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-12",
+        "id": "noticia-10",
         "title": "2026 AI Song Contest showcases creativity of human musicians",
         "summary": "If you’re looking for a bracing musical start to your Friday, try this live performance from GenAI collective Dadabots at the recent final of the AI Song Contest. It’s very much NOT someone standing on-stage with a laptop tapping a prompt into Suno.",
         "url": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
@@ -385,11 +354,42 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+        "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
+        "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-05T08:20:10.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
+        "summary": "The biggest headlines from the past few days... Source",
+        "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-04T13:54:37.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
       }
     ],
     "tip": {
-      "title": "Sign the split sheet the day of the session",
-      "body": "Songwriting splits get disputed when the song blows up, not when it's written. Sign a split sheet with everyone in the room before you leave the studio —even with friends."
+      "title": "Work for hire: put authorship in writing",
+      "body": "If you produce for a client, spell out in the contract whether you assign rights, keep producer points, and get credited. Without a contract, the outcome depends on each country's law."
     }
   }
 }
