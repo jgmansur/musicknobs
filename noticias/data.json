@@ -1,14 +1,15 @@
 {
-  "lastUpdated": "2026-12-07T20:42:18.341Z",
+  "lastUpdated": "2026-12-08T19:27:47.357Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
       "Complete Music Update",
       "Digital Music News",
+      "Industria Musical",
       "KarloBag.eu",
       "Music Ally",
-      "Music Business Worldwide",
+      "Superpower Daily",
       "Variety"
     ],
     "verifiedLinks": 12,
@@ -21,12 +22,12 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
-        "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
-        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-04T17:29:59.000Z",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-08T06:00:20.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -51,6 +52,20 @@
       },
       {
         "id": "noticia-3",
+        "title": "Mariah Carey Scores $600,000 in Legal Fees After Defeating ‘All I Want for Christmas Is You’ Copyright Infringement Lawsuit",
+        "summary": "Mariah Carey secures another big win in her “All I Want for Christmas Is You” legal battle, with a judge ordering the songwriters who sued her to pay her legal fees. Court documents reveal that a federal judge has ordered the songwriters who sued Mariah Carey over her holiday hit “All I Want for Christmas […]",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/mariah-carey-legal-fees-reimbursed/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-07T21:06:41.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
         "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
         "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
         "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
@@ -65,30 +80,16 @@
         "via": null
       },
       {
-        "id": "noticia-4",
-        "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
-        "summary": "PRS for Music has officially joined Koda’s lawsuit against Suno, which is now accused of generating unauthorized “Last Christmas,” “Wonderwall,” “Take On Me,” and “Fix You” soundalike outputs. Koda and PRS reached out with word of the bolstered infringement action, which the Danish CMO set in motion 13 months ago. As w…",
-        "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-03T20:31:52.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
         "id": "noticia-5",
-        "title": "Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
-        "summary": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label. Washington, D.C.-born Gill submitted the multifaceted complaint to a California federal court yesterday, naming UMG…",
-        "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-03T07:30:23.000Z",
+        "title": "Suno apoya el espíritu de YouTube y planea una insignia",
+        "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
+        "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-08T10:45:30.000Z",
         "tags": [
-          "lawsuit"
+          "ai",
+          "licensing"
         ],
         "translated": false,
         "via": null
@@ -110,18 +111,17 @@
       },
       {
         "id": "noticia-7",
-        "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
-        "summary": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets. Source",
-        "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-07T15:10:16.000Z",
+        "title": "PRS joins Danish copyright suit against Suno, adding Oasis and Coldplay songs as evidence",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQlo4WWFsdVpYVENsMHhUcFdoeDNJMHFiaWw3SmFqcWQ5bDdoc09UMjJJdWgtakVza2UwZEpWZGpYNDhZeW43Vmg4bHZITUhHclhjZGp0SlIyeE5vaUVWVEQtOHhGUXhuUlg5aG00aDhZZWxhbmNRZjBfVnNmdksyVTFQU291UEdCR3l2c1NjbFg2QlQ0UVZ5S0ZkT1RTaE53NklSbU9ZOXItT3pmWXVFRUNHbTNxLWxZTW9GdEU0OA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Superpower Daily",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-07T22:30:19.000Z",
         "tags": [
-          "lawsuit",
           "ai"
         ],
         "translated": false,
-        "via": null
+        "via": "Google News"
       },
       {
         "id": "noticia-8",
@@ -153,6 +153,20 @@
       },
       {
         "id": "noticia-10",
+        "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
+        "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is defined and labelled",
+        "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-08T17:40:42.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
         "title": "Music industry welcomes YouTube Music’s decision to demonetise AI-generated tracks",
         "summary": "YouTube has made three AI announcements, revealing it will stop allocating money from the YouTube Music royalty pool to fully AI-generated tracks, as well as unveiling a tool to help artists stop unapproved AI voice clones, and committing to label AI music across the entire YouTube platform",
         "url": "https://completemusicupdate.com/music-industry-welcomes-youtube-musics-decision-to-demonetise-ai-generated-tracks/",
@@ -168,38 +182,23 @@
         "via": null
       },
       {
-        "id": "noticia-11",
-        "title": "Suno to add ‘Liner Notes’ and ‘Human-Authored’ badges in coming weeks",
-        "summary": "Suno says it's fully behind YouTube's move to demonetise fully AI-generated music. Related: it has some new features to announce. The post is from Music Ally .",
-        "url": "https://musically.com/2026/12/07/suno-to-add-liner-notes-and-human-authored-labels-in-coming-weeks/",
+        "id": "noticia-12",
+        "title": "The Ivors songwriting awards toughen up rules on use of AI",
+        "summary": "Songwriters and composers body The Ivors Academy has opened entries for the 2027 edition of its awards ceremony The Ivors. The big news is that the rules on use of generative AI technology have been toughened up.",
+        "url": "https://musically.com/2026/12/08/the-ivors-songwriting-awards-toughen-up-rules-on-use-of-ai/",
         "source": "Music Ally",
         "domain": "musically.com",
-        "publishedAt": "2026-12-07T20:00:00.000Z",
+        "publishedAt": "2026-12-08T13:30:00.000Z",
         "tags": [
           "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-12",
-        "title": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
-        "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
-        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-07T17:50:54.000Z",
-        "tags": [
-          "ai",
-          "streaming"
         ],
         "translated": false,
         "via": null
       }
     ],
     "tip": {
-      "title": "Content ID no es lo mismo que ser dueño",
-      "body": "Que YouTube reclame un video a tu favor no prueba titularidad, y que no lo reclame no significa que puedas usar la obra. Content ID es un sistema privado de la plataforma, no una autoridad legal."
+      "title": "Voz clonada: el derecho en juego suele no ser el copyright",
+      "body": "Imitar la voz de un artista con IA rara vez es infracción de copyright de la canción; el reclamo típico va por derechos de imagen, voz y publicidad, que varían mucho entre jurisdicciones."
     }
   },
   "en": {
@@ -208,12 +207,12 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
-        "summary": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
-        "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-04T17:29:59.000Z",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-08T06:00:20.000Z",
         "tags": [
           "lawsuit",
           "ai"
@@ -238,6 +237,20 @@
       },
       {
         "id": "noticia-3",
+        "title": "Mariah Carey Scores $600,000 in Legal Fees After Defeating ‘All I Want for Christmas Is You’ Copyright Infringement Lawsuit",
+        "summary": "Mariah Carey secures another big win in her “All I Want for Christmas Is You” legal battle, with a judge ordering the songwriters who sued her to pay her legal fees. Court documents reveal that a federal judge has ordered the songwriters who sued Mariah Carey over her holiday hit “All I Want for Christmas […]",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/mariah-carey-legal-fees-reimbursed/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-07T21:06:41.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
         "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
         "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
         "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
@@ -252,30 +265,16 @@
         "via": null
       },
       {
-        "id": "noticia-4",
-        "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
-        "summary": "PRS for Music has officially joined Koda’s lawsuit against Suno, which is now accused of generating unauthorized “Last Christmas,” “Wonderwall,” “Take On Me,” and “Fix You” soundalike outputs. Koda and PRS reached out with word of the bolstered infringement action, which the Danish CMO set in motion 13 months ago. As w…",
-        "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-03T20:31:52.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
         "id": "noticia-5",
-        "title": "Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
-        "summary": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label. Washington, D.C.-born Gill submitted the multifaceted complaint to a California federal court yesterday, naming UMG…",
-        "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-03T07:30:23.000Z",
+        "title": "Suno apoya el espíritu de YouTube y planea una insignia",
+        "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
+        "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-08T10:45:30.000Z",
         "tags": [
-          "lawsuit"
+          "ai",
+          "licensing"
         ],
         "translated": false,
         "via": null
@@ -297,18 +296,17 @@
       },
       {
         "id": "noticia-7",
-        "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
-        "summary": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets. Source",
-        "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-07T15:10:16.000Z",
+        "title": "PRS joins Danish copyright suit against Suno, adding Oasis and Coldplay songs as evidence",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQlo4WWFsdVpYVENsMHhUcFdoeDNJMHFiaWw3SmFqcWQ5bDdoc09UMjJJdWgtakVza2UwZEpWZGpYNDhZeW43Vmg4bHZITUhHclhjZGp0SlIyeE5vaUVWVEQtOHhGUXhuUlg5aG00aDhZZWxhbmNRZjBfVnNmdksyVTFQU291UEdCR3l2c1NjbFg2QlQ0UVZ5S0ZkT1RTaE53NklSbU9ZOXItT3pmWXVFRUNHbTNxLWxZTW9GdEU0OA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Superpower Daily",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-07T22:30:19.000Z",
         "tags": [
-          "lawsuit",
           "ai"
         ],
         "translated": false,
-        "via": null
+        "via": "Google News"
       },
       {
         "id": "noticia-8",
@@ -340,6 +338,20 @@
       },
       {
         "id": "noticia-10",
+        "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
+        "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is defined and labelled",
+        "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-08T17:40:42.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
         "title": "Music industry welcomes YouTube Music’s decision to demonetise AI-generated tracks",
         "summary": "YouTube has made three AI announcements, revealing it will stop allocating money from the YouTube Music royalty pool to fully AI-generated tracks, as well as unveiling a tool to help artists stop unapproved AI voice clones, and committing to label AI music across the entire YouTube platform",
         "url": "https://completemusicupdate.com/music-industry-welcomes-youtube-musics-decision-to-demonetise-ai-generated-tracks/",
@@ -355,38 +367,23 @@
         "via": null
       },
       {
-        "id": "noticia-11",
-        "title": "Suno to add ‘Liner Notes’ and ‘Human-Authored’ badges in coming weeks",
-        "summary": "Suno says it's fully behind YouTube's move to demonetise fully AI-generated music. Related: it has some new features to announce. The post is from Music Ally .",
-        "url": "https://musically.com/2026/12/07/suno-to-add-liner-notes-and-human-authored-labels-in-coming-weeks/",
+        "id": "noticia-12",
+        "title": "The Ivors songwriting awards toughen up rules on use of AI",
+        "summary": "Songwriters and composers body The Ivors Academy has opened entries for the 2027 edition of its awards ceremony The Ivors. The big news is that the rules on use of generative AI technology have been toughened up.",
+        "url": "https://musically.com/2026/12/08/the-ivors-songwriting-awards-toughen-up-rules-on-use-of-ai/",
         "source": "Music Ally",
         "domain": "musically.com",
-        "publishedAt": "2026-12-07T20:00:00.000Z",
+        "publishedAt": "2026-12-08T13:30:00.000Z",
         "tags": [
           "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-12",
-        "title": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
-        "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
-        "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-07T17:50:54.000Z",
-        "tags": [
-          "ai",
-          "streaming"
         ],
         "translated": false,
         "via": null
       }
     ],
     "tip": {
-      "title": "Content ID is not proof of ownership",
-      "body": "A YouTube claim in your favor doesn't prove you own the work, and the absence of a claim doesn't mean you're cleared. Content ID is a private platform system, not a legal authority."
+      "title": "Cloned vocals: copyright is usually not the issue",
+      "body": "Mimicking an artist's voice with AI is rarely a copyright infringement of the song itself; claims typically run through name, image, voice and publicity rights, which vary widely by jurisdiction."
     }
   }
 }
