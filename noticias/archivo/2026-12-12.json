@@ -1,0 +1,383 @@
+{
+  "lastUpdated": "2026-12-12T00:24:16.202Z",
+  "meta": {
+    "method": "rss-retrieval + link-verification + ai-translation",
+    "itemCount": 12,
+    "sources": [
+      "Complete Music Update",
+      "Digital Music News",
+      "Industria Musical",
+      "KarloBag.eu",
+      "Music Ally",
+      "TorrentFreak",
+      "Variety"
+    ],
+    "verifiedLinks": 12,
+    "aiTranslated": 0,
+    "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
+  },
+  "es": {
+    "title": "Noticias de Copyright e Inteligencia Artificial",
+    "subtitle": "Notas publicadas por medios reales de la industria, con liga al artículo original. Sin noticias inventadas.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-08T06:00:20.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "What does the Getty Images / Stability AI ruling mean for music?",
+        "summary": "There has been a ruling in one of the prominent copyright battles between rightsholders and AI companies – Getty Images and Stability AI. The ruling, in the UK Court of Appeal, went in favour of the latter – as did a previous High Court ruling on the case in November 2025.",
+        "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Capitol Records, Sony Music, Kobalt Quietly Resolving Olivia Dean Copyright Infringement Case Involving a Bill Withers Classic",
+        "summary": "The copyright battle with Bill Withers’ publisher over Olivia Dean’s “I’ve Seen It” is headed for a seemingly amicable resolution according to a new court filing. The publisher of Bill Withers’ classic, “Just the Two of Us,” who sued Capitol Records and other labels over Olivia Dean’s “I’ve Seen It” is apparently heade…",
+        "url": "https://www.digitalmusicnews.com/2026/12/09/olivia-dean-copyright-case-resolved/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-10T03:00:33.000Z",
+        "tags": [
+          "lawsuit",
+          "legislation"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
+        "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
+        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-03T15:58:45.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "Mariah Carey Scores $600,000 in Legal Fees After Defeating ‘All I Want for Christmas Is You’ Copyright Infringement Lawsuit",
+        "summary": "Mariah Carey secures another big win in her “All I Want for Christmas Is You” legal battle, with a judge ordering the songwriters who sued her to pay her legal fees. Court documents reveal that a federal judge has ordered the songwriters who sued Mariah Carey over her holiday hit “All I Want for Christmas […]",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/mariah-carey-legal-fees-reimbursed/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-07T21:06:41.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
+        "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+        "summary": "Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter…",
+        "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+        "source": "Variety",
+        "domain": "variety.com",
+        "publishedAt": "2026-12-11T21:01:00.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "Suno apoya el espíritu de YouTube y planea una insignia",
+        "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
+        "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-08T10:45:30.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "DistroKid challenges UMG copyright and AI music lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-04T17:55:57.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-9",
+        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+        "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
+        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+        "source": "TorrentFreak",
+        "domain": "torrentfreak.com",
+        "publishedAt": "2026-12-09T09:25:33.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "Shazam, Google year-end lists reveal the songs and gigs Indians searched for in 2026",
+        "summary": "Three Pakistani songs, ‘Majboor’, ‘Safar’ and ‘Alfaaz’, were among the most Shazamed tracks in India during 2026, a list that also includes a controversial AI remake of a 2013 hit […] The post is from Music Ally .",
+        "url": "https://musically.com/2026/12/11/shazam-google-year-end-lists-reveal-the-songs-and-gigs-indians-searched-for-in-2026/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T06:01:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "El valor del copyright musical sube un 7,6 %, a 51.100 M$",
+        "summary": "El valor global del copyright musical creció un 7,6 % en 2025 hasta los 51.100 millones de dólares, según el informe de Will Page, que mide datos de 2025.",
+        "url": "https://industriamusical.com/valor-copyright-musical-crece-2025-will-page/?utm_source=rss&utm_medium=rss&utm_campaign=valor-copyright-musical-crece-2025-will-page",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-09T20:11:29.000Z",
+        "tags": [],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
+        "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is defined and labelled",
+        "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-08T17:40:42.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Los covers necesitan licencia aunque des crédito",
+      "body": "Acreditar al autor no sustituye la licencia. Para publicar un cover en plataformas necesitas la licencia mecánica correspondiente, y para usarlo en video, además, la sincronización."
+    }
+  },
+  "en": {
+    "title": "Copyright & Artificial Intelligence News",
+    "subtitle": "Stories published by real industry outlets, each linked to its original article. No invented news.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-08T06:00:20.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "What does the Getty Images / Stability AI ruling mean for music?",
+        "summary": "There has been a ruling in one of the prominent copyright battles between rightsholders and AI companies – Getty Images and Stability AI. The ruling, in the UK Court of Appeal, went in favour of the latter – as did a previous High Court ruling on the case in November 2025.",
+        "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Capitol Records, Sony Music, Kobalt Quietly Resolving Olivia Dean Copyright Infringement Case Involving a Bill Withers Classic",
+        "summary": "The copyright battle with Bill Withers’ publisher over Olivia Dean’s “I’ve Seen It” is headed for a seemingly amicable resolution according to a new court filing. The publisher of Bill Withers’ classic, “Just the Two of Us,” who sued Capitol Records and other labels over Olivia Dean’s “I’ve Seen It” is apparently heade…",
+        "url": "https://www.digitalmusicnews.com/2026/12/09/olivia-dean-copyright-case-resolved/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-10T03:00:33.000Z",
+        "tags": [
+          "lawsuit",
+          "legislation"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
+        "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
+        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-03T15:58:45.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "Mariah Carey Scores $600,000 in Legal Fees After Defeating ‘All I Want for Christmas Is You’ Copyright Infringement Lawsuit",
+        "summary": "Mariah Carey secures another big win in her “All I Want for Christmas Is You” legal battle, with a judge ordering the songwriters who sued her to pay her legal fees. Court documents reveal that a federal judge has ordered the songwriters who sued Mariah Carey over her holiday hit “All I Want for Christmas […]",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/mariah-carey-legal-fees-reimbursed/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-07T21:06:41.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
+        "title": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
+        "summary": "Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar” for sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” In the suit, reviewed by Variety and first reported by Billboard, attorneys for Gotye (real name Wouter…",
+        "url": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
+        "source": "Variety",
+        "domain": "variety.com",
+        "publishedAt": "2026-12-11T21:01:00.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "Suno apoya el espíritu de YouTube y planea una insignia",
+        "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
+        "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-08T10:45:30.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "DistroKid challenges UMG copyright and AI music lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "KarloBag.eu",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-04T17:55:57.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-9",
+        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+        "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
+        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+        "source": "TorrentFreak",
+        "domain": "torrentfreak.com",
+        "publishedAt": "2026-12-09T09:25:33.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "Shazam, Google year-end lists reveal the songs and gigs Indians searched for in 2026",
+        "summary": "Three Pakistani songs, ‘Majboor’, ‘Safar’ and ‘Alfaaz’, were among the most Shazamed tracks in India during 2026, a list that also includes a controversial AI remake of a 2013 hit […] The post is from Music Ally .",
+        "url": "https://musically.com/2026/12/11/shazam-google-year-end-lists-reveal-the-songs-and-gigs-indians-searched-for-in-2026/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T06:01:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "El valor del copyright musical sube un 7,6 %, a 51.100 M$",
+        "summary": "El valor global del copyright musical creció un 7,6 % en 2025 hasta los 51.100 millones de dólares, según el informe de Will Page, que mide datos de 2025.",
+        "url": "https://industriamusical.com/valor-copyright-musical-crece-2025-will-page/?utm_source=rss&utm_medium=rss&utm_campaign=valor-copyright-musical-crece-2025-will-page",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-09T20:11:29.000Z",
+        "tags": [],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
+        "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is defined and labelled",
+        "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-08T17:40:42.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Covers need a license even if you give credit",
+      "body": "Crediting the songwriter is not a license. Releasing a cover on platforms requires a mechanical license, and using it in a video also requires a sync license."
+    }
+  }
+}
