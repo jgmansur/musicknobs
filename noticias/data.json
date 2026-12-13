@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T23:01:23.953Z",
+  "lastUpdated": "2026-12-13T22:45:33.510Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
@@ -81,21 +81,6 @@
       },
       {
         "id": "noticia-5",
-        "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
-        "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
-        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
-        "source": "Complete Music Update",
-        "domain": "completemusicupdate.com",
-        "publishedAt": "2026-12-03T15:58:45.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-6",
         "title": "Suno apoya el espíritu de YouTube y planea una insignia",
         "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
         "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
@@ -110,7 +95,7 @@
         "via": null
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-6",
         "title": "DistroKid challenges UMG copyright and AI music lawsuit",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -125,7 +110,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-7",
         "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
         "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
         "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
@@ -139,7 +124,7 @@
         "via": null
       },
       {
-        "id": "noticia-9",
+        "id": "noticia-8",
         "title": "Shazam, Google year-end lists reveal the songs and gigs Indians searched for in 2026",
         "summary": "Three Pakistani songs, ‘Majboor’, ‘Safar’ and ‘Alfaaz’, were among the most Shazamed tracks in India during 2026, a list that also includes a controversial AI remake of a 2013 hit […] The post is from Music Ally .",
         "url": "https://musically.com/2026/12/11/shazam-google-year-end-lists-reveal-the-songs-and-gigs-indians-searched-for-in-2026/",
@@ -153,7 +138,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-9",
         "title": "El valor del copyright musical sube un 7,6 %, a 51.100 M$",
         "summary": "El valor global del copyright musical creció un 7,6 % en 2025 hasta los 51.100 millones de dólares, según el informe de Will Page, que mide datos de 2025.",
         "url": "https://industriamusical.com/valor-copyright-musical-crece-2025-will-page/?utm_source=rss&utm_medium=rss&utm_campaign=valor-copyright-musical-crece-2025-will-page",
@@ -165,7 +150,7 @@
         "via": null
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-10",
         "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
         "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is defined and labelled",
         "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
@@ -179,7 +164,7 @@
         "via": null
       },
       {
-        "id": "noticia-12",
+        "id": "noticia-11",
         "title": "Music industry welcomes YouTube Music’s decision to demonetise AI-generated tracks",
         "summary": "YouTube has made three AI announcements, revealing it will stop allocating money from the YouTube Music royalty pool to fully AI-generated tracks, as well as unveiling a tool to help artists stop unapproved AI voice clones, and committing to label AI music across the entire YouTube platform",
         "url": "https://completemusicupdate.com/music-industry-welcomes-youtube-musics-decision-to-demonetise-ai-generated-tracks/",
@@ -193,11 +178,25 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Landr opens up ‘Fair Trade AI’ to artists on other distributors",
+        "summary": "Landr launched its 'Fair Trade AI' program in July 2024 as a way for artists using its distribution service to opt in to have their music used to train AI tools – sharing in any future revenues from those tools.",
+        "url": "https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T13:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
       }
     ],
     "tip": {
-      "title": "Los covers necesitan licencia aunque des crédito",
-      "body": "Acreditar al autor no sustituye la licencia. Para publicar un cover en plataformas necesitas la licencia mecánica correspondiente, y para usarlo en video, además, la sincronización."
+      "title": "Metadata incompleta es dinero que se queda en el limbo",
+      "body": "ISRC, ISWC, nombres legales completos y porcentajes correctos determinan a quién le pagan. Un solo campo mal escrito manda tus regalías a la bolsa de no identificados."
     }
   },
   "en": {
@@ -266,21 +265,6 @@
       },
       {
         "id": "noticia-5",
-        "title": "PRS joins Denmark’s Koda in its legal battle against Suno’s “parasitic product”",
-        "summary": "PRS has announced it is joining its Danish counterpart Koda in its lawsuit against Suno. Suno is accused of infringing the copyrights of both collecting societies’ members, with the evidence against the AI company now also included Suno-generated rip offs of A-ha, Coldplay, Oasis and Wham!",
-        "url": "https://completemusicupdate.com/prs-joins-denmarks-koda-in-its-legal-battle-against-sunos-parasitic-product/",
-        "source": "Complete Music Update",
-        "domain": "completemusicupdate.com",
-        "publishedAt": "2026-12-03T15:58:45.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-6",
         "title": "Suno apoya el espíritu de YouTube y planea una insignia",
         "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
         "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
@@ -295,7 +279,7 @@
         "via": null
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-6",
         "title": "DistroKid challenges UMG copyright and AI music lawsuit",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOXzR6ejhqT2RlUWR3Y3pZU21vQ1NIWFBRQ2txRmpnRFRhSTR1OHRGRU45WldrVThtc21wR2VNeEFWQVFueEZsZW9KMkJXbnYwaHJpX0NicWZ2ZURSMGdSc19yZ09qcUFTQjFER0FZQXZZX1p4azJocTJ5S1VJVlRJVDRmNHdGdHg0UjUxZjVSRGpucTQyVm0ydUZ6Nk1XNHU1VmpKNTIxaHB3YVJMeEVYZXdhTGhseVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -310,7 +294,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-7",
         "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
         "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
         "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
@@ -324,7 +308,7 @@
         "via": null
       },
       {
-        "id": "noticia-9",
+        "id": "noticia-8",
         "title": "Shazam, Google year-end lists reveal the songs and gigs Indians searched for in 2026",
         "summary": "Three Pakistani songs, ‘Majboor’, ‘Safar’ and ‘Alfaaz’, were among the most Shazamed tracks in India during 2026, a list that also includes a controversial AI remake of a 2013 hit […] The post is from Music Ally .",
         "url": "https://musically.com/2026/12/11/shazam-google-year-end-lists-reveal-the-songs-and-gigs-indians-searched-for-in-2026/",
@@ -338,7 +322,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-9",
         "title": "El valor del copyright musical sube un 7,6 %, a 51.100 M$",
         "summary": "El valor global del copyright musical creció un 7,6 % en 2025 hasta los 51.100 millones de dólares, según el informe de Will Page, que mide datos de 2025.",
         "url": "https://industriamusical.com/valor-copyright-musical-crece-2025-will-page/?utm_source=rss&utm_medium=rss&utm_campaign=valor-copyright-musical-crece-2025-will-page",
@@ -350,7 +334,7 @@
         "via": null
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-10",
         "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
         "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is defined and labelled",
         "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
@@ -364,7 +348,7 @@
         "via": null
       },
       {
-        "id": "noticia-12",
+        "id": "noticia-11",
         "title": "Music industry welcomes YouTube Music’s decision to demonetise AI-generated tracks",
         "summary": "YouTube has made three AI announcements, revealing it will stop allocating money from the YouTube Music royalty pool to fully AI-generated tracks, as well as unveiling a tool to help artists stop unapproved AI voice clones, and committing to label AI music across the entire YouTube platform",
         "url": "https://completemusicupdate.com/music-industry-welcomes-youtube-musics-decision-to-demonetise-ai-generated-tracks/",
@@ -378,11 +362,25 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Landr opens up ‘Fair Trade AI’ to artists on other distributors",
+        "summary": "Landr launched its 'Fair Trade AI' program in July 2024 as a way for artists using its distribution service to opt in to have their music used to train AI tools – sharing in any future revenues from those tools.",
+        "url": "https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T13:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
       }
     ],
     "tip": {
-      "title": "Covers need a license even if you give credit",
-      "body": "Crediting the songwriter is not a license. Releasing a cover on platforms requires a mechanical license, and using it in a video also requires a sync license."
+      "title": "Incomplete metadata means money left unclaimed",
+      "body": "ISRC, ISWC, full legal names and correct splits decide who gets paid. A single mistyped field sends your royalties into the unidentified pool."
     }
   }
 }
