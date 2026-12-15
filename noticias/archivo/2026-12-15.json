@@ -1,0 +1,388 @@
+{
+  "lastUpdated": "2026-12-15T03:28:58.418Z",
+  "meta": {
+    "method": "rss-retrieval + link-verification + ai-translation",
+    "itemCount": 12,
+    "sources": [
+      "Complete Music Update",
+      "Digital Music News",
+      "Industria Musical",
+      "Instagram",
+      "Music Ally",
+      "Music Business Worldwide",
+      "Rolling Stone",
+      "Sherafy.com"
+    ],
+    "verifiedLinks": 12,
+    "aiTranslated": 0,
+    "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
+  },
+  "es": {
+    "title": "Noticias de Copyright e Inteligencia Artificial",
+    "subtitle": "Notas publicadas por medios reales de la industria, con liga al artículo original. Sin noticias inventadas.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-08T06:00:20.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "What does the Getty Images / Stability AI ruling mean for music?",
+        "summary": "There has been a ruling in one of the prominent copyright battles between rightsholders and AI companies – Getty Images and Stability AI. The ruling, in the UK Court of Appeal, went in favour of the latter – as did a previous High Court ruling on the case in November 2025.",
+        "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
+        "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
+        "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-11T09:10:13.000Z",
+        "tags": [
+          "lawsuit",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Capitol Records, Sony Music, Kobalt Quietly Resolving Olivia Dean Copyright Infringement Case Involving a Bill Withers Classic",
+        "summary": "The copyright battle with Bill Withers’ publisher over Olivia Dean’s “I’ve Seen It” is headed for a seemingly amicable resolution according to a new court filing. The publisher of Bill Withers’ classic, “Just the Two of Us,” who sued Capitol Records and other labels over Olivia Dean’s “I’ve Seen It” is apparently heade…",
+        "url": "https://www.digitalmusicnews.com/2026/12/09/olivia-dean-copyright-case-resolved/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-10T03:00:33.000Z",
+        "tags": [
+          "lawsuit",
+          "legislation"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit",
+        "summary": "The complaint alleged that Yes used a composition by fellow prog-rock musician Riz Story without permission for their 2021 single “Dare to Know”",
+        "url": "https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/",
+        "source": "Rolling Stone",
+        "domain": "rollingstone.com",
+        "publishedAt": "2026-12-14T23:33:20.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
+        "title": "Records label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
+        "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-14T16:35:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
+        "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-14T18:17:02.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "Everything We Know About Gotye Versus Doechii",
+        "summary": "The Australian musician's team has brought a copyright infringement claim against the rapper's 2025 hit \"Anxiety\"",
+        "url": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
+        "source": "Rolling Stone",
+        "domain": "rollingstone.com",
+        "publishedAt": "2026-12-14T21:29:46.000Z",
+        "tags": [],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+        "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
+        "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Instagram",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T18:40:57.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-11",
+        "title": "Can Gotye Sue Doechii for Sampling a Song He Sampled Himself? The $10 Million Anxiety Lawsuit Explained",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9haDVQcXdiSEQtam8zTHk1eXlyWW1USlJxNk1pZ0p2WUc3VkdQdlNtRHAzNkFkRjR2NHl0bGkwQmI4RTFub3ZFWXlaMlNKZ0lHdXV1YXZaWGxhVXVlSFoyYmZOcm85cVNBcHJCUk1ZbjVOYVQzQUp2RA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Sherafy.com",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T10:26:30.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-12",
+        "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
+        "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source",
+        "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-14T12:21:51.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Antes de firmar, revisa la reversión de derechos",
+      "body": "La pregunta clave de cualquier contrato no es cuánto te dan hoy, sino cuándo y cómo recuperas tu obra. Si no hay cláusula de reversión, estás cediendo por el plazo completo."
+    }
+  },
+  "en": {
+    "title": "Copyright & Artificial Intelligence News",
+    "subtitle": "Stories published by real industry outlets, each linked to its original article. No invented news.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
+        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-08T06:00:20.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "What does the Getty Images / Stability AI ruling mean for music?",
+        "summary": "There has been a ruling in one of the prominent copyright battles between rightsholders and AI companies – Getty Images and Stability AI. The ruling, in the UK Court of Appeal, went in favour of the latter – as did a previous High Court ruling on the case in November 2025.",
+        "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
+        "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
+        "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-11T09:10:13.000Z",
+        "tags": [
+          "lawsuit",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Capitol Records, Sony Music, Kobalt Quietly Resolving Olivia Dean Copyright Infringement Case Involving a Bill Withers Classic",
+        "summary": "The copyright battle with Bill Withers’ publisher over Olivia Dean’s “I’ve Seen It” is headed for a seemingly amicable resolution according to a new court filing. The publisher of Bill Withers’ classic, “Just the Two of Us,” who sued Capitol Records and other labels over Olivia Dean’s “I’ve Seen It” is apparently heade…",
+        "url": "https://www.digitalmusicnews.com/2026/12/09/olivia-dean-copyright-case-resolved/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-10T03:00:33.000Z",
+        "tags": [
+          "lawsuit",
+          "legislation"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit",
+        "summary": "The complaint alleged that Yes used a composition by fellow prog-rock musician Riz Story without permission for their 2021 single “Dare to Know”",
+        "url": "https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/",
+        "source": "Rolling Stone",
+        "domain": "rollingstone.com",
+        "publishedAt": "2026-12-14T23:33:20.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
+        "title": "Records label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
+        "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-14T16:35:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
+        "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-14T18:17:02.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "Everything We Know About Gotye Versus Doechii",
+        "summary": "The Australian musician's team has brought a copyright infringement claim against the rapper's 2025 hit \"Anxiety\"",
+        "url": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
+        "source": "Rolling Stone",
+        "domain": "rollingstone.com",
+        "publishedAt": "2026-12-14T21:29:46.000Z",
+        "tags": [],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+        "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
+        "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Instagram",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T18:40:57.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-11",
+        "title": "Can Gotye Sue Doechii for Sampling a Song He Sampled Himself? The $10 Million Anxiety Lawsuit Explained",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9haDVQcXdiSEQtam8zTHk1eXlyWW1USlJxNk1pZ0p2WUc3VkdQdlNtRHAzNkFkRjR2NHl0bGkwQmI4RTFub3ZFWXlaMlNKZ0lHdXV1YXZaWGxhVXVlSFoyYmZOcm85cVNBcHJCUk1ZbjVOYVQzQUp2RA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Sherafy.com",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T10:26:30.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-12",
+        "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
+        "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source",
+        "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-14T12:21:51.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Before signing, check the reversion clause",
+      "body": "The key question in any deal isn't what you get today —it's when and how you get your work back. With no reversion clause, you're assigning for the full term."
+    }
+  }
+}
