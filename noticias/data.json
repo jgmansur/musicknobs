@@ -1,18 +1,20 @@
 {
-  "lastUpdated": "2026-12-16T02:54:14.383Z",
+  "lastUpdated": "2026-12-16T17:54:11.592Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
-    "itemCount": 10,
+    "itemCount": 12,
     "sources": [
+      "Billboard",
       "Complete Music Update",
+      "Industria Musical",
       "Instagram",
-      "Mercado Negro",
+      "Livemint",
       "Music Ally",
       "Music Business Worldwide",
-      "TorrentFreak",
+      "Variety",
       "Vietnam.vn"
     ],
-    "verifiedLinks": 10,
+    "verifiedLinks": 12,
     "aiTranslated": 0,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
@@ -22,6 +24,34 @@
     "items": [
       {
         "id": "noticia-1",
+        "title": "Doechii and TDE Respond to Gotye’s $10 Million Lawsuit Over ‘Somebody That I Used to Know’ Sample Used in ‘Anxiety’",
+        "summary": "Doechii and her label, Top Dawg Entertainment, have responded to singer-songwriter Gotye’s $10 million copyright lawsuit filed last week in which he claims he hasn’t received a “single dollar” for the rapper sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” The lawsuit names Doechii, TDE and…",
+        "url": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/",
+        "source": "Variety",
+        "domain": "variety.com",
+        "publishedAt": "2026-12-16T15:14:11.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit",
+        "summary": "Universal Music Group‘s Capitol Records says it is “committed to achieving an amicable resolution” to Gotye‘s copyright lawsuit over the sample in Doechii‘s Anxiety. Doechii’s label, Top Dawg Entertainment (TDE), also issued a statement on Wednesday (December 16), claiming that Capitol was “solely responsible” for payi…",
+        "url": "https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-16T17:05:19.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
         "title": "Suno user sues the music industry over AI-music labels and bans",
         "summary": "Mark Grissom, one of Suno’s growing community of music creators, has filed a lawsuit naming US industry bodies the RIAA, A2IM and the Recording Academy as well as Suno, Tidal, Apple, YouTube and union SAG-Aftra.",
         "url": "https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/",
@@ -37,7 +67,23 @@
         "via": null
       },
       {
-        "id": "noticia-2",
+        "id": "noticia-4",
+        "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Livemint",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T07:43:47.000Z",
+        "tags": [
+          "lawsuit",
+          "royalties",
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-5",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
         "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
@@ -53,7 +99,7 @@
         "via": null
       },
       {
-        "id": "noticia-3",
+        "id": "noticia-6",
         "title": "Derechos de autor del artista en la era de la IA",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -67,13 +113,13 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-4",
-        "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
-        "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
-        "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "id": "noticia-7",
+        "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
+        "summary": "Suno says v6.1 keeps quality steadier through longer songs and follows prompts more closely, at no extra cost to subscribers. Source",
+        "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-16T11:43:08.000Z",
         "tags": [
           "ai"
         ],
@@ -81,7 +127,37 @@
         "via": null
       },
       {
-        "id": "noticia-5",
+        "id": "noticia-8",
+        "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
+        "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-14T18:17:02.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "Apple Music rolls out ‘Selfie Sing’ feature and tests AI search",
+        "summary": "Apple has added a new feature to Apple Music Sing, the karaoke mode it launched in December 2022. 'Selfie Sing' enables people to film themselves singing along to a song, and is now available to users.",
+        "url": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-16T13:30:00.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
         "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -96,76 +172,34 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-6",
-        "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
-        "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source",
-        "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-14T12:21:51.000Z",
+        "id": "noticia-11",
+        "title": "Suno apoya el espíritu de YouTube y planea una insignia",
+        "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
+        "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-08T10:45:30.000Z",
         "tags": [
+          "ai",
           "licensing"
         ],
         "translated": false,
         "via": null
       },
       {
-        "id": "noticia-7",
-        "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
-        "summary": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over. Source",
-        "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-15T18:14:11.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-8",
-        "title": "BBC’s chart show won’t play AI protest song ‘Touched by the BBC’",
-        "summary": "British broadcaster the BBC is fending off criticism of its decision not to play a satirical, AI-generated song attacking potential proposals to extend its licensing fee to cover video-streaming services on its weekly chart show.",
-        "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "id": "noticia-12",
+        "title": "How Payments From Spotify’s AI Music Remix Product Will Work",
+        "summary": "According to emails obtained by Billboard, the AI product will offer three forms of compensation: training, prompt reference and streaming.",
+        "url": "https://www.billboard.com/pro/how-payments-from-spotify-ai-remixing-will-work/",
+        "source": "Billboard",
+        "domain": "billboard.com",
+        "publishedAt": "2026-12-16T17:18:23.000Z",
         "tags": [
           "ai",
-          "licensing",
           "streaming"
         ],
         "translated": false,
         "via": null
-      },
-      {
-        "id": "noticia-9",
-        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
-        "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
-        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
-        "source": "TorrentFreak",
-        "domain": "torrentfreak.com",
-        "publishedAt": "2026-12-09T09:25:33.000Z",
-        "tags": [
-          "lawsuit"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-10",
-        "title": "YouTube dejará de monetizar la música creada con IA para “favorecer artistas humanos”",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wNV9zYndUdDk5bmJXRlhodnZQSlE0bkdQVkZGZE5nTmwyTGFDS2hqZS16R2thbGdHbG4wTVVlWkdKWk1VMTJmTi1uLTVfZ3NvQ1FQTDViaGI1WWZ6NVFIRDZiUmlFcE9EZkRraGg2VTU2b1d2OTJYclJzSQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Mercado Negro",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-15T20:30:49.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
       }
     ],
     "tip": {
@@ -179,6 +213,34 @@
     "items": [
       {
         "id": "noticia-1",
+        "title": "Doechii and TDE Respond to Gotye’s $10 Million Lawsuit Over ‘Somebody That I Used to Know’ Sample Used in ‘Anxiety’",
+        "summary": "Doechii and her label, Top Dawg Entertainment, have responded to singer-songwriter Gotye’s $10 million copyright lawsuit filed last week in which he claims he hasn’t received a “single dollar” for the rapper sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxiety.” The lawsuit names Doechii, TDE and…",
+        "url": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/",
+        "source": "Variety",
+        "domain": "variety.com",
+        "publishedAt": "2026-12-16T15:14:11.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit",
+        "summary": "Universal Music Group‘s Capitol Records says it is “committed to achieving an amicable resolution” to Gotye‘s copyright lawsuit over the sample in Doechii‘s Anxiety. Doechii’s label, Top Dawg Entertainment (TDE), also issued a statement on Wednesday (December 16), claiming that Capitol was “solely responsible” for payi…",
+        "url": "https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-16T17:05:19.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
         "title": "Suno user sues the music industry over AI-music labels and bans",
         "summary": "Mark Grissom, one of Suno’s growing community of music creators, has filed a lawsuit naming US industry bodies the RIAA, A2IM and the Recording Academy as well as Suno, Tidal, Apple, YouTube and union SAG-Aftra.",
         "url": "https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/",
@@ -194,7 +256,23 @@
         "via": null
       },
       {
-        "id": "noticia-2",
+        "id": "noticia-4",
+        "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Livemint",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T07:43:47.000Z",
+        "tags": [
+          "lawsuit",
+          "royalties",
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-5",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
         "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
@@ -210,7 +288,7 @@
         "via": null
       },
       {
-        "id": "noticia-3",
+        "id": "noticia-6",
         "title": "Derechos de autor del artista en la era de la IA",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -224,13 +302,13 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-4",
-        "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
-        "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
-        "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "id": "noticia-7",
+        "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
+        "summary": "Suno says v6.1 keeps quality steadier through longer songs and follows prompts more closely, at no extra cost to subscribers. Source",
+        "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-16T11:43:08.000Z",
         "tags": [
           "ai"
         ],
@@ -238,7 +316,37 @@
         "via": null
       },
       {
-        "id": "noticia-5",
+        "id": "noticia-8",
+        "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
+        "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-14T18:17:02.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "Apple Music rolls out ‘Selfie Sing’ feature and tests AI search",
+        "summary": "Apple has added a new feature to Apple Music Sing, the karaoke mode it launched in December 2022. 'Selfie Sing' enables people to film themselves singing along to a song, and is now available to users.",
+        "url": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-16T13:30:00.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
         "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -253,76 +361,34 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-6",
-        "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
-        "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source",
-        "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-14T12:21:51.000Z",
+        "id": "noticia-11",
+        "title": "Suno apoya el espíritu de YouTube y planea una insignia",
+        "summary": "Suno, la plataforma de creación musical con inteligencia artificial (IA) valorada en 5.400 millones de dólares, ha dicho que está de acuerdo con «el espíritu» de la decisión de YouTube de excluir…",
+        "url": "https://industriamusical.com/suno-apoya-espiritu-youtube-insignia-autoria-humana/?utm_source=rss&utm_medium=rss&utm_campaign=suno-apoya-espiritu-youtube-insignia-autoria-humana",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-08T10:45:30.000Z",
         "tags": [
+          "ai",
           "licensing"
         ],
         "translated": false,
         "via": null
       },
       {
-        "id": "noticia-7",
-        "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
-        "summary": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over. Source",
-        "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-15T18:14:11.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-8",
-        "title": "BBC’s chart show won’t play AI protest song ‘Touched by the BBC’",
-        "summary": "British broadcaster the BBC is fending off criticism of its decision not to play a satirical, AI-generated song attacking potential proposals to extend its licensing fee to cover video-streaming services on its weekly chart show.",
-        "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
-        "source": "Music Ally",
-        "domain": "musically.com",
-        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "id": "noticia-12",
+        "title": "How Payments From Spotify’s AI Music Remix Product Will Work",
+        "summary": "According to emails obtained by Billboard, the AI product will offer three forms of compensation: training, prompt reference and streaming.",
+        "url": "https://www.billboard.com/pro/how-payments-from-spotify-ai-remixing-will-work/",
+        "source": "Billboard",
+        "domain": "billboard.com",
+        "publishedAt": "2026-12-16T17:18:23.000Z",
         "tags": [
           "ai",
-          "licensing",
           "streaming"
         ],
         "translated": false,
         "via": null
-      },
-      {
-        "id": "noticia-9",
-        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
-        "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
-        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
-        "source": "TorrentFreak",
-        "domain": "torrentfreak.com",
-        "publishedAt": "2026-12-09T09:25:33.000Z",
-        "tags": [
-          "lawsuit"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-10",
-        "title": "YouTube dejará de monetizar la música creada con IA para “favorecer artistas humanos”",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wNV9zYndUdDk5bmJXRlhodnZQSlE0bkdQVkZGZE5nTmwyTGFDS2hqZS16R2thbGdHbG4wTVVlWkdKWk1VMTJmTi1uLTVfZ3NvQ1FQTDViaGI1WWZ6NVFIRDZiUmlFcE9EZkRraGg2VTU2b1d2OTJYclJzSQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Mercado Negro",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-15T20:30:49.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
       }
     ],
     "tip": {
