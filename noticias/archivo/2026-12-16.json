@@ -1,0 +1,333 @@
+{
+  "lastUpdated": "2026-12-16T02:54:14.383Z",
+  "meta": {
+    "method": "rss-retrieval + link-verification + ai-translation",
+    "itemCount": 10,
+    "sources": [
+      "Complete Music Update",
+      "Instagram",
+      "Mercado Negro",
+      "Music Ally",
+      "Music Business Worldwide",
+      "TorrentFreak",
+      "Vietnam.vn"
+    ],
+    "verifiedLinks": 10,
+    "aiTranslated": 0,
+    "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
+  },
+  "es": {
+    "title": "Noticias de Copyright e Inteligencia Artificial",
+    "subtitle": "Notas publicadas por medios reales de la industria, con liga al artículo original. Sin noticias inventadas.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Suno user sues the music industry over AI-music labels and bans",
+        "summary": "Mark Grissom, one of Suno’s growing community of music creators, has filed a lawsuit naming US industry bodies the RIAA, A2IM and the Recording Academy as well as Suno, Tidal, Apple, YouTube and union SAG-Aftra.",
+        "url": "https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-15T13:30:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
+        "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-14T16:35:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Derechos de autor del artista en la era de la IA",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Vietnam.vn",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-15T03:32:04.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-4",
+        "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+        "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
+        "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Instagram",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T18:40:57.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
+        "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
+        "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source",
+        "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-14T12:21:51.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
+        "summary": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over. Source",
+        "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-15T18:14:11.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "BBC’s chart show won’t play AI protest song ‘Touched by the BBC’",
+        "summary": "British broadcaster the BBC is fending off criticism of its decision not to play a satirical, AI-generated song attacking potential proposals to extend its licensing fee to cover video-streaming services on its weekly chart show.",
+        "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "tags": [
+          "ai",
+          "licensing",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+        "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
+        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+        "source": "TorrentFreak",
+        "domain": "torrentfreak.com",
+        "publishedAt": "2026-12-09T09:25:33.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "YouTube dejará de monetizar la música creada con IA para “favorecer artistas humanos”",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wNV9zYndUdDk5bmJXRlhodnZQSlE0bkdQVkZGZE5nTmwyTGFDS2hqZS16R2thbGdHbG4wTVVlWkdKWk1VMTJmTi1uLTVfZ3NvQ1FQTDViaGI1WWZ6NVFIRDZiUmlFcE9EZkRraGg2VTU2b1d2OTJYclJzSQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Mercado Negro",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-15T20:30:49.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      }
+    ],
+    "tip": {
+      "title": "Registra antes de publicar, no después",
+      "body": "El registro de tu obra no crea el derecho de autor —ese nace con la creación— pero sí te da la prueba con fecha cierta que vale en un juicio. Regístrala antes de subirla a plataformas, no cuando ya tengas el problema."
+    }
+  },
+  "en": {
+    "title": "Copyright & Artificial Intelligence News",
+    "subtitle": "Stories published by real industry outlets, each linked to its original article. No invented news.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Suno user sues the music industry over AI-music labels and bans",
+        "summary": "Mark Grissom, one of Suno’s growing community of music creators, has filed a lawsuit naming US industry bodies the RIAA, A2IM and the Recording Academy as well as Suno, Tidal, Apple, YouTube and union SAG-Aftra.",
+        "url": "https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-15T13:30:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
+        "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-14T16:35:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Derechos de autor del artista en la era de la IA",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Vietnam.vn",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-15T03:32:04.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-4",
+        "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+        "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
+        "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Instagram",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T18:40:57.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
+        "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
+        "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact. Source",
+        "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-14T12:21:51.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
+        "summary": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over. Source",
+        "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-15T18:14:11.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "BBC’s chart show won’t play AI protest song ‘Touched by the BBC’",
+        "summary": "British broadcaster the BBC is fending off criticism of its decision not to play a satirical, AI-generated song attacking potential proposals to extend its licensing fee to cover video-streaming services on its weekly chart show.",
+        "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-14T13:30:00.000Z",
+        "tags": [
+          "ai",
+          "licensing",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+        "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit posts in which users sa…",
+        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+        "source": "TorrentFreak",
+        "domain": "torrentfreak.com",
+        "publishedAt": "2026-12-09T09:25:33.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "YouTube dejará de monetizar la música creada con IA para “favorecer artistas humanos”",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wNV9zYndUdDk5bmJXRlhodnZQSlE0bkdQVkZGZE5nTmwyTGFDS2hqZS16R2thbGdHbG4wTVVlWkdKWk1VMTJmTi1uLTVfZ3NvQ1FQTDViaGI1WWZ6NVFIRDZiUmlFcE9EZkRraGg2VTU2b1d2OTJYclJzSQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Mercado Negro",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-15T20:30:49.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      }
+    ],
+    "tip": {
+      "title": "Register before you release, not after",
+      "body": "Registration doesn't create your copyright —that exists from the moment of creation— but it gives you dated proof that holds up in court. Register before uploading to platforms, not after trouble shows up."
+    }
+  }
+}
