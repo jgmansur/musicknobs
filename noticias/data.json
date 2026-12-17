@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T14:13:00.120Z",
+  "lastUpdated": "2026-12-17T22:44:38.633Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
@@ -11,11 +11,12 @@
       "Livemint",
       "Music Ally",
       "Music Business Worldwide",
-      "Variety",
+      "Storyboard18",
+      "The Economic Times",
       "Vietnam.vn"
     ],
     "verifiedLinks": 12,
-    "aiTranslated": 11,
+    "aiTranslated": 0,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
   "es": {
@@ -24,8 +25,8 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "El artista electrónico Zanther demanda a Udio por DMCA e infracción de derechos de autor, citando múltiples salidas similares de 2026",
-        "summary": "Indie electronic artist Zanther, real name Zachary Bishop, filed a DMCA and copyright infringement lawsuit in an Iowa federal court against Udio, alleging the platform scraped his music and used it to create unauthorized soundalike outputs. The complaint is presented as straightforward.",
+        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
         "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -34,13 +35,13 @@
           "lawsuit",
           "ai"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-2",
-        "title": "Gotye demanda a Doechii, Universal Music y Top Dawg por muestra no autorizada de ‘Anxiety’: ‘Caso de infracción de derechos de autor tan claro como pueden ser’",
-        "summary": "Gotye, also known as Wouter De Backer, sued Universal Music, Top Dawg Entertainment and rapper Doechii, alleging they sampled his 2011 hit “Somebody That I Used to Know” in the song “Anxiety” without a license. He calls the case a straightforward copyright infringement.",
+        "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
+        "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
         "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -49,13 +50,13 @@
           "lawsuit",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-3",
-        "title": "Músico demanda a la RIAA, A2IM, Suno, YouTube y otras grandes del sector por prohibición y desmonetización de música asistida por IA",
-        "summary": "Alabama songwriter Mark Grissom filed a $180 million federal antitrust lawsuit alleging that the RIAA, major streaming platforms and Suno operate a market‑exclusion scheme that conspires to demonetize and ban AI‑assisted music. He frames the action as a fight against powerful industry entities.",
+        "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
+        "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
         "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -65,27 +66,13 @@
           "ai",
           "streaming"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-4",
-        "title": "Doechii y TDE responden a la demanda de $10 millones de Gotye por muestra de ‘Somebody That I Used to Know’ en ‘Anxiety’",
-        "summary": "Doechii y Top Dawg Entertainment emitieron una respuesta a la demanda de Gotye de $10 millones, que alega que la rapera no recibió compensación por usar la canción de 2011 “Somebody That I Used to Know” en su tema “Anxiety”. La demanda también nombra a Universal como parte demandada.",
-        "url": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/",
-        "source": "Variety",
-        "domain": "variety.com",
-        "publishedAt": "2026-12-16T15:14:11.000Z",
-        "tags": [
-          "lawsuit"
-        ],
-        "translated": true,
-        "via": null
-      },
-      {
-        "id": "noticia-5",
-        "title": "Sony, Universal, Warner y T‑Series buscan revertir sentencia india que favoreció a OpenAI en entrenamiento de IA",
-        "summary": "Sony, Universal, Warner y T‑Series han presentado documentos judiciales para intentar anular una decisión de un tribunal indio que favoreció el entrenamiento de IA por parte de OpenAI. Las compañías sostienen que la sentencia pone en riesgo los ingresos por licencias musicales y los ingresos de los artistas en la India.",
+        "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
+        "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India Source",
         "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
         "source": "Music Business Worldwide",
         "domain": "musicbusinessworldwide.com",
@@ -95,13 +82,13 @@
           "ai",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-6",
-        "title": "Sentencia del Tribunal Supremo: los hoteles deben obtener licencia de derechos de autor musical separada para la TV por cable en habitaciones y pagar regalías",
-        "summary": "The Supreme Court decided that hotels are required to secure a distinct music copyright licence for cable television provided in guest rooms and to pay the associated royalties under the ruling.",
+        "id": "noticia-5",
+        "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
         "source": "Livemint",
         "domain": "news.google.com",
@@ -111,13 +98,13 @@
           "royalties",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-7",
-        "title": "Usuario de Suno denuncia que los ‘controladores de la industria’ operan un ‘esquema de exclusión del mercado’ para desplazar a creadores de IA",
-        "summary": "Un creador musical que usa Suno presentó una demanda contra organismos comerciales de la industria y plataformas de streaming, alegando que sus definiciones de música IA y decisiones de desmonetizar pistas IA constituyen un esquema de exclusión del mercado que perjudica sus producciones asistidas por IA.",
+        "id": "noticia-6",
+        "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
         "source": "Complete Music Update",
         "domain": "completemusicupdate.com",
@@ -127,13 +114,13 @@
           "ai",
           "streaming"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-7",
         "title": "Derechos de autor del artista en la era de la IA",
-        "summary": "El artículo analiza cómo la inteligencia artificial afecta los derechos de autor de los artistas, explorando desafíos legales y consideraciones para la protección de la creatividad en la era digital.",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
         "source": "Vietnam.vn",
         "domain": "news.google.com",
@@ -141,27 +128,13 @@
         "tags": [
           "ai"
         ],
-        "translated": true,
+        "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-9",
-        "title": "Suno lanza modelos de música IA v6.1 tras quejas de ‘audio apagado’",
-        "summary": "Suno released version 6.1 of its AI music models, addressing user complaints about muffled audio. The update promises steadier quality on longer tracks, tighter adherence to prompts, and no additional cost for subscribers.",
-        "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-16T11:43:08.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": true,
-        "via": null
-      },
-      {
-        "id": "noticia-10",
+        "id": "noticia-8",
         "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
-        "summary": "La directora general de la SGAE informó que varios comercios y gimnasios están cancelando sus licencias tradicionales para reproducir música generada mediante inteligencia artificial, lo que indica un cambio en la forma de obtener contenidos musicales.",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
         "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
         "source": "Industria Musical",
         "domain": "industriamusical.com",
@@ -170,13 +143,13 @@
           "ai",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-11",
-        "title": "Ley de derechos de autor en India 2026: sentencias históricas, IA, regalías musicales y el futuro de la propiedad digital",
-        "summary": "El artículo revisa decisiones clave de derecho de autor en India hasta 2026, centrándose en implicaciones de IA, estructuras de regalías musicales y cuestiones emergentes sobre la propiedad digital, resaltando cómo los fallos recientes moldean el panorama legal para los creadores.",
+        "id": "noticia-9",
+        "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
         "source": "Legal Service India",
         "domain": "news.google.com",
@@ -185,11 +158,11 @@
           "ai",
           "royalties"
         ],
-        "translated": true,
+        "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-12",
+        "id": "noticia-10",
         "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
         "summary": "Spotify’s upcoming AI tool for fan-made remixes and covers will pay musicians (via their rightsholders) in three ways, according to a report by Billboard, the details of which have been confirmed by the streaming service.",
         "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
@@ -203,6 +176,34 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "SC rules hotels need separate licence to play copyrighted music on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2pHTTlxZWNaMmJIbHdqdmFvTlExeUhxSEE0bEFFdVVkblZsbDdXU1dONWF6NkxYVjNUR2R6RFBEN2R0LW9wTFpSWGEzeGs2d3pfNFJsYnFlUVlpS2kyT0haVUN2RmxPRklQNGI3eE94dFpBX2FlMU01ZUN0WVVvZzBKSDhnWnZ3bTcyS2c3WWFiT3YwdnZIWTMtV19YZlJ6Z1ltT3hPcUhQdDQ2dE04am5SUlNXNGN3aTh6NEp4bC1OSVFNNnRIX2NNcDQ1NnJPQmVrSmdFa9IB3AFBVV95cUxOUUhtSTM5LUF1ZWJQTmR3eE85bS1KWnVoQnE1QkcxY0F5a3dNY2tkMzE2NjhZdXp2a2JtMlpmWndRSTI1Mi1MbUlPSzZZakNaR3Q4azRiUk5vMTRFTmdUNXUyTG9taHlUS0tELUI5Z0U3dU9sVzJ6cjY1YjdEZVI4QTk2cm55dzBTb0ZvazhsMjVHOGFocl9pX1gyZ3V6YzVlNTVWOGprMW1VM2gxU3VTd2ZxUFhRNEVfbzRsajJ5X2xlNUVwNGtxeGhwUGliZXRXYmw1eUZnV2JaRW4x?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "The Economic Times",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T19:46:40.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-12",
+        "title": "SC upholds order requiring hotels to obtain copyright licences for music played on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdlh1THFVQXVRNnY1ZzVKUVhwMlU1ZnJZM2h1bVh4UWJQNXFSNHEwWV9qTHc3UWJ2akx2YWxQREJuM2xoeVdmV3B1YXZCeFhXT3JDOEg5d1ZublVlZ1p0ajFlT0JidmdCUmZIX285S1d1aGRpYUlaaExTcjl5bmJYczZIRTkyU0FIM3RPek5lLS1Ic3hQYTFRQUhITkFZRXkyZGstcnFaWmpaVGNBejFudW9ROWc0LXF3ZjdIdHp1eFNSVlp3NzlBbTZGOXBGNzgxSV80Z3JR0gHbAUFVX3lxTE1RUUI0ODNRY0FQQ2RwLTJ5cXM4bmdKNEFLZ2tsbnJGdW5iZGczMnUzZ2ZxNXZSazNKNUtudWZYdVA5Q2N4TGhUNlg0RDFiMFBDMnBHZGlWdldVQjJGcFdzWVltZXFqNzlMZnViM1dSdG1NWFdmX2FSQk4yY0owaVdlbzZxUC1DSS1HUE5Xa0htNC1xZXFSc1YzZXl5YzYzenlXT3QweEZ3ODc2RDctMTJFSXF5QkVKQlR1QVdpSUdQcVJmbnlxQXNLOThxQjJhaGNLY1VaekdNWFU4SQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Storyboard18",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T08:31:02.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
       }
     ],
     "tip": {
@@ -217,7 +218,7 @@
       {
         "id": "noticia-1",
         "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
-        "summary": "Indie electronic artist Zanther, real name Zachary Bishop, filed a DMCA and copyright infringement lawsuit in an Iowa federal court against Udio, alleging the platform scraped his music and used it to create unauthorized soundalike outputs. The complaint is presented as straightforward.",
+        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
         "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -226,13 +227,13 @@
           "lawsuit",
           "ai"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-2",
         "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
-        "summary": "Gotye, also known as Wouter De Backer, sued Universal Music, Top Dawg Entertainment and rapper Doechii, alleging they sampled his 2011 hit “Somebody That I Used to Know” in the song “Anxiety” without a license. He calls the case a straightforward copyright infringement.",
+        "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
         "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -241,13 +242,13 @@
           "lawsuit",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-3",
         "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
-        "summary": "Alabama songwriter Mark Grissom filed a $180 million federal antitrust lawsuit alleging that the RIAA, major streaming platforms and Suno operate a market‑exclusion scheme that conspires to demonetize and ban AI‑assisted music. He frames the action as a fight against powerful industry entities.",
+        "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
         "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -257,27 +258,13 @@
           "ai",
           "streaming"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-4",
-        "title": "Doechii and TDE Respond to Gotye’s $10 Million Lawsuit Over ‘Somebody That I Used to Know’ Sample Used in ‘Anxiety’",
-        "summary": "Doechii and Top Dawg Entertainment issued a response to Gotye’s $10 million copyright lawsuit, which alleges the rapper received no compensation for sampling Gotye’s 2011 hit “Somebody That I Used to Know” in her track “Anxiety.” The complaint also names Universal as a defendant.",
-        "url": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/",
-        "source": "Variety",
-        "domain": "variety.com",
-        "publishedAt": "2026-12-16T15:14:11.000Z",
-        "tags": [
-          "lawsuit"
-        ],
-        "translated": true,
-        "via": null
-      },
-      {
-        "id": "noticia-5",
         "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
-        "summary": "Sony, Universal, Warner and T‑Series have filed court submissions seeking to overturn an Indian court decision that favored OpenAI’s AI training. The companies argue the ruling endangers music licensing revenue and artists’ income in India.",
+        "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India Source",
         "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
         "source": "Music Business Worldwide",
         "domain": "musicbusinessworldwide.com",
@@ -287,13 +274,13 @@
           "ai",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-6",
+        "id": "noticia-5",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
-        "summary": "The Supreme Court decided that hotels are required to secure a distinct music copyright licence for cable television provided in guest rooms and to pay the associated royalties under the ruling.",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
         "source": "Livemint",
         "domain": "news.google.com",
@@ -303,13 +290,13 @@
           "royalties",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-6",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
-        "summary": "A music creator who uses Suno filed a lawsuit against industry trade bodies and streaming platforms, alleging that their definitions of AI music and decisions to demonetise AI tracks constitute a market‑exclusion scheme that harms his AI‑assisted productions.",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
         "source": "Complete Music Update",
         "domain": "completemusicupdate.com",
@@ -319,13 +306,13 @@
           "ai",
           "streaming"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-7",
         "title": "Derechos de autor del artista en la era de la IA",
-        "summary": "The piece examines how artificial intelligence impacts artists’ copyright, discussing legal challenges and considerations for protecting creative work in the digital age, including questions about ownership, licensing, and the role of AI-generated content in the music industry.",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
         "source": "Vietnam.vn",
         "domain": "news.google.com",
@@ -333,27 +320,13 @@
         "tags": [
           "ai"
         ],
-        "translated": true,
+        "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-9",
-        "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
-        "summary": "Suno released version 6.1 of its AI music models, addressing user complaints about muffled audio. The update promises steadier quality on longer tracks, tighter adherence to prompts, and no additional cost for subscribers.",
-        "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-16T11:43:08.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": true,
-        "via": null
-      },
-      {
-        "id": "noticia-10",
+        "id": "noticia-8",
         "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
-        "summary": "The General Director of SGAE reported that several businesses and gyms are terminating their traditional music licences in order to play AI‑generated music, indicating a shift in how musical content is sourced.",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
         "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
         "source": "Industria Musical",
         "domain": "industriamusical.com",
@@ -362,13 +335,13 @@
           "ai",
           "licensing"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-9",
         "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
-        "summary": "The article reviews major Indian copyright decisions up to 2026, focusing on AI implications, music royalty structures, and emerging issues surrounding digital ownership, highlighting how recent judgments shape the legal landscape for creators.",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
         "source": "Legal Service India",
         "domain": "news.google.com",
@@ -377,11 +350,11 @@
           "ai",
           "royalties"
         ],
-        "translated": true,
+        "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-12",
+        "id": "noticia-10",
         "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
         "summary": "Spotify’s upcoming AI tool for fan-made remixes and covers will pay musicians (via their rightsholders) in three ways, according to a report by Billboard, the details of which have been confirmed by the streaming service.",
         "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
@@ -395,6 +368,34 @@
         ],
         "translated": false,
         "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "SC rules hotels need separate licence to play copyrighted music on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2pHTTlxZWNaMmJIbHdqdmFvTlExeUhxSEE0bEFFdVVkblZsbDdXU1dONWF6NkxYVjNUR2R6RFBEN2R0LW9wTFpSWGEzeGs2d3pfNFJsYnFlUVlpS2kyT0haVUN2RmxPRklQNGI3eE94dFpBX2FlMU01ZUN0WVVvZzBKSDhnWnZ3bTcyS2c3WWFiT3YwdnZIWTMtV19YZlJ6Z1ltT3hPcUhQdDQ2dE04am5SUlNXNGN3aTh6NEp4bC1OSVFNNnRIX2NNcDQ1NnJPQmVrSmdFa9IB3AFBVV95cUxOUUhtSTM5LUF1ZWJQTmR3eE85bS1KWnVoQnE1QkcxY0F5a3dNY2tkMzE2NjhZdXp2a2JtMlpmWndRSTI1Mi1MbUlPSzZZakNaR3Q4azRiUk5vMTRFTmdUNXUyTG9taHlUS0tELUI5Z0U3dU9sVzJ6cjY1YjdEZVI4QTk2cm55dzBTb0ZvazhsMjVHOGFocl9pX1gyZ3V6YzVlNTVWOGprMW1VM2gxU3VTd2ZxUFhRNEVfbzRsajJ5X2xlNUVwNGtxeGhwUGliZXRXYmw1eUZnV2JaRW4x?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "The Economic Times",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T19:46:40.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-12",
+        "title": "SC upholds order requiring hotels to obtain copyright licences for music played on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdlh1THFVQXVRNnY1ZzVKUVhwMlU1ZnJZM2h1bVh4UWJQNXFSNHEwWV9qTHc3UWJ2akx2YWxQREJuM2xoeVdmV3B1YXZCeFhXT3JDOEg5d1ZublVlZ1p0ajFlT0JidmdCUmZIX285S1d1aGRpYUlaaExTcjl5bmJYczZIRTkyU0FIM3RPek5lLS1Ic3hQYTFRQUhITkFZRXkyZGstcnFaWmpaVGNBejFudW9ROWc0LXF3ZjdIdHp1eFNSVlp3NzlBbTZGOXBGNzgxSV80Z3JR0gHbAUFVX3lxTE1RUUI0ODNRY0FQQ2RwLTJ5cXM4bmdKNEFLZ2tsbnJGdW5iZGczMnUzZ2ZxNXZSazNKNUtudWZYdVA5Q2N4TGhUNlg0RDFiMFBDMnBHZGlWdldVQjJGcFdzWVltZXFqNzlMZnViM1dSdG1NWFdmX2FSQk4yY0owaVdlbzZxUC1DSS1HUE5Xa0htNC1xZXFSc1YzZXl5YzYzenlXT3QweEZ3ODc2RDctMTJFSXF5QkVKQlR1QVdpSUdQcVJmbnlxQXNLOThxQjJhaGNLY1VaekdNWFU4SQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Storyboard18",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T08:31:02.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
       }
     ],
     "tip": {
