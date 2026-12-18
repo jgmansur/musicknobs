@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T13:45:50.854Z",
+  "lastUpdated": "2026-12-18T22:42:16.767Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
+      "Billboard",
       "Complete Music Update",
       "Digital Music News",
       "Industria Musical",
       "Legal Service India",
       "Livemint",
       "Music Ally",
-      "Music Business Worldwide",
       "Storyboard18",
       "The Economic Times",
       "Vietnam.vn"
@@ -40,6 +40,35 @@
       },
       {
         "id": "noticia-2",
+        "title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
+        "summary": "In a battle of indie distributors, EMPIRE says Create is infringing its copyrights. Create \"categorically rejects\" this and vows to “vigorously defend” itself.",
+        "url": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
+        "source": "Billboard",
+        "domain": "billboard.com",
+        "publishedAt": "2026-12-18T21:35:13.000Z",
+        "tags": [
+          "lawsuit",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Sony v. Cox Payback Continues: Major Labels On the Hook to Pay Grande Communications Potentially Millions In Legal Costs Following Judge’s Order",
+        "summary": "The Cox v. Sony blowback isn’t through yet for the major labels, which have been ordered to pay certain Grande Communications legal costs following a contentious copyright infringement battle. Three Fifth Circuit judges recently made that order official, and as many will recall from our prior coverage of UMG v. Grande…",
+        "url": "https://www.digitalmusicnews.com/2026/12/17/umg-v-grande-legal-costs/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-17T22:11:32.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
         "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
         "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
         "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
@@ -50,36 +79,6 @@
           "lawsuit",
           "ai",
           "streaming"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-3",
-        "title": "Federal Judge Rejects Johnny Gill’s Emergency Restraining Order Push Amid Intensifying UMG Copyright Termination Battle",
-        "summary": "A federal judge has denied Johnny Gill’s emergency restraining order push, but the New Edition member’s wider Universal Music Group (UMG) copyright termination lawsuit is moving forward. Judge Percy Anderson rejected the temporary restraining order application in a six-page decision yesterday, just shy of two weeks aft…",
-        "url": "https://www.digitalmusicnews.com/2026/12/15/johnny-gill-umg-lawsuit-restraining-order-push/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-15T21:45:40.000Z",
-        "tags": [
-          "lawsuit"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-4",
-        "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
-        "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India Source",
-        "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-17T12:16:46.000Z",
-        "tags": [
-          "lawsuit",
-          "ai",
-          "licensing"
         ],
         "translated": false,
         "via": null
@@ -229,6 +228,35 @@
       },
       {
         "id": "noticia-2",
+        "title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
+        "summary": "In a battle of indie distributors, EMPIRE says Create is infringing its copyrights. Create \"categorically rejects\" this and vows to “vigorously defend” itself.",
+        "url": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
+        "source": "Billboard",
+        "domain": "billboard.com",
+        "publishedAt": "2026-12-18T21:35:13.000Z",
+        "tags": [
+          "lawsuit",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Sony v. Cox Payback Continues: Major Labels On the Hook to Pay Grande Communications Potentially Millions In Legal Costs Following Judge’s Order",
+        "summary": "The Cox v. Sony blowback isn’t through yet for the major labels, which have been ordered to pay certain Grande Communications legal costs following a contentious copyright infringement battle. Three Fifth Circuit judges recently made that order official, and as many will recall from our prior coverage of UMG v. Grande…",
+        "url": "https://www.digitalmusicnews.com/2026/12/17/umg-v-grande-legal-costs/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-17T22:11:32.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
         "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
         "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
         "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
@@ -239,36 +267,6 @@
           "lawsuit",
           "ai",
           "streaming"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-3",
-        "title": "Federal Judge Rejects Johnny Gill’s Emergency Restraining Order Push Amid Intensifying UMG Copyright Termination Battle",
-        "summary": "A federal judge has denied Johnny Gill’s emergency restraining order push, but the New Edition member’s wider Universal Music Group (UMG) copyright termination lawsuit is moving forward. Judge Percy Anderson rejected the temporary restraining order application in a six-page decision yesterday, just shy of two weeks aft…",
-        "url": "https://www.digitalmusicnews.com/2026/12/15/johnny-gill-umg-lawsuit-restraining-order-push/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-15T21:45:40.000Z",
-        "tags": [
-          "lawsuit"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-4",
-        "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
-        "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India Source",
-        "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-17T12:16:46.000Z",
-        "tags": [
-          "lawsuit",
-          "ai",
-          "licensing"
         ],
         "translated": false,
         "via": null
