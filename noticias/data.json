@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T22:44:38.633Z",
+  "lastUpdated": "2026-12-18T13:45:50.854Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
@@ -25,21 +25,6 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
-        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
-        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-08T06:00:20.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-2",
         "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
         "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
         "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
@@ -54,7 +39,7 @@
         "via": null
       },
       {
-        "id": "noticia-3",
+        "id": "noticia-2",
         "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
         "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
         "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
@@ -65,6 +50,20 @@
           "lawsuit",
           "ai",
           "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Federal Judge Rejects Johnny Gill’s Emergency Restraining Order Push Amid Intensifying UMG Copyright Termination Battle",
+        "summary": "A federal judge has denied Johnny Gill’s emergency restraining order push, but the New Edition member’s wider Universal Music Group (UMG) copyright termination lawsuit is moving forward. Judge Percy Anderson rejected the temporary restraining order application in a six-page decision yesterday, just shy of two weeks aft…",
+        "url": "https://www.digitalmusicnews.com/2026/12/15/johnny-gill-umg-lawsuit-restraining-order-push/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-15T21:45:40.000Z",
+        "tags": [
+          "lawsuit"
         ],
         "translated": false,
         "via": null
@@ -163,16 +162,14 @@
       },
       {
         "id": "noticia-10",
-        "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
-        "summary": "Spotify’s upcoming AI tool for fan-made remixes and covers will pay musicians (via their rightsholders) in three ways, according to a report by Billboard, the details of which have been confirmed by the streaming service.",
-        "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
+        "title": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+        "summary": "The service has just launched a new interface for generating music in its mobile app. It’s called ‘Spin’.",
+        "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
         "source": "Music Ally",
         "domain": "musically.com",
-        "publishedAt": "2026-12-17T13:30:00.000Z",
+        "publishedAt": "2026-12-18T13:00:00.000Z",
         "tags": [
-          "ai",
-          "royalties",
-          "streaming"
+          "ai"
         ],
         "translated": false,
         "via": null
@@ -207,8 +204,8 @@
       }
     ],
     "tip": {
-      "title": "Guarda los proyectos, no solo el master",
-      "body": "En una disputa de autoría, el archivo de sesión de tu DAW con fecha, stems y versiones intermedias pesa más que el WAV final. Respalda el proyecto completo, no nada más el bounce."
+      "title": "Sample sin licencia no se arregla con 'menos de 7 segundos'",
+      "body": "No existe una cantidad de segundos legalmente segura. Cualquier fragmento reconocible puede ser infracción, y necesitas dos permisos: el de la grabación (sello) y el de la composición (editorial)."
     }
   },
   "en": {
@@ -217,21 +214,6 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
-        "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforward complaint to an Iowa federal court. And…",
-        "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
-        "source": "Digital Music News",
-        "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-08T06:00:20.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-2",
         "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
         "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
         "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
@@ -246,7 +228,7 @@
         "via": null
       },
       {
-        "id": "noticia-3",
+        "id": "noticia-2",
         "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
         "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
         "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
@@ -257,6 +239,20 @@
           "lawsuit",
           "ai",
           "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Federal Judge Rejects Johnny Gill’s Emergency Restraining Order Push Amid Intensifying UMG Copyright Termination Battle",
+        "summary": "A federal judge has denied Johnny Gill’s emergency restraining order push, but the New Edition member’s wider Universal Music Group (UMG) copyright termination lawsuit is moving forward. Judge Percy Anderson rejected the temporary restraining order application in a six-page decision yesterday, just shy of two weeks aft…",
+        "url": "https://www.digitalmusicnews.com/2026/12/15/johnny-gill-umg-lawsuit-restraining-order-push/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-15T21:45:40.000Z",
+        "tags": [
+          "lawsuit"
         ],
         "translated": false,
         "via": null
@@ -355,16 +351,14 @@
       },
       {
         "id": "noticia-10",
-        "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
-        "summary": "Spotify’s upcoming AI tool for fan-made remixes and covers will pay musicians (via their rightsholders) in three ways, according to a report by Billboard, the details of which have been confirmed by the streaming service.",
-        "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
+        "title": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+        "summary": "The service has just launched a new interface for generating music in its mobile app. It’s called ‘Spin’.",
+        "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
         "source": "Music Ally",
         "domain": "musically.com",
-        "publishedAt": "2026-12-17T13:30:00.000Z",
+        "publishedAt": "2026-12-18T13:00:00.000Z",
         "tags": [
-          "ai",
-          "royalties",
-          "streaming"
+          "ai"
         ],
         "translated": false,
         "via": null
@@ -399,8 +393,8 @@
       }
     ],
     "tip": {
-      "title": "Keep the project files, not just the master",
-      "body": "In an authorship dispute, your dated DAW session with stems and work-in-progress versions carries more weight than the final WAV. Back up the whole project, not just the bounce."
+      "title": "There is no safe 'under 7 seconds' rule for samples",
+      "body": "No number of seconds is legally safe. Any recognizable fragment can infringe, and you need two clearances: the master recording (label) and the composition (publisher)."
     }
   }
 }
