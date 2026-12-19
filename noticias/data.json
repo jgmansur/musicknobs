@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T22:42:16.767Z",
+  "lastUpdated": "2026-12-19T13:06:26.616Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
-      "Billboard",
       "Complete Music Update",
       "Digital Music News",
       "Industria Musical",
       "Legal Service India",
       "Livemint",
       "Music Ally",
+      "Music Business Worldwide",
       "Storyboard18",
       "The Economic Times",
       "Vietnam.vn"
@@ -25,30 +25,28 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
-        "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
-        "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
+        "title": "Today in Social Media Copyright Lawsuits: Universal Music Sues Mushroom Coffee Maker Ryze Over ‘Hundreds of Unauthorized Uses of Its Music’",
+        "summary": "Today in social media copyright lawsuits: Universal Music Group (UMG) has slapped mushroom coffee company Ryze with an infringement complaint for allegedly using protected music in Instagram and TikTok promo videos without authorization. UMG submitted the straightforward suit to a Massachusetts federal court yesterday,…",
+        "url": "https://www.digitalmusicnews.com/2026/12/18/universal-music-ryze-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-11T09:10:13.000Z",
+        "publishedAt": "2026-12-19T02:02:22.000Z",
         "tags": [
-          "lawsuit",
-          "licensing"
+          "lawsuit"
         ],
         "translated": false,
         "via": null
       },
       {
         "id": "noticia-2",
-        "title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
-        "summary": "In a battle of indie distributors, EMPIRE says Create is infringing its copyrights. Create \"categorically rejects\" this and vows to “vigorously defend” itself.",
-        "url": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
-        "source": "Billboard",
-        "domain": "billboard.com",
-        "publishedAt": "2026-12-18T21:35:13.000Z",
+        "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+        "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
+        "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-18T17:20:45.000Z",
         "tags": [
-          "lawsuit",
-          "streaming"
+          "lawsuit"
         ],
         "translated": false,
         "via": null
@@ -203,8 +201,8 @@
       }
     ],
     "tip": {
-      "title": "Sample sin licencia no se arregla con 'menos de 7 segundos'",
-      "body": "No existe una cantidad de segundos legalmente segura. Cualquier fragmento reconocible puede ser infracción, y necesitas dos permisos: el de la grabación (sello) y el de la composición (editorial)."
+      "title": "Split sheet firmado el mismo día de la sesión",
+      "body": "Los porcentajes de autoría se pelean cuando la canción pega, no cuando se escribe. Firma el split sheet con todos los presentes antes de salir del estudio, aunque sean amigos."
     }
   },
   "en": {
@@ -213,30 +211,28 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
-        "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “as straight-forward a case of copyright in…",
-        "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
+        "title": "Today in Social Media Copyright Lawsuits: Universal Music Sues Mushroom Coffee Maker Ryze Over ‘Hundreds of Unauthorized Uses of Its Music’",
+        "summary": "Today in social media copyright lawsuits: Universal Music Group (UMG) has slapped mushroom coffee company Ryze with an infringement complaint for allegedly using protected music in Instagram and TikTok promo videos without authorization. UMG submitted the straightforward suit to a Massachusetts federal court yesterday,…",
+        "url": "https://www.digitalmusicnews.com/2026/12/18/universal-music-ryze-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
-        "publishedAt": "2026-12-11T09:10:13.000Z",
+        "publishedAt": "2026-12-19T02:02:22.000Z",
         "tags": [
-          "lawsuit",
-          "licensing"
+          "lawsuit"
         ],
         "translated": false,
         "via": null
       },
       {
         "id": "noticia-2",
-        "title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
-        "summary": "In a battle of indie distributors, EMPIRE says Create is infringing its copyrights. Create \"categorically rejects\" this and vows to “vigorously defend” itself.",
-        "url": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
-        "source": "Billboard",
-        "domain": "billboard.com",
-        "publishedAt": "2026-12-18T21:35:13.000Z",
+        "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+        "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
+        "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-18T17:20:45.000Z",
         "tags": [
-          "lawsuit",
-          "streaming"
+          "lawsuit"
         ],
         "translated": false,
         "via": null
@@ -391,8 +387,8 @@
       }
     ],
     "tip": {
-      "title": "There is no safe 'under 7 seconds' rule for samples",
-      "body": "No number of seconds is legally safe. Any recognizable fragment can infringe, and you need two clearances: the master recording (label) and the composition (publisher)."
+      "title": "Sign the split sheet the day of the session",
+      "body": "Songwriting splits get disputed when the song blows up, not when it's written. Sign a split sheet with everyone in the room before you leave the studio —even with friends."
     }
   }
 }

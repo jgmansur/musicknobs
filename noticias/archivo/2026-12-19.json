@@ -1,0 +1,394 @@
+{
+  "lastUpdated": "2026-12-19T13:06:26.616Z",
+  "meta": {
+    "method": "rss-retrieval + link-verification + ai-translation",
+    "itemCount": 12,
+    "sources": [
+      "Complete Music Update",
+      "Digital Music News",
+      "Industria Musical",
+      "Legal Service India",
+      "Livemint",
+      "Music Ally",
+      "Music Business Worldwide",
+      "Storyboard18",
+      "The Economic Times",
+      "Vietnam.vn"
+    ],
+    "verifiedLinks": 12,
+    "aiTranslated": 0,
+    "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
+  },
+  "es": {
+    "title": "Noticias de Copyright e Inteligencia Artificial",
+    "subtitle": "Notas publicadas por medios reales de la industria, con liga al artículo original. Sin noticias inventadas.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Today in Social Media Copyright Lawsuits: Universal Music Sues Mushroom Coffee Maker Ryze Over ‘Hundreds of Unauthorized Uses of Its Music’",
+        "summary": "Today in social media copyright lawsuits: Universal Music Group (UMG) has slapped mushroom coffee company Ryze with an infringement complaint for allegedly using protected music in Instagram and TikTok promo videos without authorization. UMG submitted the straightforward suit to a Massachusetts federal court yesterday,…",
+        "url": "https://www.digitalmusicnews.com/2026/12/18/universal-music-ryze-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-19T02:02:22.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+        "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
+        "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-18T17:20:45.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Sony v. Cox Payback Continues: Major Labels On the Hook to Pay Grande Communications Potentially Millions In Legal Costs Following Judge’s Order",
+        "summary": "The Cox v. Sony blowback isn’t through yet for the major labels, which have been ordered to pay certain Grande Communications legal costs following a contentious copyright infringement battle. Three Fifth Circuit judges recently made that order official, and as many will recall from our prior coverage of UMG v. Grande…",
+        "url": "https://www.digitalmusicnews.com/2026/12/17/umg-v-grande-legal-costs/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-17T22:11:32.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
+        "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
+        "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-16T05:43:12.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Livemint",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T07:43:47.000Z",
+        "tags": [
+          "lawsuit",
+          "royalties",
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
+        "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
+        "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-14T16:35:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "Derechos de autor del artista en la era de la IA",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Vietnam.vn",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-15T03:32:04.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-8",
+        "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
+        "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-14T18:17:02.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Legal Service India",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T05:37:59.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-10",
+        "title": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+        "summary": "The service has just launched a new interface for generating music in its mobile app. It’s called ‘Spin’.",
+        "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-18T13:00:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "SC rules hotels need separate licence to play copyrighted music on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2pHTTlxZWNaMmJIbHdqdmFvTlExeUhxSEE0bEFFdVVkblZsbDdXU1dONWF6NkxYVjNUR2R6RFBEN2R0LW9wTFpSWGEzeGs2d3pfNFJsYnFlUVlpS2kyT0haVUN2RmxPRklQNGI3eE94dFpBX2FlMU01ZUN0WVVvZzBKSDhnWnZ3bTcyS2c3WWFiT3YwdnZIWTMtV19YZlJ6Z1ltT3hPcUhQdDQ2dE04am5SUlNXNGN3aTh6NEp4bC1OSVFNNnRIX2NNcDQ1NnJPQmVrSmdFa9IB3AFBVV95cUxOUUhtSTM5LUF1ZWJQTmR3eE85bS1KWnVoQnE1QkcxY0F5a3dNY2tkMzE2NjhZdXp2a2JtMlpmWndRSTI1Mi1MbUlPSzZZakNaR3Q4azRiUk5vMTRFTmdUNXUyTG9taHlUS0tELUI5Z0U3dU9sVzJ6cjY1YjdEZVI4QTk2cm55dzBTb0ZvazhsMjVHOGFocl9pX1gyZ3V6YzVlNTVWOGprMW1VM2gxU3VTd2ZxUFhRNEVfbzRsajJ5X2xlNUVwNGtxeGhwUGliZXRXYmw1eUZnV2JaRW4x?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "The Economic Times",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T19:46:40.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-12",
+        "title": "SC upholds order requiring hotels to obtain copyright licences for music played on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdlh1THFVQXVRNnY1ZzVKUVhwMlU1ZnJZM2h1bVh4UWJQNXFSNHEwWV9qTHc3UWJ2akx2YWxQREJuM2xoeVdmV3B1YXZCeFhXT3JDOEg5d1ZublVlZ1p0ajFlT0JidmdCUmZIX285S1d1aGRpYUlaaExTcjl5bmJYczZIRTkyU0FIM3RPek5lLS1Ic3hQYTFRQUhITkFZRXkyZGstcnFaWmpaVGNBejFudW9ROWc0LXF3ZjdIdHp1eFNSVlp3NzlBbTZGOXBGNzgxSV80Z3JR0gHbAUFVX3lxTE1RUUI0ODNRY0FQQ2RwLTJ5cXM4bmdKNEFLZ2tsbnJGdW5iZGczMnUzZ2ZxNXZSazNKNUtudWZYdVA5Q2N4TGhUNlg0RDFiMFBDMnBHZGlWdldVQjJGcFdzWVltZXFqNzlMZnViM1dSdG1NWFdmX2FSQk4yY0owaVdlbzZxUC1DSS1HUE5Xa0htNC1xZXFSc1YzZXl5YzYzenlXT3QweEZ3ODc2RDctMTJFSXF5QkVKQlR1QVdpSUdQcVJmbnlxQXNLOThxQjJhaGNLY1VaekdNWFU4SQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Storyboard18",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T08:31:02.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      }
+    ],
+    "tip": {
+      "title": "Split sheet firmado el mismo día de la sesión",
+      "body": "Los porcentajes de autoría se pelean cuando la canción pega, no cuando se escribe. Firma el split sheet con todos los presentes antes de salir del estudio, aunque sean amigos."
+    }
+  },
+  "en": {
+    "title": "Copyright & Artificial Intelligence News",
+    "subtitle": "Stories published by real industry outlets, each linked to its original article. No invented news.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Today in Social Media Copyright Lawsuits: Universal Music Sues Mushroom Coffee Maker Ryze Over ‘Hundreds of Unauthorized Uses of Its Music’",
+        "summary": "Today in social media copyright lawsuits: Universal Music Group (UMG) has slapped mushroom coffee company Ryze with an infringement complaint for allegedly using protected music in Instagram and TikTok promo videos without authorization. UMG submitted the straightforward suit to a Massachusetts federal court yesterday,…",
+        "url": "https://www.digitalmusicnews.com/2026/12/18/universal-music-ryze-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-19T02:02:22.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+        "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
+        "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-18T17:20:45.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Sony v. Cox Payback Continues: Major Labels On the Hook to Pay Grande Communications Potentially Millions In Legal Costs Following Judge’s Order",
+        "summary": "The Cox v. Sony blowback isn’t through yet for the major labels, which have been ordered to pay certain Grande Communications legal costs following a contentious copyright infringement battle. Three Fifth Circuit judges recently made that order official, and as many will recall from our prior coverage of UMG v. Grande…",
+        "url": "https://www.digitalmusicnews.com/2026/12/17/umg-v-grande-legal-costs/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-17T22:11:32.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
+        "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alabama songwriter has filed a $180 million f…",
+        "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-16T05:43:12.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Livemint",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T07:43:47.000Z",
+        "tags": [
+          "lawsuit",
+          "royalties",
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
+        "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
+        "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
+        "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+        "source": "Complete Music Update",
+        "domain": "completemusicupdate.com",
+        "publishedAt": "2026-12-14T16:35:56.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-7",
+        "title": "Derechos de autor del artista en la era de la IA",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Vietnam.vn",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-15T03:32:04.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-8",
+        "title": "SGAE e IA: comercios y gimnasios rescinden licencias",
+        "summary": "La Sociedad General de Autores y Editores (SGAE) asegura que algunos comercios y gimnasios están dejando sus licencias para poner música generada con inteligencia artificial. Así lo ha explicado su directora general,…",
+        "url": "https://industriamusical.com/sgae-ia-comercios-gimnasios-rescinden-licencias/?utm_source=rss&utm_medium=rss&utm_campaign=sgae-ia-comercios-gimnasios-rescinden-licencias",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-14T18:17:02.000Z",
+        "tags": [
+          "ai",
+          "licensing"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Legal Service India",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-13T05:37:59.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-10",
+        "title": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+        "summary": "The service has just launched a new interface for generating music in its mobile app. It’s called ‘Spin’.",
+        "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+        "source": "Music Ally",
+        "domain": "musically.com",
+        "publishedAt": "2026-12-18T13:00:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "SC rules hotels need separate licence to play copyrighted music on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2pHTTlxZWNaMmJIbHdqdmFvTlExeUhxSEE0bEFFdVVkblZsbDdXU1dONWF6NkxYVjNUR2R6RFBEN2R0LW9wTFpSWGEzeGs2d3pfNFJsYnFlUVlpS2kyT0haVUN2RmxPRklQNGI3eE94dFpBX2FlMU01ZUN0WVVvZzBKSDhnWnZ3bTcyS2c3WWFiT3YwdnZIWTMtV19YZlJ6Z1ltT3hPcUhQdDQ2dE04am5SUlNXNGN3aTh6NEp4bC1OSVFNNnRIX2NNcDQ1NnJPQmVrSmdFa9IB3AFBVV95cUxOUUhtSTM5LUF1ZWJQTmR3eE85bS1KWnVoQnE1QkcxY0F5a3dNY2tkMzE2NjhZdXp2a2JtMlpmWndRSTI1Mi1MbUlPSzZZakNaR3Q4azRiUk5vMTRFTmdUNXUyTG9taHlUS0tELUI5Z0U3dU9sVzJ6cjY1YjdEZVI4QTk2cm55dzBTb0ZvazhsMjVHOGFocl9pX1gyZ3V6YzVlNTVWOGprMW1VM2gxU3VTd2ZxUFhRNEVfbzRsajJ5X2xlNUVwNGtxeGhwUGliZXRXYmw1eUZnV2JaRW4x?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "The Economic Times",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T19:46:40.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-12",
+        "title": "SC upholds order requiring hotels to obtain copyright licences for music played on room TVs",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdlh1THFVQXVRNnY1ZzVKUVhwMlU1ZnJZM2h1bVh4UWJQNXFSNHEwWV9qTHc3UWJ2akx2YWxQREJuM2xoeVdmV3B1YXZCeFhXT3JDOEg5d1ZublVlZ1p0ajFlT0JidmdCUmZIX285S1d1aGRpYUlaaExTcjl5bmJYczZIRTkyU0FIM3RPek5lLS1Ic3hQYTFRQUhITkFZRXkyZGstcnFaWmpaVGNBejFudW9ROWc0LXF3ZjdIdHp1eFNSVlp3NzlBbTZGOXBGNzgxSV80Z3JR0gHbAUFVX3lxTE1RUUI0ODNRY0FQQ2RwLTJ5cXM4bmdKNEFLZ2tsbnJGdW5iZGczMnUzZ2ZxNXZSazNKNUtudWZYdVA5Q2N4TGhUNlg0RDFiMFBDMnBHZGlWdldVQjJGcFdzWVltZXFqNzlMZnViM1dSdG1NWFdmX2FSQk4yY0owaVdlbzZxUC1DSS1HUE5Xa0htNC1xZXFSc1YzZXl5YzYzenlXT3QweEZ3ODc2RDctMTJFSXF5QkVKQlR1QVdpSUdQcVJmbnlxQXNLOThxQjJhaGNLY1VaekdNWFU4SQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Storyboard18",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-16T08:31:02.000Z",
+        "tags": [
+          "licensing"
+        ],
+        "translated": false,
+        "via": "Google News"
+      }
+    ],
+    "tip": {
+      "title": "Sign the split sheet the day of the session",
+      "body": "Songwriting splits get disputed when the song blows up, not when it's written. Sign a split sheet with everyone in the room before you leave the studio —even with friends."
+    }
+  }
+}
