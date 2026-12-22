@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-22T14:55:32.921Z",
+  "lastUpdated": "2026-12-22T23:47:00.273Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
-    "itemCount": 11,
+    "itemCount": 12,
     "sources": [
+      "ABC",
       "Complete Music Update",
       "Digital Music News",
-      "Legal Service India",
+      "Law Commentary",
       "Livemint",
       "Music Business Worldwide",
       "RIAA",
       "Rolling Stone",
-      "TorrentFreak",
-      "Vietnam.vn"
+      "TorrentFreak"
     ],
-    "verifiedLinks": 11,
+    "verifiedLinks": 12,
     "aiTranslated": 0,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
@@ -24,6 +24,64 @@
     "items": [
       {
         "id": "noticia-1",
+        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
+        "summary": "Wise Music Group has now filed two bombshell lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information (among other issues). The company is demanding jury trials for both cases. Wise Music Group has filed two ma…",
+        "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T05:51:16.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
+        "summary": "Make that two new social media copyright lawsuits: In addition to suing mushroom coffee company Ryze, Universal Music is also litigating against dressmaker Jovani Fashion over the allegedly unauthorized use of music in TikTok and Instagram promo videos. Universal Music Group (UMG) submitted the Jovani infringement comp…",
+        "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T12:42:21.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Big Freedia Sues Lizzo for Copyright Infringement Over ‘New Mistakes’ and ‘Droppin’ On It’",
+        "summary": "New Orleans musician Big Freedia is suing Lizzo for copyright infringement, alleging the use of samples of her music without payment or authorization. Lizzo and producer Ricky Reed have been hit with a copyright infringement lawsuit by New Orleans bounce artist Big Freedia, who claims that “New Mistakes” from Lizzo’s 2…",
+        "url": "https://www.digitalmusicnews.com/2026/12/20/big-freedia-lizzo-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T05:54:30.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemlLYmFqZWRPaGZtUk9kVl9jQmM1QV83ZjhsVl9vYi1pbV9wbENSRzRJWUtqektOX0FjZ1UzcjMwUWY4aUIxNVBCbWhEWDFfdFBYRXppdXYyX0otS1ZZaE1UOTRXbUd5MkgyWnRBc3FFak96eTM0RjJwYVdfN3otY3ExYnNjUHoyS09oTGREck9HTF9I?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Law Commentary",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-21T22:25:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-5",
         "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
         "summary": "A2IM, ARA, BMAC, MAC & RIAA Propose Legislation and Other Initiatives toCombat Growing Challenge of Streaming Fraud Today, the American Association of Independent Music (A2IM), Artist Rights Alliance (ARA), Black Music Action Coalition (BMAC), Music Artists Coalition (MAC) and Recording Industry Association of America…",
         "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
@@ -38,9 +96,9 @@
         "via": null
       },
       {
-        "id": "noticia-2",
+        "id": "noticia-6",
         "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
-        "summary": "Butler said settlement talks are ongoing after Stefani \"cribbed\" elements of \"Christmas Wrapping\" for her song \"Shake the Snow Globe\"",
+        "summary": "Butler said settlement talks are ongoing after Stefani “cribbed” elements of “Christmas Wrapping” for her song “Shake the Snow Globe”",
         "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
         "source": "Rolling Stone",
         "domain": "rollingstone.com",
@@ -52,7 +110,7 @@
         "via": null
       },
       {
-        "id": "noticia-3",
+        "id": "noticia-7",
         "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
         "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
         "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
@@ -66,7 +124,7 @@
         "via": null
       },
       {
-        "id": "noticia-4",
+        "id": "noticia-8",
         "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
         "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\" Source",
         "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
@@ -82,7 +140,7 @@
         "via": null
       },
       {
-        "id": "noticia-5",
+        "id": "noticia-9",
         "title": "Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google",
         "summary": "Google has received dozens of takedown notices asking it to remove X video downloaders from its search results. These 'anti-circumvention' notices are filed in the names of the RIAA, BPI and X Corp. However, both music groups say that they didn't send these takedowns, which leaves the question of who did. From: TF , fo…",
         "url": "https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/",
@@ -94,7 +152,7 @@
         "via": null
       },
       {
-        "id": "noticia-6",
+        "id": "noticia-10",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -110,21 +168,22 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-7",
-        "title": "Universal Music Sues Ryze Over Alleged Social Media Infringement",
+        "id": "noticia-11",
+        "title": "Una de las mayores editoriales de música demanda a Suno y Anthropic por 1.000 millones de dólares",
         "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lSFY0TDFoVEVZYi0wanB4T2pyZWZxM09DaGhrSlgzSk9xcVpOOXJZM29yajl4eGxycVFQZV9iZ2JaZEsweDZXMGd1TThGallpcVlTeGZxZ0JkN1NUaUNxTW00Z0J4SkQ3a1lHeUc0clFRQVRIdkRRVnY2MklWUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Digital Music News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGZjV3RlRHBkcDZ2NjNOQU55blhyOW1DV2V4QU8tUzI0U1ZaVmlJYzVWbmZIcG5ENXlXOGlQWFMyUEhkWnlDWUhMTEMtSmNNcU5BSmw2M0k4Zms0MlEwRWNBV3otN1hQdFJaT2FOX2FVLU1QRURWRWVPdndGeE9nMTg1a2lyN0xacmEzNEktSzhCTTl1RHMtRE5GTzJuQjJoYzZGMDF1enkxWU1PaVpjS9IBtgFBVV95cUxONXdNYnlwUVJaNHRGWGg0YzdHVEM2YTlUWFFJM0tOaEw1aEc4UXAzdHY1dk13d05iLW4xNVlIa0dLV3loeC1PcGxXRjFKYk1zVEdyMkd4cTU5bS04cUtrNThjY1VRbzJQY1dpZnpqWnBoQjBhaDFMWlI4RU1vS3ZBZEtRemJnYm1haUt0VFJ4aEhaZGpKdzZXdUx0QkVfRjFyTm1DbkVXYmt1Nzl2c1FWR0tkV2lRUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "ABC",
         "domain": "news.google.com",
-        "publishedAt": "2026-12-19T06:22:18.000Z",
+        "publishedAt": "2026-12-22T17:35:54.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "ai"
         ],
         "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-12",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
         "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
@@ -138,50 +197,6 @@
         ],
         "translated": false,
         "via": null
-      },
-      {
-        "id": "noticia-9",
-        "title": "Derechos de autor del artista en la era de la IA",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Vietnam.vn",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-15T03:32:04.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-10",
-        "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Legal Service India",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-13T08:00:00.000Z",
-        "tags": [
-          "ai",
-          "royalties"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-11",
-        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkNzLTJrZ1JWejFYaHZWYkIyRXMwUFZmN2dpQWJYdlRGS1FOYmZlbkF0WkhkVldtejRYb0hrRngzV1dZeW1qV3JQMTBFUEhCYThxanFSN19ZR0daRUJGWGxWOXAxS1F4b1F6S2NxVmhZZ3Q4Z0c5NHlETmh0MDBDb2lqVjFYR3E4U3p0NQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Digital Music News",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-21T07:59:33.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
       }
     ],
     "tip": {
@@ -195,6 +210,64 @@
     "items": [
       {
         "id": "noticia-1",
+        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
+        "summary": "Wise Music Group has now filed two bombshell lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information (among other issues). The company is demanding jury trials for both cases. Wise Music Group has filed two ma…",
+        "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T05:51:16.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
+        "summary": "Make that two new social media copyright lawsuits: In addition to suing mushroom coffee company Ryze, Universal Music is also litigating against dressmaker Jovani Fashion over the allegedly unauthorized use of music in TikTok and Instagram promo videos. Universal Music Group (UMG) submitted the Jovani infringement comp…",
+        "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T12:42:21.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Big Freedia Sues Lizzo for Copyright Infringement Over ‘New Mistakes’ and ‘Droppin’ On It’",
+        "summary": "New Orleans musician Big Freedia is suing Lizzo for copyright infringement, alleging the use of samples of her music without payment or authorization. Lizzo and producer Ricky Reed have been hit with a copyright infringement lawsuit by New Orleans bounce artist Big Freedia, who claims that “New Mistakes” from Lizzo’s 2…",
+        "url": "https://www.digitalmusicnews.com/2026/12/20/big-freedia-lizzo-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T05:54:30.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemlLYmFqZWRPaGZtUk9kVl9jQmM1QV83ZjhsVl9vYi1pbV9wbENSRzRJWUtqektOX0FjZ1UzcjMwUWY4aUIxNVBCbWhEWDFfdFBYRXppdXYyX0otS1ZZaE1UOTRXbUd5MkgyWnRBc3FFak96eTM0RjJwYVdfN3otY3ExYnNjUHoyS09oTGREck9HTF9I?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Law Commentary",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-21T22:25:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-5",
         "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
         "summary": "A2IM, ARA, BMAC, MAC & RIAA Propose Legislation and Other Initiatives toCombat Growing Challenge of Streaming Fraud Today, the American Association of Independent Music (A2IM), Artist Rights Alliance (ARA), Black Music Action Coalition (BMAC), Music Artists Coalition (MAC) and Recording Industry Association of America…",
         "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
@@ -209,9 +282,9 @@
         "via": null
       },
       {
-        "id": "noticia-2",
+        "id": "noticia-6",
         "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
-        "summary": "Butler said settlement talks are ongoing after Stefani \"cribbed\" elements of \"Christmas Wrapping\" for her song \"Shake the Snow Globe\"",
+        "summary": "Butler said settlement talks are ongoing after Stefani “cribbed” elements of “Christmas Wrapping” for her song “Shake the Snow Globe”",
         "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
         "source": "Rolling Stone",
         "domain": "rollingstone.com",
@@ -223,7 +296,7 @@
         "via": null
       },
       {
-        "id": "noticia-3",
+        "id": "noticia-7",
         "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
         "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
         "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
@@ -237,7 +310,7 @@
         "via": null
       },
       {
-        "id": "noticia-4",
+        "id": "noticia-8",
         "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
         "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\" Source",
         "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
@@ -253,7 +326,7 @@
         "via": null
       },
       {
-        "id": "noticia-5",
+        "id": "noticia-9",
         "title": "Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google",
         "summary": "Google has received dozens of takedown notices asking it to remove X video downloaders from its search results. These 'anti-circumvention' notices are filed in the names of the RIAA, BPI and X Corp. However, both music groups say that they didn't send these takedowns, which leaves the question of who did. From: TF , fo…",
         "url": "https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/",
@@ -265,7 +338,7 @@
         "via": null
       },
       {
-        "id": "noticia-6",
+        "id": "noticia-10",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -281,21 +354,22 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-7",
-        "title": "Universal Music Sues Ryze Over Alleged Social Media Infringement",
+        "id": "noticia-11",
+        "title": "Una de las mayores editoriales de música demanda a Suno y Anthropic por 1.000 millones de dólares",
         "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lSFY0TDFoVEVZYi0wanB4T2pyZWZxM09DaGhrSlgzSk9xcVpOOXJZM29yajl4eGxycVFQZV9iZ2JaZEsweDZXMGd1TThGallpcVlTeGZxZ0JkN1NUaUNxTW00Z0J4SkQ3a1lHeUc0clFRQVRIdkRRVnY2MklWUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Digital Music News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGZjV3RlRHBkcDZ2NjNOQU55blhyOW1DV2V4QU8tUzI0U1ZaVmlJYzVWbmZIcG5ENXlXOGlQWFMyUEhkWnlDWUhMTEMtSmNNcU5BSmw2M0k4Zms0MlEwRWNBV3otN1hQdFJaT2FOX2FVLU1QRURWRWVPdndGeE9nMTg1a2lyN0xacmEzNEktSzhCTTl1RHMtRE5GTzJuQjJoYzZGMDF1enkxWU1PaVpjS9IBtgFBVV95cUxONXdNYnlwUVJaNHRGWGg0YzdHVEM2YTlUWFFJM0tOaEw1aEc4UXAzdHY1dk13d05iLW4xNVlIa0dLV3loeC1PcGxXRjFKYk1zVEdyMkd4cTU5bS04cUtrNThjY1VRbzJQY1dpZnpqWnBoQjBhaDFMWlI4RU1vS3ZBZEtRemJnYm1haUt0VFJ4aEhaZGpKdzZXdUx0QkVfRjFyTm1DbkVXYmt1Nzl2c1FWR0tkV2lRUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "ABC",
         "domain": "news.google.com",
-        "publishedAt": "2026-12-19T06:22:18.000Z",
+        "publishedAt": "2026-12-22T17:35:54.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "ai"
         ],
         "translated": false,
         "via": "Google News"
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-12",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
         "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
@@ -309,50 +383,6 @@
         ],
         "translated": false,
         "via": null
-      },
-      {
-        "id": "noticia-9",
-        "title": "Derechos de autor del artista en la era de la IA",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Vietnam.vn",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-15T03:32:04.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-10",
-        "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Legal Service India",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-13T08:00:00.000Z",
-        "tags": [
-          "ai",
-          "royalties"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-11",
-        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkNzLTJrZ1JWejFYaHZWYkIyRXMwUFZmN2dpQWJYdlRGS1FOYmZlbkF0WkhkVldtejRYb0hrRngzV1dZeW1qV3JQMTBFUEhCYThxanFSN19ZR0daRUJGWGxWOXAxS1F4b1F6S2NxVmhZZ3Q4Z0c5NHlETmh0MDBDb2lqVjFYR3E4U3p0NQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "Digital Music News",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-21T07:59:33.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
       }
     ],
     "tip": {
