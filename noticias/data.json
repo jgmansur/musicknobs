@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-21T16:47:53.620Z",
+  "lastUpdated": "2026-12-22T01:19:07.237Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
       "Complete Music Update",
       "Digital Music News",
-      "KarloBag.eu",
       "Legal Service India",
       "Livemint",
       "Music Business Worldwide",
-      "NeoTeo",
+      "RIAA",
+      "Rolling Stone",
       "TorrentFreak",
       "Vietnam.vn"
     ],
@@ -67,6 +67,35 @@
       },
       {
         "id": "noticia-4",
+        "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
+        "summary": "A2IM, ARA, BMAC, MAC & RIAA Propose Legislation and Other Initiatives toCombat Growing Challenge of Streaming Fraud Today, the American Association of Independent Music (A2IM), Artist Rights Alliance (ARA), Black Music Action Coalition (BMAC), Music Artists Coalition (MAC) and Recording Industry Association of America…",
+        "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
+        "source": "RIAA",
+        "domain": "riaa.com",
+        "publishedAt": "2026-12-21T18:01:33.000Z",
+        "tags": [
+          "legislation",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
+        "summary": "Butler said settlement talks are ongoing after Stefani \"cribbed\" elements of \"Christmas Wrapping\" for her song \"Shake the Snow Globe\"",
+        "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
+        "source": "Rolling Stone",
+        "domain": "rollingstone.com",
+        "publishedAt": "2026-12-21T22:38:25.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
         "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
         "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
         "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
@@ -80,7 +109,7 @@
         "via": null
       },
       {
-        "id": "noticia-5",
+        "id": "noticia-7",
         "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
         "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\" Source",
         "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
@@ -96,7 +125,7 @@
         "via": null
       },
       {
-        "id": "noticia-6",
+        "id": "noticia-8",
         "title": "Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google",
         "summary": "Google has received dozens of takedown notices asking it to remove X video downloaders from its search results. These 'anti-circumvention' notices are filed in the names of the RIAA, BPI and X Corp. However, both music groups say that they didn't send these takedowns, which leaves the question of who did. From: TF , fo…",
         "url": "https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/",
@@ -108,7 +137,7 @@
         "via": null
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-9",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -124,7 +153,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-10",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
         "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
@@ -140,21 +169,7 @@
         "via": null
       },
       {
-        "id": "noticia-9",
-        "title": "PRS seeks to intervene in Koda’s Suno copyright case",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93Z2pzV0FNSmMzaWdhVlIweUQ0YW1oSmVDbnp0VUZNbXZ5WFd0SkNINHRUNjY2NnNwYlZpMWtJYkJ6NkV0NUh5YUNMVXJodmx2WHpzX2JDYkE0cjdCaEF6RnNkNUlpMThpaGEwZVJ4TDAzNjMzTmc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "NeoTeo",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-16T05:03:40.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-10",
+        "id": "noticia-11",
         "title": "Derechos de autor del artista en la era de la IA",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -168,7 +183,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-12",
         "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -181,26 +196,11 @@
         ],
         "translated": false,
         "via": "Google News"
-      },
-      {
-        "id": "noticia-12",
-        "title": "Deezer: nuevo filtro para la música generada por IA",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT3J5emJGN0phZHdsRElxMERXWFdaVzJ0MEF1Zl8yekR0ZlhuSGtoMDVTeWllaWJPMHVfT2ptMGhpNGZzMTNUdWVIOUJMSXlaeHdRVENiQTRzZjk0dDRBLVdDUkZfMjVpLS1ueVdYQ1NoZDFBSmg3RHBycGZEc21EdC1md2Rocnk5eExoVkh0eUtQWkNsRkRlRjdjdG1ReUY3aXFsT2VnVDZWdjJlekxzd0JVcTZfNzVLMzc5Zg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "KarloBag.eu",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-21T11:17:17.000Z",
-        "tags": [
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": "Google News"
       }
     ],
     "tip": {
-      "title": "Content ID no es lo mismo que ser dueño",
-      "body": "Que YouTube reclame un video a tu favor no prueba titularidad, y que no lo reclame no significa que puedas usar la obra. Content ID es un sistema privado de la plataforma, no una autoridad legal."
+      "title": "Voz clonada: el derecho en juego suele no ser el copyright",
+      "body": "Imitar la voz de un artista con IA rara vez es infracción de copyright de la canción; el reclamo típico va por derechos de imagen, voz y publicidad, que varían mucho entre jurisdicciones."
     }
   },
   "en": {
@@ -252,6 +252,35 @@
       },
       {
         "id": "noticia-4",
+        "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
+        "summary": "A2IM, ARA, BMAC, MAC & RIAA Propose Legislation and Other Initiatives toCombat Growing Challenge of Streaming Fraud Today, the American Association of Independent Music (A2IM), Artist Rights Alliance (ARA), Black Music Action Coalition (BMAC), Music Artists Coalition (MAC) and Recording Industry Association of America…",
+        "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
+        "source": "RIAA",
+        "domain": "riaa.com",
+        "publishedAt": "2026-12-21T18:01:33.000Z",
+        "tags": [
+          "legislation",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-5",
+        "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
+        "summary": "Butler said settlement talks are ongoing after Stefani \"cribbed\" elements of \"Christmas Wrapping\" for her song \"Shake the Snow Globe\"",
+        "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
+        "source": "Rolling Stone",
+        "domain": "rollingstone.com",
+        "publishedAt": "2026-12-21T22:38:25.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-6",
         "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
         "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
         "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
@@ -265,7 +294,7 @@
         "via": null
       },
       {
-        "id": "noticia-5",
+        "id": "noticia-7",
         "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
         "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\" Source",
         "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
@@ -281,7 +310,7 @@
         "via": null
       },
       {
-        "id": "noticia-6",
+        "id": "noticia-8",
         "title": "Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google",
         "summary": "Google has received dozens of takedown notices asking it to remove X video downloaders from its search results. These 'anti-circumvention' notices are filed in the names of the RIAA, BPI and X Corp. However, both music groups say that they didn't send these takedowns, which leaves the question of who did. From: TF , fo…",
         "url": "https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/",
@@ -293,7 +322,7 @@
         "via": null
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-9",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -309,7 +338,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-8",
+        "id": "noticia-10",
         "title": "Record label “industry controllers” are operating a “market-exclusion scheme” to edge out AI creators says upset Suno user in lawsuit",
         "summary": "A Suno-using music creator has sued industry trade bodies and streaming services claiming their definitions of AI music - and decisions to demonetise AI tracks - are negatively impacting his AI-assisted music. Ramping up the drama, he says he’s the victim of an industry-led “market-exclusion scheme”",
         "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
@@ -325,21 +354,7 @@
         "via": null
       },
       {
-        "id": "noticia-9",
-        "title": "PRS seeks to intervene in Koda’s Suno copyright case",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93Z2pzV0FNSmMzaWdhVlIweUQ0YW1oSmVDbnp0VUZNbXZ5WFd0SkNINHRUNjY2NnNwYlZpMWtJYkJ6NkV0NUh5YUNMVXJodmx2WHpzX2JDYkE0cjdCaEF6RnNkNUlpMThpaGEwZVJ4TDAzNjMzTmc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "NeoTeo",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-16T05:03:40.000Z",
-        "tags": [
-          "ai"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-10",
+        "id": "noticia-11",
         "title": "Derechos de autor del artista en la era de la IA",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3eTNZbDJiSGo4WWpCSmgwMWRLcGJlZjBDcnB3c2VyeWlFOGhlXzFOTy1uTGFMcXVaUElYOUFJdl93TmZVRW5xVExDVXl3VHhWcnN3enNQT1NVQjZ3RXZlTWV0WHpZeGE2Und2N2x1OVpXU3VD?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -353,7 +368,7 @@
         "via": "Google News"
       },
       {
-        "id": "noticia-11",
+        "id": "noticia-12",
         "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -366,26 +381,11 @@
         ],
         "translated": false,
         "via": "Google News"
-      },
-      {
-        "id": "noticia-12",
-        "title": "Deezer: nuevo filtro para la música generada por IA",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT3J5emJGN0phZHdsRElxMERXWFdaVzJ0MEF1Zl8yekR0ZlhuSGtoMDVTeWllaWJPMHVfT2ptMGhpNGZzMTNUdWVIOUJMSXlaeHdRVENiQTRzZjk0dDRBLVdDUkZfMjVpLS1ueVdYQ1NoZDFBSmg3RHBycGZEc21EdC1md2Rocnk5eExoVkh0eUtQWkNsRkRlRjdjdG1ReUY3aXFsT2VnVDZWdjJlekxzd0JVcTZfNzVLMzc5Zg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "KarloBag.eu",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-21T11:17:17.000Z",
-        "tags": [
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": "Google News"
       }
     ],
     "tip": {
-      "title": "Content ID is not proof of ownership",
-      "body": "A YouTube claim in your favor doesn't prove you own the work, and the absence of a claim doesn't mean you're cleared. Content ID is a private platform system, not a legal authority."
+      "title": "Cloned vocals: copyright is usually not the issue",
+      "body": "Mimicking an artist's voice with AI is rarely a copyright infringement of the song itself; claims typically run through name, image, voice and publicity rights, which vary widely by jurisdiction."
     }
   }
 }
