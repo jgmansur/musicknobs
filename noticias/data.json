@@ -1,21 +1,20 @@
 {
-  "lastUpdated": "2026-12-22T23:47:00.273Z",
+  "lastUpdated": "2026-12-23T14:48:08.041Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
     "sources": [
-      "ABC",
       "Complete Music Update",
       "Digital Music News",
       "Law Commentary",
       "Livemint",
       "Music Business Worldwide",
       "RIAA",
-      "Rolling Stone",
-      "TorrentFreak"
+      "TorrentFreak",
+      "씨네플레이"
     ],
     "verifiedLinks": 12,
-    "aiTranslated": 0,
+    "aiTranslated": 1,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
   "es": {
@@ -24,8 +23,8 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
-        "summary": "Wise Music Group has now filed two bombshell lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information (among other issues). The company is demanding jury trials for both cases. Wise Music Group has filed two ma…",
+        "title": "Exclusivo: Wise Music Group demanda a Suno y Anthropic por más de $1 mil millones en daños estatutarios combinados",
+        "summary": "Wise Music Group ha presentado dos demandas contra Suno y Anthropic, acusándolas de infracción directa de derechos de autor, elusión de la DMCA y alteración de información de gestión de derechos, y solicita juicios con jurado para ambos casos.",
         "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -34,7 +33,7 @@
           "lawsuit",
           "ai"
         ],
-        "translated": false,
+        "translated": true,
         "via": null
       },
       {
@@ -82,6 +81,20 @@
       },
       {
         "id": "noticia-5",
+        "title": "La asociación coreana de derechos de autor musicales permitirá cobrar derechos por música creada con IA, salvo la generada de un solo clic, a partir del 4 de enero",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MblJTNEFjeVlpd1k0Y0xtSUttVmN6ckhIemx2UXNJcFJndHowTFotUThORU5QRDFwMnRNSjh6VTRnNmVtNGhmUTd2V1NmY0FSbGpkRUl3c25oZk0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "씨네플레이",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-23T00:15:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
         "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
         "summary": "A2IM, ARA, BMAC, MAC & RIAA Propose Legislation and Other Initiatives toCombat Growing Challenge of Streaming Fraud Today, the American Association of Independent Music (A2IM), Artist Rights Alliance (ARA), Black Music Action Coalition (BMAC), Music Artists Coalition (MAC) and Recording Industry Association of America…",
         "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
@@ -96,21 +109,38 @@
         "via": null
       },
       {
-        "id": "noticia-6",
-        "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
-        "summary": "Butler said settlement talks are ongoing after Stefani “cribbed” elements of “Christmas Wrapping” for her song “Shake the Snow Globe”",
-        "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
-        "source": "Rolling Stone",
-        "domain": "rollingstone.com",
-        "publishedAt": "2026-12-21T22:38:25.000Z",
+        "id": "noticia-7",
+        "title": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+        "summary": "The deal ends the second of two copyright suits over \"Flowers,\" which sampled Marshall Jefferson's 1986 house anthem \"Move Your Body.\" Source",
+        "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:48:14.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "licensing"
         ],
         "translated": false,
         "via": null
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-8",
+        "title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
+        "summary": "Universal says the union is rewriting its complaint to avoid a ruling on the labels' pending motions to dismiss. Source",
+        "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:49:14.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
         "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
         "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
         "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
@@ -124,23 +154,7 @@
         "via": null
       },
       {
-        "id": "noticia-8",
-        "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
-        "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\" Source",
-        "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-17T16:40:50.000Z",
-        "tags": [
-          "lawsuit",
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-9",
+        "id": "noticia-10",
         "title": "Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google",
         "summary": "Google has received dozens of takedown notices asking it to remove X video downloaders from its search results. These 'anti-circumvention' notices are filed in the names of the RIAA, BPI and X Corp. However, both music groups say that they didn't send these takedowns, which leaves the question of who did. From: TF , fo…",
         "url": "https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/",
@@ -152,7 +166,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-11",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -163,21 +177,6 @@
           "lawsuit",
           "royalties",
           "licensing"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-11",
-        "title": "Una de las mayores editoriales de música demanda a Suno y Anthropic por 1.000 millones de dólares",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGZjV3RlRHBkcDZ2NjNOQU55blhyOW1DV2V4QU8tUzI0U1ZaVmlJYzVWbmZIcG5ENXlXOGlQWFMyUEhkWnlDWUhMTEMtSmNNcU5BSmw2M0k4Zms0MlEwRWNBV3otN1hQdFJaT2FOX2FVLU1QRURWRWVPdndGeE9nMTg1a2lyN0xacmEzNEktSzhCTTl1RHMtRE5GTzJuQjJoYzZGMDF1enkxWU1PaVpjS9IBtgFBVV95cUxONXdNYnlwUVJaNHRGWGg0YzdHVEM2YTlUWFFJM0tOaEw1aEc4UXAzdHY1dk13d05iLW4xNVlIa0dLV3loeC1PcGxXRjFKYk1zVEdyMkd4cTU5bS04cUtrNThjY1VRbzJQY1dpZnpqWnBoQjBhaDFMWlI4RU1vS3ZBZEtRemJnYm1haUt0VFJ4aEhaZGpKdzZXdUx0QkVfRjFyTm1DbkVXYmt1Nzl2c1FWR0tkV2lRUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "ABC",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-22T17:35:54.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
         ],
         "translated": false,
         "via": "Google News"
@@ -200,8 +199,8 @@
       }
     ],
     "tip": {
-      "title": "Voz clonada: el derecho en juego suele no ser el copyright",
-      "body": "Imitar la voz de un artista con IA rara vez es infracción de copyright de la canción; el reclamo típico va por derechos de imagen, voz y publicidad, que varían mucho entre jurisdicciones."
+      "title": "Documenta tu aporte humano cuando uses IA",
+      "body": "Las oficinas de derechos de autor protegen la parte creada por una persona. Guarda prompts, versiones, ediciones y decisiones de mezcla: eso es lo que sostiene tu autoría sobre el resultado."
     }
   },
   "en": {
@@ -211,7 +210,7 @@
       {
         "id": "noticia-1",
         "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
-        "summary": "Wise Music Group has now filed two bombshell lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information (among other issues). The company is demanding jury trials for both cases. Wise Music Group has filed two ma…",
+        "summary": "Wise Music Group has filed two lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information, and is demanding jury trials for both cases.",
         "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -220,7 +219,7 @@
           "lawsuit",
           "ai"
         ],
-        "translated": false,
+        "translated": true,
         "via": null
       },
       {
@@ -268,6 +267,20 @@
       },
       {
         "id": "noticia-5",
+        "title": "La asociación coreana de derechos de autor musicales permitirá cobrar derechos por música creada con IA, salvo la generada de un solo clic, a partir del 4 de enero",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MblJTNEFjeVlpd1k0Y0xtSUttVmN6ckhIemx2UXNJcFJndHowTFotUThORU5QRDFwMnRNSjh6VTRnNmVtNGhmUTd2V1NmY0FSbGpkRUl3c25oZk0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "씨네플레이",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-23T00:15:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": false,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
         "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
         "summary": "A2IM, ARA, BMAC, MAC & RIAA Propose Legislation and Other Initiatives toCombat Growing Challenge of Streaming Fraud Today, the American Association of Independent Music (A2IM), Artist Rights Alliance (ARA), Black Music Action Coalition (BMAC), Music Artists Coalition (MAC) and Recording Industry Association of America…",
         "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
@@ -282,21 +295,38 @@
         "via": null
       },
       {
-        "id": "noticia-6",
-        "title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
-        "summary": "Butler said settlement talks are ongoing after Stefani “cribbed” elements of “Christmas Wrapping” for her song “Shake the Snow Globe”",
-        "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
-        "source": "Rolling Stone",
-        "domain": "rollingstone.com",
-        "publishedAt": "2026-12-21T22:38:25.000Z",
+        "id": "noticia-7",
+        "title": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+        "summary": "The deal ends the second of two copyright suits over \"Flowers,\" which sampled Marshall Jefferson's 1986 house anthem \"Move Your Body.\" Source",
+        "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:48:14.000Z",
         "tags": [
-          "lawsuit"
+          "lawsuit",
+          "licensing"
         ],
         "translated": false,
         "via": null
       },
       {
-        "id": "noticia-7",
+        "id": "noticia-8",
+        "title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
+        "summary": "Universal says the union is rewriting its complaint to avoid a ruling on the labels' pending motions to dismiss. Source",
+        "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:49:14.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": false,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
         "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
         "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
         "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
@@ -310,23 +340,7 @@
         "via": null
       },
       {
-        "id": "noticia-8",
-        "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
-        "summary": "The Alabama songwriter wrote the lyrics and used Suno for the vocals and instruments. He says that shouldn't get his catalog branded \"AI-Generated.\" Source",
-        "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
-        "source": "Music Business Worldwide",
-        "domain": "musicbusinessworldwide.com",
-        "publishedAt": "2026-12-17T16:40:50.000Z",
-        "tags": [
-          "lawsuit",
-          "ai",
-          "streaming"
-        ],
-        "translated": false,
-        "via": null
-      },
-      {
-        "id": "noticia-9",
+        "id": "noticia-10",
         "title": "Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google",
         "summary": "Google has received dozens of takedown notices asking it to remove X video downloaders from its search results. These 'anti-circumvention' notices are filed in the names of the RIAA, BPI and X Corp. However, both music groups say that they didn't send these takedowns, which leaves the question of who did. From: TF , fo…",
         "url": "https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/",
@@ -338,7 +352,7 @@
         "via": null
       },
       {
-        "id": "noticia-10",
+        "id": "noticia-11",
         "title": "Supreme Court ruling: Hotels must obtain separate music copyright licence for cable TV in rooms, pay royalties",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzlDdWU0cmJxQnFMS0lnckYwcFZIMWdyeUxTb3ByRkhQRmFqNkw5TGxTVFYwcTl3ODduRHZkaEJTVnkxajdZRDBRMjZmYTVHSXBjb2o3amQ2WkQ2V3ItMGFERDkycmtHMG40cGFyZEtRMW9nekt4SXA3S3hoWlZiS1FuMFN4NlRrMGpLXzBVWG5qMlQ2dXFiLXN5d1E4OFBpdEVzSWlCYkw4T0thUUdzXzR4ZlZwbm9sUGRycmxhVXMyOVZ5R0lwNFJFVGR5bEIyWUVTOTJrRGJXaW5iNUQtcWlkNDZBMEtEOWx1M0NJVVI0b2JTMEpV0gH8AUFVX3lxTE8wSTJYRVRGSHp1UGlKeVdVVXhmNmRJTEhBNW9sUGNOUjhydXBjOVVSSnNtY1BFc1RzSHFsemNXZDNqa05YMDNKMWM0eGctVW5OVmw5S3ZIVlpKdDlZTFJGX2xTOF83eDV4OEZJR0NKbE1pTnBidWtkZ2czMjc2NEhDRWxVdkdLbUVKVV9iMXg5dFIxNXRJd1ZKd0k2OW9vRHV0YWktYlFqRTBoVWJtczZzUFhyMW5jRkpPOUUteEUzZlQ0RVBjSV95ODRkbjJPWWhNZDRRaEx3WmgyNVZTYkQxT0pEaTRDeFR2eWpHU0tLdW9EQkVfblB0SzFJcg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -349,21 +363,6 @@
           "lawsuit",
           "royalties",
           "licensing"
-        ],
-        "translated": false,
-        "via": "Google News"
-      },
-      {
-        "id": "noticia-11",
-        "title": "Una de las mayores editoriales de música demanda a Suno y Anthropic por 1.000 millones de dólares",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGZjV3RlRHBkcDZ2NjNOQU55blhyOW1DV2V4QU8tUzI0U1ZaVmlJYzVWbmZIcG5ENXlXOGlQWFMyUEhkWnlDWUhMTEMtSmNNcU5BSmw2M0k4Zms0MlEwRWNBV3otN1hQdFJaT2FOX2FVLU1QRURWRWVPdndGeE9nMTg1a2lyN0xacmEzNEktSzhCTTl1RHMtRE5GTzJuQjJoYzZGMDF1enkxWU1PaVpjS9IBtgFBVV95cUxONXdNYnlwUVJaNHRGWGg0YzdHVEM2YTlUWFFJM0tOaEw1aEc4UXAzdHY1dk13d05iLW4xNVlIa0dLV3loeC1PcGxXRjFKYk1zVEdyMkd4cTU5bS04cUtrNThjY1VRbzJQY1dpZnpqWnBoQjBhaDFMWlI4RU1vS3ZBZEtRemJnYm1haUt0VFJ4aEhaZGpKdzZXdUx0QkVfRjFyTm1DbkVXYmt1Nzl2c1FWR0tkV2lRUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-        "source": "ABC",
-        "domain": "news.google.com",
-        "publishedAt": "2026-12-22T17:35:54.000Z",
-        "tags": [
-          "lawsuit",
-          "ai"
         ],
         "translated": false,
         "via": "Google News"
@@ -386,8 +385,8 @@
       }
     ],
     "tip": {
-      "title": "Cloned vocals: copyright is usually not the issue",
-      "body": "Mimicking an artist's voice with AI is rarely a copyright infringement of the song itself; claims typically run through name, image, voice and publicity rights, which vary widely by jurisdiction."
+      "title": "Document your human contribution when using AI",
+      "body": "Copyright offices protect the human-created portion. Keep prompts, versions, edits and mix decisions —that record is what supports your authorship over the final result."
     }
   }
 }
