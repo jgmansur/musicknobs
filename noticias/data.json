@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T23:23:57.228Z",
+  "lastUpdated": "2026-12-26T14:05:30.542Z",
   "meta": {
     "method": "rss-retrieval + link-verification + ai-translation",
     "itemCount": 12,
@@ -13,7 +13,7 @@
       "씨네플레이"
     ],
     "verifiedLinks": 12,
-    "aiTranslated": 3,
+    "aiTranslated": 0,
     "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
   },
   "es": {
@@ -22,8 +22,8 @@
     "items": [
       {
         "id": "noticia-1",
-        "title": "Exclusiva: Wise Music Group demanda a Suno y Anthropic por más de mil millones de dólares en daños estatutarios combinados",
-        "summary": "Wise Music Group presentó dos demandas, una contra Suno y otra contra Anthropic, alegando infracción directa de derechos de autor, elusión de la DMCA y alteración de la información de gestión, y busca juicios con jurado y daños estatutarios que superan mil millones de dólares.",
+        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
+        "summary": "Wise Music Group has now filed two bombshell lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information (among other issues). The company is demanding jury trials for both cases. Wise Music Group has filed two ma…",
         "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -32,13 +32,13 @@
           "lawsuit",
           "ai"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-2",
-        "title": "Varias demandas de editoriales musicales contra Anthropic avanzan de repente al unísono. ¿Se avecina un acuerdo revolucionario?",
-        "summary": "Al menos ocho editoriales musicales están impulsando demandas coordinadas por infracción de derechos de autor y violaciones de la DMCA contra Anthropic, incluida una reciente presentada por Wise Music Group, y se especula si estas acciones paralelas podrían generar un gran acuerdo para 2027.",
+        "title": "Multiple Music Publisher Lawsuits Against Anthropic Are Suddenly Moving Forward in Lockstep. Is a Game-Changing Settlement on the Horizon?",
+        "summary": "Music publishers are now litigating against Anthropic across at least eight separate-but-similar copyright infringement and DMCA actions. Will the highly coordinated lawsuits deliver a massive settlement in 2027? That all-important question is taking center stage as the latest of the suits, levied last week by Richard…",
         "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -46,13 +46,13 @@
         "tags": [
           "lawsuit"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-3",
-        "title": "Exclusiva: Universal Music demanda a Jovani Fashion por infringir sus derechos",
-        "summary": "Universal Music Group presentó una demanda por infracción de derechos de autor en Nueva York contra Jovani Fashion, alegando uso no autorizado de música en sus videos promocionales de TikTok e Instagram, y se suma a acción contra la empresa de café con setas Ryze.",
+        "title": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
+        "summary": "Make that two new social media copyright lawsuits: In addition to suing mushroom coffee company Ryze, Universal Music is also litigating against dressmaker Jovani Fashion over the allegedly unauthorized use of music in TikTok and Instagram promo videos. Universal Music Group (UMG) submitted the Jovani infringement comp…",
         "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -60,7 +60,7 @@
         "tags": [
           "lawsuit"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
@@ -196,8 +196,8 @@
       }
     ],
     "tip": {
-      "title": "Registra tu catálogo también en la sociedad de gestión",
-      "body": "El registro de autoría y la recaudación son trámites distintos. Si tu obra no está dada de alta en la sociedad correspondiente, las regalías de ejecución pública simplemente no te llegan."
+      "title": "Los covers necesitan licencia aunque des crédito",
+      "body": "Acreditar al autor no sustituye la licencia. Para publicar un cover en plataformas necesitas la licencia mecánica correspondiente, y para usarlo en video, además, la sincronización."
     }
   },
   "en": {
@@ -207,7 +207,7 @@
       {
         "id": "noticia-1",
         "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
-        "summary": "Wise Music Group has filed two lawsuits, one against Suno and another against Anthropic, accusing each of willful direct copyright infringement, DMCA circumvention, and alteration or removal of copyright management information, and is seeking jury trials and combined statutory damages exceeding one billion dollars.",
+        "summary": "Wise Music Group has now filed two bombshell lawsuits against Suno and Anthropic, alleging willful direct copyright infringement, DMCA circumvention, and removal or alteration of copyright management information (among other issues). The company is demanding jury trials for both cases. Wise Music Group has filed two ma…",
         "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -216,13 +216,13 @@
           "lawsuit",
           "ai"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-2",
         "title": "Multiple Music Publisher Lawsuits Against Anthropic Are Suddenly Moving Forward in Lockstep. Is a Game-Changing Settlement on the Horizon?",
-        "summary": "At least eight music publishers are pursuing coordinated copyright infringement and DMCA lawsuits against Anthropic, including a recent case filed by Wise Music Group, and observers are speculating whether these parallel actions could result in a large settlement by 2027.",
+        "summary": "Music publishers are now litigating against Anthropic across at least eight separate-but-similar copyright infringement and DMCA actions. Will the highly coordinated lawsuits deliver a massive settlement in 2027? That all-important question is taking center stage as the latest of the suits, levied last week by Richard…",
         "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -230,13 +230,13 @@
         "tags": [
           "lawsuit"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
         "id": "noticia-3",
         "title": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
-        "summary": "Universal Music Group has filed a copyright infringement lawsuit in New York against Jovani Fashion, alleging unauthorized use of music in the brand’s TikTok and Instagram promotional videos, joining a separate suit against mushroom‑coffee company Ryze.",
+        "summary": "Make that two new social media copyright lawsuits: In addition to suing mushroom coffee company Ryze, Universal Music is also litigating against dressmaker Jovani Fashion over the allegedly unauthorized use of music in TikTok and Instagram promo videos. Universal Music Group (UMG) submitted the Jovani infringement comp…",
         "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/",
         "source": "Digital Music News",
         "domain": "digitalmusicnews.com",
@@ -244,7 +244,7 @@
         "tags": [
           "lawsuit"
         ],
-        "translated": true,
+        "translated": false,
         "via": null
       },
       {
@@ -380,8 +380,8 @@
       }
     ],
     "tip": {
-      "title": "Register with your collecting society too",
-      "body": "Copyright registration and royalty collection are separate steps. If your work isn't registered with the right society, public performance royalties simply never reach you."
+      "title": "Covers need a license even if you give credit",
+      "body": "Crediting the songwriter is not a license. Releasing a cover on platforms requires a mechanical license, and using it in a video also requires a sync license."
     }
   }
 }
