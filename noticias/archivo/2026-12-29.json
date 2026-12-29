@@ -1,0 +1,393 @@
+{
+  "lastUpdated": "2026-12-29T02:19:33.085Z",
+  "meta": {
+    "method": "rss-retrieval + link-verification + ai-translation",
+    "itemCount": 12,
+    "sources": [
+      "Digital Music News",
+      "Industria Musical",
+      "Law Commentary",
+      "Music Business Worldwide",
+      "Pasquale Pillitteri",
+      "RIAA",
+      "씨네플레이"
+    ],
+    "verifiedLinks": 12,
+    "aiTranslated": 12,
+    "note": "Los hechos provienen de los artículos originales enlazados. La IA solo traduce y resume; no genera noticias."
+  },
+  "es": {
+    "title": "Noticias de Copyright e Inteligencia Artificial",
+    "subtitle": "Notas publicadas por medios reales de la industria, con liga al artículo original. Sin noticias inventadas.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Exclusivo: Wise Music Group demanda a Suno y Anthropic por más de 1 mil millones en daños estatutarios combinados",
+        "summary": "Wise Music Group ha presentado dos demandas contra las empresas de IA Suno y Anthropic, acusándolas de infracción directa de derechos de autor, elusión de la DMCA y alteración de la información de gestión de derechos, y solicita juicios con jurado mientras reclama daños estatutarios combinados que superan mil millones de dólares.",
+        "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T05:51:16.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Varias demandas de editoriales musicales contra Anthropic avanzan simultáneamente. ¿Se avecina un acuerdo revolucionario?",
+        "summary": "Ocho editoriales musicales, incluida Wise Music, están impulsando demandas coordinadas por infracción de derechos de autor y violaciones de la DMCA contra Anthropic, con los casos avanzando en paralelo y la posibilidad de un gran acuerdo para 2027 generando gran atención en la industria.",
+        "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-25T02:54:22.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Exclusivo: Universal Music demanda a la diseñadora Jovani Fashion por infringir sus derechos",
+        "summary": "Universal Music Group ha presentado una demanda por infracción de derechos de autor en un tribunal federal de Nueva York contra la diseñadora Jovani Fashion, alegando el uso no autorizado de su música en videos promocionales de TikTok e Instagram.",
+        "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T12:42:21.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Udio y Sony solicitan más tiempo para datos de música IA en demanda de derechos de autor",
+        "summary": "Udio y Sony han pedido al tribunal una extensión para presentar datos de música generada por IA, argumentando que se necesita tiempo adicional para compilar y presentar pruebas en su demanda de infracción de derechos de autor en curso.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemlLYmFqZWRPaGZtUk9kVl9jQmM1QV83ZjhsVl9vYi1pbV9wbENSRzRJWUtqektOX0FjZ1UzcjMwUWY4aUIxNVBCbWhEWDFfdFBYRXppdXYyX0otS1ZZaE1UOTRXbUd5MkgyWnRBc3FFak96eTM0RjJwYVdfN3otY3ExYnNjUHoyS09oTGREck9HTF9I?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Law Commentary",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-21T22:25:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": true,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-5",
+        "title": "La asociación coreana de derechos de autor musicales permitirá cobrar derechos por música creada con IA, salvo la generada de un solo clic, a partir del 4 de enero",
+        "summary": "La Korean Music Copyright Association anunció que, a partir del 4 de enero, cobrará regalías por música creada con inteligencia artificial, excluyendo las obras generadas con una herramienta de un solo clic, estableciendo así un nuevo marco para composiciones derivadas de IA.",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MblJTNEFjeVlpd1k0Y0xtSUttVmN6ckhIemx2UXNJcFJndHowTFotUThORU5QRDFwMnRNSjh6VTRnNmVtNGhmUTd2V1NmY0FSbGpkRUl3c25oZk0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "씨네플레이",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-23T00:15:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": true,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
+        "title": "Corea pagará regalías por canciones con IA, pero solo por la parte humana",
+        "summary": "Corea del Sur pagará regalías por canciones generadas por IA, pero únicamente por la porción creada por humanos, indicando una política que separa la contribución humana de los elementos generados por máquinas en la distribución de derechos.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTM1eTdSd05NTlNERmtQcVREWFVmcG51LW9tNXlyLU1GMW9YWG8teXdHUVg5eDByd2FOSE8yVloxTnFxVHhlUmx4SFhEUng0ZnRTRXdadGZ0MEJSOFVHMlFfbnMzSC1KSjlERE1UbWVDOGYzTmsyaHZZblJXTHJyUm8yZy1pbUN6Tk9fRnFIVnp1NjFs?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Pasquale Pillitteri",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-28T10:02:19.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": true,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-7",
+        "title": "Grupos musicales presentan comentarios sobre fraude en streaming como parte de la investigación de la Oficina de Derechos de Autor de EE. UU.",
+        "summary": "Una coalición de grupos de la industria musical, incluidos A2IM, ARA, BMAC, MAC y la RIAA, envió comentarios conjuntos a la Oficina de Derechos de Autor de EE. UU., proponiendo legislación y otras medidas para abordar el creciente problema del fraude en streaming.",
+        "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
+        "source": "RIAA",
+        "domain": "riaa.com",
+        "publishedAt": "2026-12-21T18:01:33.000Z",
+        "tags": [
+          "legislation",
+          "streaming"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "Deezer activa el filtro para ocultar música 100 % IA",
+        "summary": "Deezer ha habilitado un filtro, vigente desde el 21 de diciembre, que elimina de sus resultados de búsqueda las pistas generadas al 100 % por IA en los 180 países donde opera, con el objetivo de distinguir la música IA de la creada por humanos.",
+        "url": "https://industriamusical.com/deezer-activa-filtro-ocultar-musica-100-ia/?utm_source=rss&utm_medium=rss&utm_campaign=deezer-activa-filtro-ocultar-musica-100-ia",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-25T11:43:17.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "AFM pide ampliar su demanda de IA contra Universal y Warner",
+        "summary": "La American Federation of Musicians solicitó al juez federal Edgardo Ramos permiso para ampliar su demanda relacionada con IA contra Universal y Warner, buscando incluir reclamos más amplios y remedios adicionales más allá de la presentación original del 5 de junio 2026.",
+        "url": "https://industriamusical.com/afm-pide-ampliar-demanda-ia-universal-warner/?utm_source=rss&utm_medium=rss&utm_campaign=afm-pide-ampliar-demanda-ia-universal-warner",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-25T11:41:55.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "Kanye West llega a un acuerdo con Trax Records por muestra de house en ‘Donda 2’",
+        "summary": "Kanye West alcanzó un acuerdo con Trax Records, poniendo fin a la segunda demanda por derechos de autor relacionada con la muestra de música house utilizada en su álbum ‘Donda 2’, que incluía el tema de 1986 ‘Move Your Body’ de Marshall Jefferson.",
+        "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:48:14.000Z",
+        "tags": [
+          "lawsuit",
+          "licensing"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "El sindicato de músicos de EE. UU. busca ampliar la demanda de IA contra Universal y Warner, citando los acuerdos de Universal con Spotify y TYGER",
+        "summary": "El sindicato de músicos de EE. UU. está intentando ampliar su demanda por infracción de IA contra Universal y Warner, citando los acuerdos de Universal con Spotify y TYGER como parte de su argumento para presentar reclamos más extensos.",
+        "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:49:14.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Suno lanza Spin, permite a los usuarios remodelar canciones generadas por IA con deslizadores en lugar de indicaciones",
+        "summary": "Suno introdujo Spin, una herramienta que permite a los usuarios modificar canciones generadas por IA ajustando deslizadores que controlan elementos musicales, ofreciendo una alternativa a las indicaciones de texto para dar forma a la composición de la canción en tiempo real.",
+        "url": "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:47:56.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": true,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Antes de firmar, revisa la reversión de derechos",
+      "body": "La pregunta clave de cualquier contrato no es cuánto te dan hoy, sino cuándo y cómo recuperas tu obra. Si no hay cláusula de reversión, estás cediendo por el plazo completo."
+    }
+  },
+  "en": {
+    "title": "Copyright & Artificial Intelligence News",
+    "subtitle": "Stories published by real industry outlets, each linked to its original article. No invented news.",
+    "items": [
+      {
+        "id": "noticia-1",
+        "title": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
+        "summary": "Wise Music Group has filed two lawsuits against AI firms Suno and Anthropic, accusing them of willful direct copyright infringement, DMCA circumvention, and alteration of copyright management information, and is seeking jury trials while claiming combined statutory damages exceeding one billion dollars.",
+        "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T05:51:16.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-2",
+        "title": "Multiple Music Publisher Lawsuits Against Anthropic Are Suddenly Moving Forward in Lockstep. Is a Game-Changing Settlement on the Horizon?",
+        "summary": "Eight music publishers, including Wise Music, are pursuing coordinated copyright infringement and DMCA lawsuits against Anthropic, with the cases advancing in parallel and speculation about a large settlement by 2027 driving industry attention.",
+        "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-25T02:54:22.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-3",
+        "title": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
+        "summary": "Universal Music Group has filed a copyright infringement lawsuit in a New York federal court against dressmaker Jovani Fashion, alleging unauthorized use of its music in promotional TikTok and Instagram videos.",
+        "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/",
+        "source": "Digital Music News",
+        "domain": "digitalmusicnews.com",
+        "publishedAt": "2026-12-21T12:42:21.000Z",
+        "tags": [
+          "lawsuit"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-4",
+        "title": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit",
+        "summary": "Udio and Sony have petitioned the court for an extension to submit AI‑generated music data, arguing that additional time is needed to compile and present evidence in their ongoing copyright infringement lawsuit.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemlLYmFqZWRPaGZtUk9kVl9jQmM1QV83ZjhsVl9vYi1pbV9wbENSRzRJWUtqektOX0FjZ1UzcjMwUWY4aUIxNVBCbWhEWDFfdFBYRXppdXYyX0otS1ZZaE1UOTRXbUd5MkgyWnRBc3FFak96eTM0RjJwYVdfN3otY3ExYnNjUHoyS09oTGREck9HTF9I?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Law Commentary",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-21T22:25:00.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": true,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-5",
+        "title": "Korean Music Copyright Association to Collect Royalties for AI‑Created Music, Except One‑Click Generated, Starting Jan 4",
+        "summary": "The Korean Music Copyright Association announced that, beginning 4 January, it will collect royalties for music created with artificial intelligence, excluding works generated with a single‑click tool, thereby establishing a new framework for AI‑derived compositions.",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MblJTNEFjeVlpd1k0Y0xtSUttVmN6ckhIemx2UXNJcFJndHowTFotUThORU5QRDFwMnRNSjh6VTRnNmVtNGhmUTd2V1NmY0FSbGpkRUl3c25oZk0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "씨네플레이",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-23T00:15:00.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": true,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-6",
+        "title": "South Korea to Pay Royalties for AI Songs, but Only for Human‑Created Portion",
+        "summary": "South Korea will pay royalties for AI‑generated songs, but only for the human‑created portion of the composition, indicating a policy that separates human contribution from machine‑generated elements in royalty distribution.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTM1eTdSd05NTlNERmtQcVREWFVmcG51LW9tNXlyLU1GMW9YWG8teXdHUVg5eDByd2FOSE8yVloxTnFxVHhlUmx4SFhEUng0ZnRTRXdadGZ0MEJSOFVHMlFfbnMzSC1KSjlERE1UbWVDOGYzTmsyaHZZblJXTHJyUm8yZy1pbUN6Tk9fRnFIVnp1NjFs?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+        "source": "Pasquale Pillitteri",
+        "domain": "news.google.com",
+        "publishedAt": "2026-12-28T10:02:19.000Z",
+        "tags": [
+          "ai",
+          "royalties"
+        ],
+        "translated": true,
+        "via": "Google News"
+      },
+      {
+        "id": "noticia-7",
+        "title": "Music Groups File Comments on Streaming Fraud as Part of US Copyright Office Inquiry on Issue",
+        "summary": "A coalition of music industry groups—including A2IM, ARA, BMAC, MAC and the RIAA—submitted joint comments to the U.S. Copyright Office, proposing legislation and other measures aimed at addressing the growing problem of streaming fraud.",
+        "url": "https://www.riaa.com/news/music-groups-file-comments-on-streaming-fraud-as-part-of-us-copyright-office-inquiry-on-issue/",
+        "source": "RIAA",
+        "domain": "riaa.com",
+        "publishedAt": "2026-12-21T18:01:33.000Z",
+        "tags": [
+          "legislation",
+          "streaming"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-8",
+        "title": "Deezer Activates Filter to Hide 100 % AI‑Generated Music",
+        "summary": "Deezer has enabled a filter, effective from 21 December, that removes 100 % AI‑generated tracks from its search results across the 180 countries where the service operates, aiming to distinguish AI music from human‑created content.",
+        "url": "https://industriamusical.com/deezer-activa-filtro-ocultar-musica-100-ia/?utm_source=rss&utm_medium=rss&utm_campaign=deezer-activa-filtro-ocultar-musica-100-ia",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-25T11:43:17.000Z",
+        "tags": [
+          "ai",
+          "streaming"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-9",
+        "title": "AFM Requests Expansion of AI Lawsuit Against Universal and Warner",
+        "summary": "The American Federation of Musicians has requested federal Judge Edgardo Ramos to allow an expansion of its AI‑related lawsuit against Universal and Warner, seeking broader claims and additional remedies beyond the original June 5 2026 filing.",
+        "url": "https://industriamusical.com/afm-pide-ampliar-demanda-ia-universal-warner/?utm_source=rss&utm_medium=rss&utm_campaign=afm-pide-ampliar-demanda-ia-universal-warner",
+        "source": "Industria Musical",
+        "domain": "industriamusical.com",
+        "publishedAt": "2026-12-25T11:41:55.000Z",
+        "tags": [
+          "lawsuit",
+          "ai"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-10",
+        "title": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+        "summary": "Kanye West reached a settlement with Trax Records, ending the second copyright lawsuit concerning the house‑music sample used in his album ‘Donda 2’, which incorporated Marshall Jefferson’s 1986 track ‘Move Your Body’.",
+        "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:48:14.000Z",
+        "tags": [
+          "lawsuit",
+          "licensing"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-11",
+        "title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
+        "summary": "The US musicians’ union is seeking to broaden its AI infringement lawsuit against Universal and Warner, referencing Universal’s agreements with Spotify and TYGER as part of its argument for expanded claims.",
+        "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:49:14.000Z",
+        "tags": [
+          "lawsuit",
+          "ai",
+          "streaming"
+        ],
+        "translated": true,
+        "via": null
+      },
+      {
+        "id": "noticia-12",
+        "title": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
+        "summary": "Suno introduced Spin, a tool that allows users to modify AI‑generated songs by adjusting sliders that control musical elements, offering an alternative to text‑based prompts for shaping song composition in real time.",
+        "url": "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/",
+        "source": "Music Business Worldwide",
+        "domain": "musicbusinessworldwide.com",
+        "publishedAt": "2026-12-23T09:47:56.000Z",
+        "tags": [
+          "ai"
+        ],
+        "translated": true,
+        "via": null
+      }
+    ],
+    "tip": {
+      "title": "Before signing, check the reversion clause",
+      "body": "The key question in any deal isn't what you get today —it's when and how you get your work back. With no reversion clause, you're assigning for the full term."
+    }
+  }
+}
