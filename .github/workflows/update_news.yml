@@ -1,11 +1,7 @@
 name: Daily Copyright News Update
 
 on:
-  schedule:
-    # 07:10 y 19:10 UTC (≈ 01:10 y 13:10 hora de CDMX)
-    # Los minutos "raros" son a propósito: en punto de hora es cuando GitHub
-    # tiene más carga y los jobs programados se retrasan o se pierden.
-    - cron: '10 7,19 * * *'
+  # Actualización automática retirada; historial y ejecución manual conservados.
   workflow_dispatch:
 
 # Si un run tarda, que no se encimen dos escribiendo el mismo data.json
