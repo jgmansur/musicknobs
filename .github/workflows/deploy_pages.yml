@@ -57,18 +57,38 @@ jobs:
         run: rm -rf casa-galeria-portfolio/assets && cp -r casa-galeria-portfolio/dist/* casa-galeria-portfolio/ && cp casa-galeria-portfolio/dist/.nojekyll casa-galeria-portfolio/ || true
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # Noticias fue retirada del sitio público. El contenido original permanece
+      # en el repositorio; solo se omite de la copia de publicación.
+      - name: Stage Pages without retired news
+        run: |
+          mkdir -p "$RUNNER_TEMP/pages-site"
+          rsync -a --exclude='/noticias/' --exclude='/.git/' --exclude='/.github/' ./ "$RUNNER_TEMP/pages-site/"
+          test -s "$RUNNER_TEMP/pages-site/index.html"
+          test ! -e "$RUNNER_TEMP/pages-site/noticias"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           name: ${{ env.PAGE_ARTIFACT_NAME }}
-          path: '.'
+          path: ${{ runner.temp }}/pages-site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
         with:
           artifact_name: ${{ env.PAGE_ARTIFACT_NAME }}
-      - name: Verify published news
+      - name: Verify public site and retired news
         timeout-minutes: 15
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
-        run: bash .github/scripts/verify_published_news.sh "$PAGE_URL" noticias/data.json
+        run: |
+          set -eu
+          for attempt in $(seq 1 30); do
+            root=$(curl -LsS -o /dev/null -w '%{http_code}' --max-time 30 "${PAGE_URL%/}/?deployment=$GITHUB_RUN_ID-$attempt" || true)
+            page=$(curl -LsS -o /dev/null -w '%{http_code}' --max-time 30 "${PAGE_URL%/}/noticias/?deployment=$GITHUB_RUN_ID-$attempt" || true)
+            data=$(curl -LsS -o /dev/null -w '%{http_code}' --max-time 30 "${PAGE_URL%/}/noticias/data.json?deployment=$GITHUB_RUN_ID-$attempt" || true)
+            echo "Attempt $attempt: home=$root noticias=$page news-data=$data"
+            if [ "$root" = 200 ] && { [ "$page" = 404 ] || [ "$page" = 410 ]; } && { [ "$data" = 404 ] || [ "$data" = 410 ]; }; then
+              exit 0
+            fi
+            sleep 20
+          done
+          exit 1
